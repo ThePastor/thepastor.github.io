@@ -1,37 +1,38 @@
-JohnsonX Labs Website — Proprietary Licence
-Copyright (c) 2026 Anndy Johnson. All rights reserved.
+Altamar Digital Studio Website — Proprietary Licence
 
-Anndy Johnson, Kamloops, British Columbia, Canada, owns all rights in the Materials.
-This repository serves two separate projects he runs: JohnsonX Labs (apps and the
-main website) and JohnsonX Studio (web design, under studio/).
+Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.
 
-This repository contains the source of the JohnsonX Labs website: its HTML, CSS,
-JavaScript, copy, images, icons, sample site templates (under studio/) and
-brand marks, including the JohnsonX Labs and JohnsonX Studio names (the "Materials").
+Altamar Digital Studio is the registered British Columbia business name of Anndy Johnson
+(sole proprietorship, Kamloops, BC). It is a business name, not a separate company; Anndy
+Johnson is the legal owner of everything in this repository. Until 30 November 2026 this site
+was published as JohnsonX Labs (formerly JohnsonXCorp), with the web design service under the
+name JohnsonX Studio. Both now operate as Altamar Digital Studio.
 
-1. No licence is granted. The Materials are published so the website can be served
-   by GitHub Pages. Publication is not permission. You may not copy, modify, reuse,
-   redistribute, sublicense or sell any part of the Materials, in whole or in part,
-   without prior written permission from Anndy Johnson.
+This repository contains the source of the Altamar Digital Studio website: its HTML, CSS,
+JavaScript, copy, images, sample website templates, logos and brand marks, including the
+Altamar Digital Studio name, the Altamar wordmark and the horizon logo (the "Materials").
 
-2. GitHub's Terms of Service allow other GitHub users to view and fork public
-   repositories on GitHub. That is the only right that exists here: a fork is a
-   copy on GitHub and nothing more. It carries no right to use, publish or deploy
-   the Materials anywhere.
+1. No licence is granted. The Materials are proprietary. You may not copy, modify, publish,
+   distribute, sublicense, sell or create derivative works from any part of them without
+   prior written permission from Anndy Johnson.
 
-3. The JohnsonX Labs name, the Johnson[X] Labs wordmark, the hexagon-X mark and
-   the JohnsonX Studio name identify Anndy Johnson's projects and may not be used
-   to identify anyone else's work.
+2. GitHub. This repository is public only so that GitHub Pages can serve the website.
+   GitHub's Terms of Service allow other GitHub users to view and fork public repositories
+   on GitHub. That is the only right that exists: a fork is a copy on GitHub and nothing
+   more, and it carries no right to use, publish or deploy the Materials anywhere.
 
-4. Screenshots show Anndy Johnson's own JohnsonX Labs apps: Read Fast, UNI Made EZ, Vamos and
-   Syllabus Desk. Each product has its own licence in its own repository.
+3. The Altamar Digital Studio name, the Altamar wordmark and the horizon logo, and the earlier
+   JohnsonX Labs, JohnsonXCorp and JohnsonX Studio names and marks, identify Anndy Johnson's
+   business and may not be used to identify anyone else's work.
 
-5. Third-party material: the typefaces Outfit, Hanken Grotesk and JetBrains Mono
-   are loaded from Google Fonts under the SIL Open Font License 1.1. They are not
-   part of the Materials and remain under their own licence.
+4. Screenshots show Altamar Digital Studio's own apps: Read Fast, UNI Made EZ, Vamos and
+   Syllabus Desk. Sample website photos are licensed stock images credited at
+   studio/templates/credits.html and remain subject to their own licences.
 
-Full terms, Studio client terms and privacy: https://thepastor.github.io/legal/
+5. Fonts (Outfit, Inter, JetBrains Mono) are loaded from Google Fonts under the SIL Open
+   Font License and are not part of the Materials.
 
-The Materials are provided "as is", without warranty of any kind.
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 
-Permission requests and all other enquiries: johnsonxcorp@outlook.com
+Governing law: British Columbia, Canada.
+Permission requests and all other enquiries: altamardigitalstudio@gmail.com

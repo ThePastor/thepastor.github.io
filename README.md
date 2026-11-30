@@ -1,18 +1,16 @@
-# JohnsonX Labs — company website
+# Altamar Digital Studio — company website
 
-Live at **https://thepastor.github.io/**
+Live at https://thepastor.github.io/
 
-The home page of JohnsonX Labs, an independent software lab in Kamloops, BC. It
-describes, shows and links its apps:
+The website of Altamar Digital Studio, a registered business in Kamloops, BC. It
+presents the studio's two sides: websites for small businesses (`studio/`, with sample
+templates and a free-mockup request form) and the studio's own web apps (Read Fast,
+UNI Made EZ, Vamos and Syllabus Desk).
 
-- [Read Fast](https://thepastor.github.io/read-fast/) — speed reading
-- [UNI Made EZ](https://thepastor.github.io/uni-made-ez/) — study tools
-- [Vamos](https://thepastor.github.io/vamos/) — language learning
-- [Syllabus Desk](https://thepastor.github.io/syllabus-desk/) — term planning
+Static HTML, CSS and a little JavaScript, served by GitHub Pages. Brand files (logos,
+icons, social image) are in `brand/`.
 
-A static site: one `index.html`, screenshots in `images/`, served by GitHub Pages
-from the `main` branch. There is no build step.
+Contact: altamardigitalstudio@gmail.com
 
-Contact: johnsonxcorp@outlook.com
-
-Copyright (c) 2026 Anndy Johnson (JohnsonX Labs). All rights reserved. See [LICENSE](LICENSE).
+Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.
+See [LICENSE](LICENSE).

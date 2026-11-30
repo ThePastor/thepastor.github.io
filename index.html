@@ -1,107 +1,124 @@
 <!doctype html>
 <!--
-  JohnsonX Labs — company website
-  Copyright (c) 2026 Anndy Johnson (JohnsonX Labs). All rights reserved.
+  Altamar Digital Studio — company website
+  Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.
   This page's design, code and copy are proprietary. Viewing the source does not grant a licence
-  to copy, reuse or redistribute any part of it. See LICENSE. Enquiries: johnsonxcorp@outlook.com
+  to copy, reuse or redistribute any part of it. See LICENSE. Enquiries: altamardigitalstudio@gmail.com
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>JohnsonX Labs — independent software lab, Kamloops BC</title>
-<meta name="description" content="JohnsonX Labs is an independent software lab in Kamloops, BC, building small, well-made apps for reading, studying, languages and planning.">
+<title>Altamar Digital Studio — websites and apps, Kamloops BC</title>
+<meta name="description" content="Altamar Digital Studio builds websites for small businesses and makes its own web apps, from Kamloops, BC. See your new homepage free before you pay.">
 <link rel="canonical" href="https://thepastor.github.io/">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0D0F13" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F4F1" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08222D" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="JohnsonX Labs">
-<meta property="og:title" content="JohnsonX Labs — small apps, engineered to be used every day">
-<meta property="og:description" content="JohnsonX Labs is an independent software lab in Kamloops, BC, building small, well-made apps for reading, studying, languages and planning.">
+<meta property="og:site_name" content="Altamar Digital Studio">
+<meta property="og:title" content="Altamar Digital Studio — websites and apps, built in Kamloops">
+<meta property="og:description" content="Websites for small businesses and our own web apps, built from Kamloops, BC. See your new homepage free before you pay.">
 <meta property="og:url" content="https://thepastor.github.io/">
 <meta property="og:image" content="https://thepastor.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"JohnsonX Labs","url":"https://thepastor.github.io/","email":"johnsonxcorp@outlook.com","telephone":"+1-250-879-5043","logo":"https://thepastor.github.io/apple-touch-icon.png","address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"sameAs":["https://github.com/ThePastor"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Altamar Digital Studio","url":"https://thepastor.github.io/","email":"altamardigitalstudio@gmail.com","telephone":"+1-250-879-5043","logo":"https://thepastor.github.io/brand/icon-512.png","founder":{"@type":"Person","name":"Anndy Johnson"},"address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"sameAs":["https://github.com/ThePastor"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
+/* Layout: horizon-split hero (copy left, Kamloops-over-Caribbean scene right), then calm sand sections. */
 :root{
-  color-scheme:dark;
-  --ground:#0D0F13; --surface:#14171D; --raise:#1B1F27; --ink:#EEEFF2; --muted:#9AA1AD; --faint:#646B78; --rule:#252A34;
-  --gold:#EBB64E; --gold-text:#EBB64E; --on-gold:#17120A; --live:#5BC48A; --lab:#8E9BFF;
-  --shadow:0 24px 60px -30px rgba(0,0,0,.8);
+  color-scheme:light;
+  --ground:#F6F3EC; --surface:#FFFFFF; --raise:#EDF3F2; --ink:#0B2F3F; --muted:#4A5E66; --faint:#62757B; --rule:#DCE4E2;
+  --turq:#12A9B8; --turq-text:#0B7A86; --sea:#0A4D63; --sea-hover:#0C5E78; --on-sea:#FFFFFF;
+  --gold:#E1A23C; --gold-text:#8A5A0B; --sage:#7E8C5C; --sky:#CFEFF3; --live:#1E8A50; --lab:#7E8C5C;
+  --gold-text-brand:#0B7A86;
+  --shadow:0 24px 50px -30px rgba(11,47,63,.35);
   --display:"Outfit","Avenir Next","Segoe UI",system-ui,sans-serif;
-  --body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
-@media (prefers-color-scheme: light){
-  :root:not([data-theme="dark"]){
-    color-scheme:light;
-    --ground:#F4F4F1; --surface:#FFFFFF; --raise:#EFEEE9; --ink:#14161B; --muted:#545B67; --faint:#8A909B; --rule:#DDDCD5;
-    --gold:#EBB64E; --gold-text:#9A6B08; --on-gold:#17120A; --live:#1E8A50; --lab:#4B57C8;
-    --shadow:0 24px 50px -32px rgba(20,22,27,.35);
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#08222D; --surface:#0D2E3B; --raise:#123A49; --ink:#F4EEE2; --muted:#A7BCC1; --faint:#8AA2A8; --rule:#1C4554;
+    --turq-text:#5CD3DB; --sea:#12A9B8; --sea-hover:#2BBDCB; --on-sea:#06242F; --gold-text:#E8B45A; --live:#5BC48A; --lab:#A9B884;
+    --shadow:0 24px 60px -30px rgba(0,0,0,.7);
   }
 }
-:root[data-theme="light"]{
-  color-scheme:light;
-  --ground:#F4F4F1; --surface:#FFFFFF; --raise:#EFEEE9; --ink:#14161B; --muted:#545B67; --faint:#8A909B; --rule:#DDDCD5;
-  --gold:#EBB64E; --gold-text:#9A6B08; --on-gold:#17120A; --live:#1E8A50; --lab:#4B57C8;
-  --shadow:0 24px 50px -32px rgba(20,22,27,.35);
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#08222D; --surface:#0D2E3B; --raise:#123A49; --ink:#F4EEE2; --muted:#A7BCC1; --faint:#8AA2A8; --rule:#1C4554;
+  --turq-text:#5CD3DB; --sea:#12A9B8; --sea-hover:#2BBDCB; --on-sea:#06242F; --gold-text:#E8B45A; --live:#5BC48A; --lab:#A9B884;
+  --shadow:0 24px 60px -30px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 img{max-width:100%}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;padding:0 24px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));-webkit-font-smoothing:antialiased}
 .shell{max-width:1140px;margin:0 auto}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+:focus-visible{outline:2px solid var(--turq);outline-offset:3px;border-radius:4px}
 
-/* wordmark */
-.wm{font-family:var(--display);font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.wm .x{color:var(--gold-text)}
+/* Altamar lockup */
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:34px;height:34px;flex:none;display:block}
+.brand-txt{display:flex;flex-direction:column;line-height:1}
+.brand-txt b{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.03em}
+.brand-txt small{font-family:var(--body);font-weight:600;font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-text);margin-top:4px}
+
+.brand-txt small{color:var(--turq-text)}
 
 /* header */
 header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--ground) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);margin:0 -24px;padding:0 24px}
-header.bar .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-header.bar .wm{font-size:19px;text-decoration:none}
-header.bar nav{display:flex;gap:26px;font-size:14.5px}
+header.bar .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+header.bar nav{display:flex;gap:24px;font-size:14.5px}
 header.bar nav a{text-decoration:none;color:var(--muted)}
 header.bar nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;border-radius:8px;padding:11px 18px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;border-radius:999px;padding:11px 20px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-1px)}
-.btn.primary{background:var(--gold);color:var(--on-gold)}
+.btn.primary{background:var(--sea);color:var(--on-sea)}
+.btn.primary:hover{background:var(--sea-hover)}
 .btn.ghost{border-color:var(--rule);color:var(--ink);background:transparent}
 .btn.ghost:hover{background:var(--raise)}
-header.bar .btn{padding:8px 14px;font-size:14px}
+header.bar .btn{padding:8px 16px;font-size:14px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding-block:88px 72px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-block:80px 72px}
 .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.eyebrow b{color:var(--gold-text);font-weight:500}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6.2vw,72px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 22px;text-wrap:balance}
-h1 .br{color:var(--gold-text);font-weight:500}
-.hero p.lede{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 30px}
+.eyebrow b{color:var(--turq-text);font-weight:500}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6vw,70px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 22px;text-wrap:balance}
+h1 .tide{color:var(--turq-text)}
+.hero p.lede{font-size:19px;color:var(--muted);max-width:50ch;margin:0 0 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 
-.index{background:var(--surface);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
-.index .head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--rule);font-family:var(--mono);font-size:12px;color:var(--faint);letter-spacing:.04em}
-.index ol{list-style:none;margin:0;padding:6px 0}
-.index li a,.index li .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 18px;text-decoration:none}
-.index li a:hover{background:var(--raise)}
-.index .nm{font-family:var(--display);font-weight:600;font-size:17px}
-.index .cat{display:block;font-size:13px;color:var(--muted);font-family:var(--body);font-weight:400}
-.status{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:var(--muted)}
-.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--live);box-shadow:0 0 0 3px color-mix(in srgb,var(--live) 22%,transparent)}
-.status.lab::before{background:var(--lab);box-shadow:0 0 0 3px color-mix(in srgb,var(--lab) 22%,transparent)}
-.index .foot{padding:12px 18px;border-top:1px solid var(--rule);font-size:13px;color:var(--faint)}
+.scene{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:6/5;max-width:100%;background:var(--sky)}
+.scene svg{display:block;width:100%;height:100%}
+.scene .w{animation:drift 9s ease-in-out infinite alternate}
+.scene .w2{animation-duration:12s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+.scene .note{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:color-mix(in srgb,#FFFFFF 92%,transparent);color:#0B2F3F;border-radius:14px;padding:12px 16px;font-size:14px}
+.scene .note b{font-family:var(--display);font-size:16px}
+.scene .note span{color:#4A5E66}
+.scene .coords{position:absolute;top:16px;left:18px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:#0B2F3F;background:color-mix(in srgb,#FFFFFF 70%,transparent);border-radius:999px;padding:4px 10px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.svc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:30px;text-decoration:none;color:inherit;transition:transform .2s ease,border-color .2s ease}
+.svc:hover{transform:translateY(-3px);border-color:var(--turq)}
+.svc .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--turq-text);text-transform:uppercase}
+.svc h3{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;line-height:1.1}
+.svc p{color:var(--muted);margin:0}
+.svc .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--ink)}
+.svc.web{border-top:5px solid var(--turq)}
+.svc.apps{border-top:5px solid var(--gold)}
 
 /* sections */
 section.block{padding-block:72px;border-top:1px solid var(--rule)}
@@ -114,63 +131,64 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,42px);let
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
 
 .work{display:grid;gap:28px}
-.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:28px}
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:28px}
 .proj:nth-child(even) .shot{order:2}
-.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--rule);background:var(--raise);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s ease}
+.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--rule);background:var(--raise);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s ease}
 .shot:hover{transform:translateY(-3px)}
 .shot .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--rule);background:var(--raise)}
 .shot .chrome i{width:9px;height:9px;border-radius:50%;background:var(--rule);display:block}
 .shot .chrome span{margin-left:10px;font-family:var(--mono);font-size:11.5px;color:var(--faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.proj .tag{font-family:var(--mono);font-size:12px;color:var(--gold-text);letter-spacing:.04em}
+.proj .tag{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.04em}
 .proj h3{font-family:var(--display);font-weight:700;font-size:32px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.1}
 .proj .one{font-size:18px;color:var(--ink);margin:0 0 14px;font-weight:500}
 .proj p{color:var(--muted);margin:0 0 16px;max-width:52ch}
 .proj ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
 .proj li{padding-left:22px;position:relative;font-size:15.5px}
-.proj li::before{content:"";position:absolute;left:3px;top:.62em;width:9px;height:1.5px;background:var(--gold)}
+.proj li::before{content:"";position:absolute;left:2px;top:.55em;width:11px;height:6px;border-bottom:2px solid var(--turq);border-radius:0 0 8px 8px}
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
-.facts span{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px solid var(--rule);padding:4px 9px;border-radius:6px}
-.open{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;color:var(--ink);border-bottom:1.5px solid var(--gold);padding-bottom:2px}
-.open:hover{color:var(--gold-text)}
+.facts span{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px solid var(--rule);padding:4px 9px;border-radius:999px}
+.open{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--turq);padding-bottom:2px}
+.open:hover{color:var(--turq-text)}
 
-/* lab */
+.status{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:var(--muted)}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--live);box-shadow:0 0 0 3px color-mix(in srgb,var(--live) 22%,transparent)}
+.status.lab::before{background:var(--lab);box-shadow:0 0 0 3px color-mix(in srgb,var(--lab) 22%,transparent)}
+
 .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.lab-card{border:1px dashed var(--rule);border-radius:14px;padding:26px;background:transparent}
+.lab-card{border:1px dashed var(--rule);border-radius:18px;padding:26px}
 .lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
 .lab-card h3{font-family:var(--display);font-size:24px;font-weight:700;margin:0;letter-spacing:-.015em}
 .lab-card p{color:var(--muted);margin:0 0 14px}
 .lab-card .stack{font-family:var(--mono);font-size:12px;color:var(--faint)}
 
-/* principles */
-.prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:18px;overflow:hidden}
 .prin > div{padding:26px 22px;border-right:1px solid var(--rule);background:var(--surface)}
 .prin > div:last-child{border-right:0}
-.prin .k{font-family:var(--mono);font-size:12px;color:var(--gold-text);letter-spacing:.04em}
+.prin .k{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.04em}
 .prin h4{font-family:var(--display);font-size:19px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
 .prin p{color:var(--muted);font-size:15px;margin:0}
 
-/* about/contact */
 .about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
 .about p{color:var(--muted);max-width:58ch;font-size:17.5px}
 .about p strong{color:var(--ink);font-weight:600}
-.contact{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:26px}
+.name-note{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px;border-radius:16px;background:var(--raise)}
+.name-note .brand-mark{width:44px;height:44px}
+.name-note p{margin:0;font-size:15.5px}
+.contact{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:26px}
 .contact h3{font-family:var(--display);font-size:24px;margin:0 0 6px;font-weight:700}
 .contact p{color:var(--muted);font-size:15.5px;margin:0 0 18px}
 .line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
 .line .lbl{font-family:var(--mono);font-size:11.5px;color:var(--faint);text-transform:uppercase;letter-spacing:.06em;display:block}
 .line .val{font-weight:600;overflow-wrap:anywhere;user-select:all}
-.copy{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:6px;padding:6px 10px;cursor:pointer;white-space:nowrap}
+.copy{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
 .copy:hover{background:var(--raise)}
 
-.studio-band{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:32px;border-radius:16px;border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 8%,var(--surface));text-decoration:none;color:inherit}
-.studio-band p{color:var(--muted);max-width:56ch;margin:12px 0 0}
-.studio-band:hover .btn{transform:translateY(-1px)}
-footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--faint);font-size:13.5px}
-footer.foot .wm{color:var(--ink);font-size:16px}
+footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;color:var(--faint);font-size:13.5px}
 
 @media (max-width:920px){
-  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:56px 48px}
+  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:52px 48px}
+  .services{grid-template-columns:minmax(0,1fr)}
   .proj{grid-template-columns:minmax(0,1fr);gap:24px;padding:20px}
   .proj:nth-child(even) .shot{order:0}
   .prin{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -179,7 +197,7 @@ footer.foot .wm{color:var(--ink);font-size:16px}
   .about{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:640px){
-  body{padding:0 16px}
+  body{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
   header.bar{margin:0 -16px;padding:0 16px}
   header.bar nav{display:none}
   .lab-grid{grid-template-columns:minmax(0,1fr)}
@@ -189,58 +207,80 @@ footer.foot .wm{color:var(--ink);font-size:16px}
   .proj h3{font-size:27px}
   section.block{padding-block:56px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.scene .w{animation:none}}
 </style>
 </head>
 <body>
 <header class="bar">
   <div class="shell">
-    <a class="wm" href="#top" aria-label="JohnsonX Labs home">Johnson<span class="x">[X]</span> Labs</a>
+    <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hhc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hhm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hhc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hhm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
     <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#lab">In the lab</a>
+      <a href="studio/">Websites</a>
+      <a href="#apps">Apps</a>
       <a href="#approach">Approach</a>
-      <a href="studio/">Studio</a>
+      <a href="#about">About</a>
       <a href="legal/">Legal</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <a class="btn ghost" href="#contact">Get in touch</a>
+    <a class="btn primary" href="studio/#contact">Free mockup</a>
   </div>
 </header>
 
 <main class="shell" id="top">
   <section class="hero">
     <div>
-      <div class="eyebrow"><b>[X]</b> Independent software lab · Kamloops, BC</div>
-      <h1>Small apps, engineered to be <span class="br">used every day.</span></h1>
-      <p class="lede">JohnsonX Labs builds focused web apps for reading, studying, learning languages and planning a term. They open in any browser, install like a phone app, and keep what you put in them private.</p>
+      <div class="eyebrow"><b>~</b> Altamar Digital Studio · Kamloops, BC</div>
+      <h1>Websites and apps, built with <span class="tide">open-water clarity.</span></h1>
+      <p class="lede">Altamar Digital Studio builds fast, modern websites for small businesses and makes its own everyday web apps. You see your new homepage free, on your phone, before you pay anything.</p>
       <div class="cta">
-        <a class="btn primary" href="#work">See the work →</a>
-        <a class="btn ghost" href="studio/">Need a website? →</a>
+        <a class="btn primary" href="studio/#contact">Get a free website mockup →</a>
+        <a class="btn ghost" href="#apps">See our apps</a>
       </div>
     </div>
 
-    <div class="index" aria-label="Product index">
-      <div class="head"><span>PRODUCT INDEX</span><span>4 LIVE · 2 IN LAB</span></div>
-      <ol>
-        <li><a href="#read-fast"><span><span class="nm">Read Fast</span><span class="cat">Speed reading</span></span><span class="status">LIVE</span></a></li>
-        <li><a href="#uni-made-ez"><span><span class="nm">UNI Made EZ</span><span class="cat">Study tools</span></span><span class="status">LIVE</span></a></li>
-        <li><a href="#vamos"><span><span class="nm">Vamos</span><span class="cat">Language learning</span></span><span class="status">LIVE</span></a></li>
-        <li><a href="#syllabus-desk"><span><span class="nm">Syllabus Desk</span><span class="cat">Term planning</span></span><span class="status">LIVE</span></a></li>
-        <li><a href="#lab"><span><span class="nm">Invest EZ</span><span class="cat">Trading research</span></span><span class="status lab">IN LAB</span></a></li>
-        <li><a href="#lab"><span><span class="nm">AcquireCanada</span><span class="cat">Business acquisition</span></span><span class="status lab">IN LAB</span></a></li>
-      </ol>
-      <div class="foot">Every live app is free to open. No download needed.</div>
+    <figure class="scene" aria-label="Illustration: Kamloops benchlands above a turquoise Caribbean sea" style="margin:0">
+      <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FDDE6"/><stop offset="1" stop-color="#E8F7F8"/></linearGradient>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FC6D1"/><stop offset=".55" stop-color="#12A9B8"/><stop offset="1" stop-color="#0A4D63"/></linearGradient>
+        </defs>
+        <rect width="600" height="500" fill="url(#sky)"/>
+        <circle cx="452" cy="132" r="40" fill="#E1A23C"/>
+        <path d="M0 268 L0 196 L96 196 L136 150 L236 150 L272 190 L600 190 L600 268 Z" fill="#7E8C5C"/>
+        <path d="M0 268 L0 236 L250 236 L300 178 L430 178 L470 226 L600 226 L600 268 Z" fill="#E1A23C"/>
+        <path d="M0 268 L0 252 L600 252 L600 268 Z" fill="#C98E2F"/>
+        <rect y="268" width="600" height="232" fill="url(#sea)"/>
+        <g class="w"><path d="M-60 318 q40 -22 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#E8F7F8" stroke-width="7" stroke-linecap="round" opacity=".9"/></g>
+        <g class="w w2"><path d="M-60 372 q50 -26 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#CFEFF3" stroke-width="6" stroke-linecap="round" opacity=".55"/></g>
+      </svg>
+      <span class="coords">50.67° N · 120.33° W</span>
+      <figcaption class="note"><b>Free homepage mockup</b><span>Ready in about 2 business days</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="block" id="services" aria-label="What we do">
+    <div class="services">
+      <a class="svc web" href="studio/">
+        <span class="k">Websites · for local business</span>
+        <h3>A website that brings in customers</h3>
+        <p>Menu-first sites for cafés, book-first sites for barbers and salons, call-first sites for trades. Clear prices from $150, and a free mockup before you commit.</p>
+        <span class="go">Templates &amp; pricing →</span>
+      </a>
+      <a class="svc apps" href="#apps">
+        <span class="k">Apps · free to open</span>
+        <h3>Small apps, used every day</h3>
+        <p>Read Fast, UNI Made EZ, Vamos and Syllabus Desk run in any browser, install like phone apps and keep what you put in them private.</p>
+        <span class="go">See the apps →</span>
+      </a>
     </div>
   </section>
 
-  <section class="block" id="work">
+  <section class="block" id="apps">
     <div class="sec-head">
       <div>
         <div class="eyebrow">Live products</div>
-        <h2>The work</h2>
+        <h2>Our apps</h2>
       </div>
-      <div class="chips" role="group" aria-label="Filter projects">
+      <div class="chips" role="group" aria-label="Filter apps">
         <button class="chip" type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
         <button class="chip" type="button" id="f-learn" data-f="learn" aria-pressed="false">Learning</button>
         <button class="chip" type="button" id="f-read" data-f="read" aria-pressed="false">Reading</button>
@@ -335,18 +375,18 @@ footer.foot .wm{color:var(--ink);font-size:16px}
     <div class="sec-head">
       <div>
         <div class="eyebrow">In development</div>
-        <h2>In the lab</h2>
+        <h2>In the works</h2>
       </div>
       <p>Larger systems being built and tested before release. Not available to the public yet.</p>
     </div>
     <div class="lab-grid">
       <div class="lab-card">
-        <div class="top"><h3>Invest EZ</h3><span class="status lab">IN LAB</span></div>
+        <div class="top"><h3>Invest EZ</h3><span class="status lab">IN DEVELOPMENT</span></div>
         <p>A systematic swing-trading research desk. It generates daily trade ideas and learns from its own results. It runs on paper trading only while the strategy is being proven.</p>
         <div class="stack">Desktop app · Python agents</div>
       </div>
       <div class="lab-card">
-        <div class="top"><h3>AcquireCanada</h3><span class="status lab">IN LAB</span></div>
+        <div class="top"><h3>AcquireCanada</h3><span class="status lab">IN DEVELOPMENT</span></div>
         <p>A platform for buying and selling Canadian businesses, with an AI deal assistant and a First Nations business module built on FPIC principles.</p>
         <div class="stack">Next.js · TypeScript · PostgreSQL</div>
       </div>
@@ -359,40 +399,30 @@ footer.foot .wm{color:var(--ink);font-size:16px}
         <div class="eyebrow">Approach</div>
         <h2>How we build</h2>
       </div>
-      <p>The same rules hold for every product, from a speed reader to a study app.</p>
+      <p>The same rules hold for a client's website and for our own apps.</p>
     </div>
     <div class="prin">
-      <div><div class="k">[ 01 ]</div><h4>Opens anywhere</h4><p>Every app runs in the browser. No app store, no account needed to start.</p></div>
-      <div><div class="k">[ 02 ]</div><h4>Private by default</h4><p>Books and study files are read in your browser, not stored on our servers.</p></div>
-      <div><div class="k">[ 03 ]</div><h4>Installs like an app</h4><p>Add any product to your home screen and it opens full-screen, like a native app.</p></div>
-      <div><div class="k">[ 04 ]</div><h4>Always shipping</h4><p>Updates go straight to the live app. There's never a new version to download.</p></div>
+      <div><div class="k">[ 01 ]</div><h4>Opens anywhere</h4><p>Everything runs in the browser. No app store, no account needed to start.</p></div>
+      <div><div class="k">[ 02 ]</div><h4>Private by default</h4><p>We collect only what's needed, and keep files in your browser wherever we can.</p></div>
+      <div><div class="k">[ 03 ]</div><h4>Fast on phones</h4><p>Lightweight pages that load quickly on a phone with one bar of signal.</p></div>
+      <div><div class="k">[ 04 ]</div><h4>Always looked after</h4><p>Updates go straight to the live site or app. Nothing to download.</p></div>
     </div>
   </section>
 
-  <section class="block" id="studio">
-    <a class="studio-band" href="studio/">
-      <div>
-        <div class="eyebrow">JohnsonX Studio</div>
-        <h2>Need a website for your business?</h2>
-        <p>JohnsonX Studio is a separate web design service from the same maker. It builds fast, modern sites for small businesses, and you see your new homepage free before you pay anything.</p>
-      </div>
-      <span class="btn primary">See templates &amp; pricing →</span>
-    </a>
-  </section>
-
-  <section class="block" id="contact">
+  <section class="block" id="about">
     <div class="about">
       <div>
         <div class="eyebrow">About</div>
-        <h2>Built in Kamloops</h2>
-        <p style="margin-top:18px"><strong>JohnsonX Labs is an independent software lab in Kamloops, British Columbia.</strong> It started with a simple question: what small tool would make this easier? The answers became Read Fast, UNI Made EZ, Vamos and Syllabus Desk.</p>
-        <p>Every product is designed, built and maintained in-house, with the same care whether ten people use it or ten thousand.</p>
+        <h2>From the Caribbean to Kamloops</h2>
+        <p style="margin-top:18px"><strong>Altamar Digital Studio is a registered business in Kamloops, British Columbia, run by developer Anndy Johnson.</strong> Anndy grew up in the Bahamas and now builds from the Thompson Valley, so the studio carries a bit of both: clear Caribbean water and the gold benchlands above the river.</p>
+        <p>Every website and app is designed, built and maintained in-house. You deal directly with the person doing the work.</p>
+        <div class="name-note"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hnc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hnm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hnc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hnm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><p><strong>Why "Altamar"?</strong> In Spanish, <em>alta mar</em> means the open sea: far from shore, where the water is clearest and the horizon goes on.</p></div>
       </div>
-      <div class="contact">
+      <div class="contact" id="contact">
         <h3>Work with us</h3>
-        <p>Have an idea for a tool, want a custom build, or found a bug? Get in touch.</p>
+        <p>Need a website, have an idea for a tool, or found a bug in one of our apps? Get in touch.</p>
         <div class="line">
-          <div><span class="lbl">Email</span><span class="val" id="email">johnsonxcorp@outlook.com</span></div>
+          <div><span class="lbl">Email</span><span class="val" id="email">altamardigitalstudio@gmail.com</span></div>
           <button class="copy" type="button" id="copy-email">Copy</button>
         </div>
         <div class="line">
@@ -411,8 +441,8 @@ footer.foot .wm{color:var(--ink);font-size:16px}
   </section>
 
   <footer class="foot">
-    <span class="wm">Johnson<span class="x">[X]</span> Labs</span>
-    <span>© 2026 Anndy Johnson, operating as JohnsonX Labs. All rights reserved. · <a href="legal/">Legal &amp; privacy</a></span>
+    <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hfc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hfm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hfc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hfm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
+    <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. · <a href="legal/">Legal &amp; privacy</a></span>
   </footer>
 </main>
 
@@ -427,14 +457,13 @@ footer.foot .wm{color:var(--ink);font-size:16px}
       cards.forEach(function(card){card.hidden=!(f==='all'||card.getAttribute('data-cat')===f);});
     });
   });
-  var pb=document.getElementById('copy-phone');pb.addEventListener('click',function(){try{navigator.clipboard.writeText('250-879-5043').then(function(){pb.textContent='Copied';setTimeout(function(){pb.textContent='Copy';},1600);},function(){});}catch(e){}});
-  var btn=document.getElementById('copy-email');
-  btn.addEventListener('click',function(){
-    var t=document.getElementById('email').textContent;
-    function done(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy';},1600);}
-    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected';setTimeout(function(){btn.textContent='Copy';},1600);}
-    try{navigator.clipboard.writeText(t).then(done,fallback);}catch(e){fallback();}
-  });
+  function wire(id,text,el){var b=document.getElementById(id);b.addEventListener('click',function(){
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);}
+    function fallback(){if(!el)return;var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected';setTimeout(function(){b.textContent='Copy';},1600);}
+    try{navigator.clipboard.writeText(text).then(done,fallback);}catch(e){fallback();}
+  });}
+  wire('copy-email','altamardigitalstudio@gmail.com',document.getElementById('email'));
+  wire('copy-phone','250-879-5043',null);
 })();
 </script>
 </body>
