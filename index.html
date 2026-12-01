@@ -10,18 +10,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Altamar Digital Studio — websites and apps, Kamloops BC</title>
-<meta name="description" content="Altamar Digital Studio builds websites for small businesses and makes its own web apps, from Kamloops, BC. See your new homepage free before you pay.">
+<meta name="description" content="Altamar Digital Studio is a Kamloops web studio with Bahamian roots. We build websites for small businesses and make our own everyday web apps. See your new homepage free before you pay.">
 <link rel="canonical" href="https://thepastor.github.io/">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#08222D" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Altamar Digital Studio">
-<meta property="og:title" content="Altamar Digital Studio — websites and apps, built in Kamloops">
-<meta property="og:description" content="Websites for small businesses and our own web apps, built from Kamloops, BC. See your new homepage free before you pay.">
+<meta property="og:title" content="Altamar Digital Studio — where the open sea meets the benchlands">
+<meta property="og:description" content="A Kamloops studio with Bahamian roots. Websites for small businesses and our own web apps. See your new homepage free before you pay.">
 <meta property="og:url" content="https://thepastor.github.io/">
 <meta property="og:image" content="https://thepastor.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -30,42 +29,31 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Altamar Digital Studio","url":"https://thepastor.github.io/","email":"altamardigitalstudio@gmail.com","telephone":"+1-250-879-5043","logo":"https://thepastor.github.io/brand/icon-512.png","founder":{"@type":"Person","name":"Anndy Johnson"},"address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"sameAs":["https://github.com/ThePastor"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: horizon-split hero (copy left, Kamloops-over-Caribbean scene right), then calm sand sections. */
+/* Layout: Tidewater — a full-bleed landscape hero (benchlands dropping into Bahamian shallows), a numbers strip,
+   then warm-sand sections with white cards. Fraunces for headlines, Outfit for the logo, Inter for text. */
 :root{
   color-scheme:light;
   --ground:#F6F3EC; --surface:#FFFFFF; --raise:#EDF3F2; --ink:#0B2F3F; --muted:#4A5E66; --faint:#62757B; --rule:#DCE4E2;
   --turq:#12A9B8; --turq-text:#0B7A86; --sea:#0A4D63; --sea-hover:#0C5E78; --on-sea:#FFFFFF;
   --gold:#E1A23C; --gold-text:#8A5A0B; --sage:#7E8C5C; --sky:#CFEFF3; --live:#1E8A50; --lab:#7E8C5C;
-  --gold-text-brand:#0B7A86;
   --shadow:0 24px 50px -30px rgba(11,47,63,.35);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
   --display:"Outfit","Avenir Next","Segoe UI",system-ui,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme:dark;
-    --ground:#08222D; --surface:#0D2E3B; --raise:#123A49; --ink:#F4EEE2; --muted:#A7BCC1; --faint:#8AA2A8; --rule:#1C4554;
-    --turq-text:#5CD3DB; --sea:#12A9B8; --sea-hover:#2BBDCB; --on-sea:#06242F; --gold-text:#E8B45A; --live:#5BC48A; --lab:#A9B884;
-    --shadow:0 24px 60px -30px rgba(0,0,0,.7);
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --ground:#08222D; --surface:#0D2E3B; --raise:#123A49; --ink:#F4EEE2; --muted:#A7BCC1; --faint:#8AA2A8; --rule:#1C4554;
-  --turq-text:#5CD3DB; --sea:#12A9B8; --sea-hover:#2BBDCB; --on-sea:#06242F; --gold-text:#E8B45A; --live:#5BC48A; --lab:#A9B884;
-  --shadow:0 24px 60px -30px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 img{max-width:100%}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));-webkit-font-smoothing:antialiased}
-.shell{max-width:1140px;margin:0 auto}
+.shell{max-width:1180px;margin:0 auto}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--turq);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px;z-index:20}
+.skip:focus{left:16px}
 
 /* Altamar lockup */
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
@@ -78,76 +66,96 @@ a{color:inherit}
 
 /* header */
 header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--ground) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);margin:0 -24px;padding:0 24px}
-header.bar .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-header.bar nav{display:flex;gap:24px;font-size:14.5px}
+header.bar .shell{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+header.bar nav{display:flex;gap:26px;font-size:14.5px}
 header.bar nav a{text-decoration:none;color:var(--muted)}
 header.bar nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;border-radius:999px;padding:11px 20px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;border-radius:999px;padding:12px 22px;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-1px)}
 .btn.primary{background:var(--sea);color:var(--on-sea)}
 .btn.primary:hover{background:var(--sea-hover)}
-.btn.ghost{border-color:var(--rule);color:var(--ink);background:transparent}
+.btn.ghost{border-color:#C9D5D2;color:var(--ink);background:#fff}
 .btn.ghost:hover{background:var(--raise)}
-header.bar .btn{padding:8px 16px;font-size:14px}
+header.bar .btn{padding:9px 18px;font-size:14px}
+
+/* type */
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.eyebrow b{color:var(--turq-text);font-weight:500}
+h1,h2,h3.serif{font-family:var(--serif);font-weight:600;font-variation-settings:"opsz" 120;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,76px);line-height:1.02;letter-spacing:-.025em;margin:16px 0 20px}
+h1 em,h2 em{font-style:italic;color:var(--sea)}
+h2{font-size:clamp(32px,4.2vw,48px);letter-spacing:-.02em;line-height:1.06;margin:10px 0 0}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-block:80px 72px}
-.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.eyebrow b{color:var(--turq-text);font-weight:500}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,6vw,70px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 22px;text-wrap:balance}
-h1 .tide{color:var(--turq-text)}
-.hero p.lede{font-size:19px;color:var(--muted);max-width:50ch;margin:0 0 30px}
+.hero{position:relative;margin-top:28px;border-radius:30px;overflow:hidden;min-height:660px;background:linear-gradient(180deg,#FBF3E2 0%,#EEF7F3 52%,#CFEFF3 100%);isolation:isolate}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.hero .hcopy{position:relative;max-width:860px;padding:64px 0 0 64px}
+.hero h1{max-width:15ch}
+.hero .eyebrow{color:#7A4E0B}
+.hero p.lede{font-size:19px;line-height:1.6;color:#23434F;margin:0 0 28px;max-width:44ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
+.coords{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:rgba(255,255,255,.8);border-radius:999px;padding:5px 11px;color:var(--ink)}
+.coords.k{top:22px;right:22px}
+.coords.n{left:22px;bottom:22px}
+.hero .tag{position:absolute;right:24px;bottom:24px;background:#fff;border-radius:16px;padding:14px 18px;font-size:14px;color:var(--muted);box-shadow:0 20px 40px -24px rgba(11,47,63,.5)}
+.hero .tag b{display:block;font-family:var(--display);font-size:16px;color:var(--ink)}
+.scene .w{animation:drift 10s ease-in-out infinite alternate}
+.scene .w2{animation-duration:14s;animation-direction:alternate-reverse}
+@keyframes drift{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
 
-.scene{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:6/5;max-width:100%;background:var(--sky)}
-.scene svg{display:block;width:100%;height:100%}
-.scene .w{animation:drift 9s ease-in-out infinite alternate}
-.scene .w2{animation-duration:12s;animation-direction:alternate-reverse}
-@keyframes drift{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
-.scene .note{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:color-mix(in srgb,#FFFFFF 92%,transparent);color:#0B2F3F;border-radius:14px;padding:12px 16px;font-size:14px}
-.scene .note b{font-family:var(--display);font-size:16px}
-.scene .note span{color:#4A5E66}
-.scene .coords{position:absolute;top:16px;left:18px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:#0B2F3F;background:color-mix(in srgb,#FFFFFF 70%,transparent);border-radius:999px;padding:4px 10px}
+/* numbers strip */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:0;margin-top:22px;background:var(--surface);border:1px solid var(--rule);border-radius:22px;overflow:hidden}
+.stats > div{padding:22px 26px;border-right:1px solid var(--rule)}
+.stats > div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--serif);font-weight:600;font-size:34px;line-height:1;letter-spacing:-.02em}
+.stats span{display:block;margin-top:8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.stats .note{display:flex;align-items:center;gap:14px;background:var(--raise)}
+.stats .note .brand-mark{width:40px;height:40px}
+.stats .note p{margin:0;font-size:14.5px;color:var(--muted)}
+.stats .note strong{color:var(--ink)}
 
 /* services */
-.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.svc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:30px;text-decoration:none;color:inherit;transition:transform .2s ease,border-color .2s ease}
-.svc:hover{transform:translateY(-3px);border-color:var(--turq)}
-.svc .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--turq-text);text-transform:uppercase}
-.svc h3{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:-.02em;margin:0;line-height:1.1}
-.svc p{color:var(--muted);margin:0}
-.svc .go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--ink)}
-.svc.web{border-top:5px solid var(--turq)}
-.svc.apps{border-top:5px solid var(--gold)}
-
-/* sections */
-section.block{padding-block:72px;border-top:1px solid var(--rule)}
-.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
-h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,42px);letter-spacing:-.025em;line-height:1.1;margin:10px 0 0;text-wrap:balance}
+section.block{padding-block:84px;border-top:1px solid var(--rule)}
+section.first{border-top:0;padding-top:64px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:38px}
 .sec-head p{color:var(--muted);max-width:46ch;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:30px;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.svc .k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--turq-text);text-transform:uppercase}
+.svc h3{font-family:var(--serif);font-weight:600;font-size:28px;letter-spacing:-.015em;margin:0;line-height:1.1}
+.svc p{color:var(--muted);margin:0}
+.svc .price{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--ink);margin-top:4px}
+.svc .price small{font-family:var(--body);font-size:13px;font-weight:500;color:var(--faint)}
+.svc .go{margin-top:auto;padding-top:10px;font-weight:600;color:var(--ink)}
+.svc.web{border-top:6px solid var(--turq)}
+.svc.apps{border-top:6px solid var(--gold)}
+.svc.care{border-top:6px solid var(--sage)}
+.svc.care .k{color:#5E6B3E}
 
+/* apps */
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:var(--mono);font-size:12.5px;padding:7px 13px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--muted);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
-
+.chip{font-family:var(--mono);font-size:12.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .work{display:grid;gap:28px}
-.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:28px}
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:26px;padding:30px;position:relative;overflow:hidden}
+.proj::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--accent,var(--turq))}
 .proj:nth-child(even) .shot{order:2}
-.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--rule);background:var(--raise);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s ease}
+.shot{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--rule);background:var(--raise);text-decoration:none;box-shadow:var(--shadow);transition:transform .25s ease}
 .shot:hover{transform:translateY(-3px)}
 .shot .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--rule);background:var(--raise)}
-.shot .chrome i{width:9px;height:9px;border-radius:50%;background:var(--rule);display:block}
+.shot .chrome i{width:9px;height:9px;border-radius:50%;background:#C9D5D2;display:block}
 .shot .chrome span{margin-left:10px;font-family:var(--mono);font-size:11.5px;color:var(--faint);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.proj .tag{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.04em}
-.proj h3{font-family:var(--display);font-weight:700;font-size:32px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.1}
-.proj .one{font-size:18px;color:var(--ink);margin:0 0 14px;font-weight:500}
+.proj .tag{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.08em;text-transform:uppercase}
+.proj h3{font-family:var(--serif);font-weight:600;font-size:36px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.05}
+.proj .one{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--sea);margin:0 0 14px}
 .proj p{color:var(--muted);margin:0 0 16px;max-width:52ch}
 .proj ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
-.proj li{padding-left:22px;position:relative;font-size:15.5px}
-.proj li::before{content:"";position:absolute;left:2px;top:.55em;width:11px;height:6px;border-bottom:2px solid var(--turq);border-radius:0 0 8px 8px}
+.proj li{padding-left:24px;position:relative;font-size:15.5px}
+.proj li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-bottom:2px solid var(--turq);border-radius:0 0 8px 8px}
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
-.facts span{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px solid var(--rule);padding:4px 9px;border-radius:999px}
+.facts span{font-family:var(--mono);font-size:11.5px;color:var(--muted);border:1px solid var(--rule);padding:4px 10px;border-radius:999px}
 .open{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;color:var(--ink);border-bottom:2px solid var(--turq);padding-bottom:2px}
 .open:hover{color:var(--turq-text)}
 
@@ -156,69 +164,106 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,42px);let
 .status.lab::before{background:var(--lab);box-shadow:0 0 0 3px color-mix(in srgb,var(--lab) 22%,transparent)}
 
 .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.lab-card{border:1px dashed var(--rule);border-radius:18px;padding:26px}
-.lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
-.lab-card h3{font-family:var(--display);font-size:24px;font-weight:700;margin:0;letter-spacing:-.015em}
+.lab-card{border:1.5px dashed #C9D5D2;border-radius:22px;padding:28px;background:color-mix(in srgb,#fff 45%,transparent)}
+.lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.lab-card h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;letter-spacing:-.015em}
 .lab-card p{color:var(--muted);margin:0 0 14px}
 .lab-card .stack{font-family:var(--mono);font-size:12px;color:var(--faint)}
 
-.prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:18px;overflow:hidden}
-.prin > div{padding:26px 22px;border-right:1px solid var(--rule);background:var(--surface)}
-.prin > div:last-child{border-right:0}
-.prin .k{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.04em}
-.prin h4{font-family:var(--display);font-size:19px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
+.prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.prin > div{padding:26px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--rule)}
+.prin .k{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.06em}
+.prin h4{font-family:var(--serif);font-size:21px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
 .prin p{color:var(--muted);font-size:15px;margin:0}
 
+/* about: two shores */
+.shores{display:grid;grid-template-columns:minmax(0,1fr) 110px minmax(0,1fr);align-items:stretch;margin-bottom:44px}
+.shore{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:17/10;margin:0}
+.shore svg{display:block;width:100%;height:100%}
+.shore figcaption{position:absolute;left:18px;bottom:16px;background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:13.5px;color:var(--ink)}
+.shore figcaption i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--faint);margin-left:6px;font-weight:400}
+.join{display:grid;place-items:center;position:relative}
+.join::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px dashed var(--turq)}
+.join .mk{position:relative;width:78px;height:78px;border-radius:50%;background:var(--ground);display:grid;place-items:center}
+.join .brand-mark{width:64px;height:64px}
 .about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
 .about p{color:var(--muted);max-width:58ch;font-size:17.5px}
 .about p strong{color:var(--ink);font-weight:600}
-.name-note{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px;border-radius:16px;background:var(--raise)}
+.name-note{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px 20px;border-radius:18px;background:var(--raise)}
 .name-note .brand-mark{width:44px;height:44px}
 .name-note p{margin:0;font-size:15.5px}
-.contact{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:26px}
-.contact h3{font-family:var(--display);font-size:24px;margin:0 0 6px;font-weight:700}
+.contact{background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:28px;border-top:6px solid var(--gold)}
+.contact h3{font-family:var(--serif);font-size:28px;margin:0 0 6px;font-weight:600}
 .contact p{color:var(--muted);font-size:15.5px;margin:0 0 18px}
 .line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
 .line .lbl{font-family:var(--mono);font-size:11.5px;color:var(--faint);text-transform:uppercase;letter-spacing:.06em;display:block}
 .line .val{font-weight:600;overflow-wrap:anywhere;user-select:all}
 .copy{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
 .copy:hover{background:var(--raise)}
+.contact .btn{margin-top:16px;width:100%;justify-content:center}
 
-footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;color:var(--faint);font-size:13.5px}
+/* footer */
+footer.site{margin:24px -24px 0;padding:56px 24px 28px;background:#0B2F3F;color:#CFE3E6;position:relative;overflow:hidden}
+footer.site .wave{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#12A9B8,#5CD3DB 45%,#E1A23C 55%,#7E8C5C)}
+footer.site .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer.site .brand{color:#F4EEE2}
+footer.site .brand-txt small{color:#5CD3DB}
+footer.site .tl{margin:14px 0 0;max-width:34ch;color:#A7BCC1;font-size:15px}
+footer.site h5{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+footer.site a{color:#E6F1F2;text-decoration:none}
+footer.site a:hover{color:#5CD3DB}
+footer.site .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid #1C4554;font-size:13.5px;color:#8AA2A8}
+footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em}
 
-@media (max-width:920px){
-  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-block:52px 48px}
+@media (max-width:980px){
+  .hero{min-height:0;display:flex;flex-direction:column}
+  .hero .scene{position:relative;inset:auto;height:300px;order:2}
+  .hero .hcopy{padding:48px 32px 8px;max-width:none}
+  .hero .tag{display:none}
+  .coords.n{bottom:18px;left:18px}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stats .note{grid-column:1/-1;border-top:1px solid var(--rule)}
   .services{grid-template-columns:minmax(0,1fr)}
-  .proj{grid-template-columns:minmax(0,1fr);gap:24px;padding:20px}
+  .proj{grid-template-columns:minmax(0,1fr);gap:24px;padding:22px 22px 26px 28px}
   .proj:nth-child(even) .shot{order:0}
   .prin{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .prin > div:nth-child(2){border-right:0}
-  .prin > div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
   .about{grid-template-columns:minmax(0,1fr)}
+  footer.site .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+  footer.site .cols > div:first-child{grid-column:1/-1}
 }
 @media (max-width:640px){
   body{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
   header.bar{margin:0 -16px;padding:0 16px}
-  header.bar nav{display:none}
+  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
+  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px}
+  header.bar nav a{white-space:nowrap;flex:none}
+  .hero{margin-top:16px;border-radius:22px}
+  .hero .hcopy{padding:34px 22px 4px}
+  .hero p.lede{font-size:17px}
+  .hero .scene{height:240px}
+  .coords.k{top:auto;bottom:18px;right:14px}
+  .coords.n{display:none}
+  .line .val{font-size:15px}
+  .stats b{white-space:nowrap}
+  .stats > div{padding:18px 14px}
+  .stats b{font-size:24px}
+  .stats span{font-size:10.5px}
   .lab-grid{grid-template-columns:minmax(0,1fr)}
   .prin{grid-template-columns:minmax(0,1fr)}
-  .prin > div{border-right:0;border-bottom:1px solid var(--rule)}
-  .prin > div:last-child{border-bottom:0}
-  .proj h3{font-size:27px}
-  section.block{padding-block:56px}
+  .proj h3{font-size:30px}
+  section.block{padding-block:60px}
+  .shores{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 64px auto}
+  .join::before{left:50%;right:auto;top:0;bottom:0;border-top:0;border-left:3px dashed var(--turq)}
+  .join .mk{width:56px;height:56px}.join .brand-mark{width:46px;height:46px}
+  footer.site{margin:24px -16px 0;padding:48px 16px 24px}
+  footer.site .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.scene .w{animation:none}}
-
-/* mobile: nav moves to a second, swipeable row instead of disappearing */
-@media (max-width:640px){
-  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
-  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px;-webkit-overflow-scrolling:touch}
-  header.bar nav::-webkit-scrollbar{display:none}
-  header.bar nav a{white-space:nowrap;flex:none}
-}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="shell">
     <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hhc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hhm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hhc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hhm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
@@ -233,51 +278,76 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
   </div>
 </header>
 
-<main class="shell" id="top">
-  <section class="hero">
-    <div>
-      <div class="eyebrow"><b>~</b> Altamar Digital Studio · Kamloops, BC</div>
-      <h1>Websites and apps, built with <span class="tide">open-water clarity.</span></h1>
-      <p class="lede">Altamar Digital Studio builds fast, modern websites for small businesses and makes its own everyday web apps. You see your new homepage free, on your phone, before you pay anything.</p>
+<main class="shell" id="main">
+  <section class="hero" id="top">
+    <svg class="scene" viewBox="0 0 1216 640" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="hsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CD3DB"/><stop offset=".5" stop-color="#12A9B8"/><stop offset="1" stop-color="#0A4D63"/></linearGradient>
+        <linearGradient id="hgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7AE52"/><stop offset="1" stop-color="#CF9038"/></linearGradient>
+      </defs>
+      <circle cx="1080" cy="236" r="60" fill="#E1A23C" opacity=".92"/>
+      <g transform="translate(220 0)">
+      <path d="M480 446 L640 380 L700 384 L760 330 L860 326 L900 360 L980 352 L1040 300 L1130 296 L1216 336 L1216 446 L480 446Z" fill="#7E8C5C" opacity=".85"/>
+      <path d="M600 446 L690 410 L780 412 L840 372 L940 370 L1000 400 L1100 392 L1216 380 L1216 450 L600 450Z" fill="url(#hgold)"/>
+      <path d="M600 446 L1216 446" stroke="#B9822F" stroke-width="2"/>
+      <g fill="#4E5A3A"><path d="M900 446 l9 -26 l9 26z"/><path d="M922 446 l7 -20 l7 20z"/><path d="M1140 446 l9 -28 l9 28z"/></g>
+      </g>
+      <rect x="-10" y="446" width="1236" height="200" fill="url(#hsea)"/>
+      <g class="w"><path d="M-120 472 q40 -14 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/></g>
+      <g class="w w2"><path d="M-150 528 q50 -16 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="3"/></g>
+      <path d="M-10 446 L360 446 Q400 470 330 500 Q250 532 -10 522Z" fill="#F4EEE2"/>
+      <path d="M-10 522 Q250 532 330 500" fill="none" stroke="#5CD3DB" stroke-width="6" stroke-opacity=".6"/>
+    </svg>
+    <span class="coords k">50.67° N · Kamloops</span>
+    <span class="coords n">25.06° N · Nassau</span>
+    <div class="hcopy">
+      <div class="eyebrow">Websites &amp; apps · Kamloops, BC</div>
+      <h1>Where the <em>open sea</em> meets the benchlands.</h1>
+      <p class="lede">A Kamloops studio with Bahamian roots. We build websites that bring local businesses customers, and small apps people use every day.</p>
       <div class="cta">
-        <a class="btn primary" href="studio/#contact">Get a free website mockup →</a>
+        <a class="btn primary" href="studio/#contact">Get a free mockup →</a>
         <a class="btn ghost" href="#apps">See our apps</a>
       </div>
     </div>
-
-    <figure class="scene" aria-label="Illustration: Kamloops benchlands above a turquoise Caribbean sea" style="margin:0">
-      <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FDDE6"/><stop offset="1" stop-color="#E8F7F8"/></linearGradient>
-          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FC6D1"/><stop offset=".55" stop-color="#12A9B8"/><stop offset="1" stop-color="#0A4D63"/></linearGradient>
-        </defs>
-        <rect width="600" height="500" fill="url(#sky)"/>
-        <circle cx="452" cy="132" r="40" fill="#E1A23C"/>
-        <path d="M0 268 L0 196 L96 196 L136 150 L236 150 L272 190 L600 190 L600 268 Z" fill="#7E8C5C"/>
-        <path d="M0 268 L0 236 L250 236 L300 178 L430 178 L470 226 L600 226 L600 268 Z" fill="#E1A23C"/>
-        <path d="M0 268 L0 252 L600 252 L600 268 Z" fill="#C98E2F"/>
-        <rect y="268" width="600" height="232" fill="url(#sea)"/>
-        <g class="w"><path d="M-60 318 q40 -22 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#E8F7F8" stroke-width="7" stroke-linecap="round" opacity=".9"/></g>
-        <g class="w w2"><path d="M-60 372 q50 -26 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#CFEFF3" stroke-width="6" stroke-linecap="round" opacity=".55"/></g>
-      </svg>
-      <span class="coords">50.67° N · 120.33° W</span>
-      <figcaption class="note"><b>Free homepage mockup</b><span>Ready in about 2 business days</span></figcaption>
-    </figure>
+    <div class="tag"><b>Free homepage mockup</b>Ready in about 2 business days</div>
   </section>
 
-  <section class="block" id="services" aria-label="What we do">
+  <div class="stats" role="list" aria-label="At a glance">
+    <div role="listitem"><b>4</b><span>Live apps</span></div>
+    <div role="listitem"><b>~2 days</b><span>To your free mockup</span></div>
+    <div role="listitem"><b>$150</b><span>Websites from</span></div>
+    <div role="listitem" class="note"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hsc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hsm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hsc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hsm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><p><strong>Registered in BC.</strong> Licensed in Kamloops. You deal directly with the person doing the work.</p></div>
+  </div>
+
+  <section class="block first" id="services" aria-labelledby="svc-h">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">What we do</div>
+        <h2 id="svc-h">Three ways we <em>help</em></h2>
+      </div>
+      <p>Build a website, use our apps, or hand us the upkeep. Clear prices, no builder subscription.</p>
+    </div>
     <div class="services">
       <a class="svc web" href="studio/">
-        <span class="k">Websites · for local business</span>
-        <h3>A website that brings in customers</h3>
-        <p>Menu-first sites for cafés, book-first sites for barbers and salons, call-first sites for trades. Clear prices from $150, and a free mockup before you commit.</p>
+        <span class="k">Websites · local business</span>
+        <h3>A site that brings in customers</h3>
+        <p>Menu-first sites for cafés, book-first sites for barbers and salons, call-first sites for trades. A free mockup comes first.</p>
+        <span class="price">From $150</span>
         <span class="go">Templates &amp; pricing →</span>
       </a>
       <a class="svc apps" href="#apps">
         <span class="k">Apps · free to open</span>
         <h3>Small apps, used every day</h3>
         <p>Read Fast, UNI Made EZ, Vamos and Syllabus Desk run in any browser, install like phone apps and keep what you put in them private.</p>
+        <span class="price">Free</span>
         <span class="go">See the apps →</span>
+      </a>
+      <a class="svc care" href="studio/#pricing">
+        <span class="k">Care plan · optional</span>
+        <h3>Looked after, month to month</h3>
+        <p>Hosting, updates and small changes by text, so you never have to learn the technical side. Cancel any time.</p>
+        <span class="price">$40 <small>/ month</small></span>
+        <span class="go">What's included →</span>
       </a>
     </div>
   </section>
@@ -286,24 +356,24 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
     <div class="sec-head">
       <div>
         <div class="eyebrow">Live products</div>
-        <h2>Our apps</h2>
+        <h2>Our <em>apps</em></h2>
       </div>
       <div class="chips" role="group" aria-label="Filter apps">
-        <button class="chip" type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" id="f-learn" data-f="learn" aria-pressed="false">Learning</button>
-        <button class="chip" type="button" id="f-read" data-f="read" aria-pressed="false">Reading</button>
-        <button class="chip" type="button" id="f-plan" data-f="plan" aria-pressed="false">Planning</button>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-f="learn" aria-pressed="false">Learning</button>
+        <button class="chip" type="button" data-f="read" aria-pressed="false">Reading</button>
+        <button class="chip" type="button" data-f="plan" aria-pressed="false">Planning</button>
       </div>
     </div>
 
     <div class="work">
-      <article class="proj" id="read-fast" data-cat="read">
+      <article class="proj" id="read-fast" data-cat="read" style="--accent:#12A9B8">
         <a class="shot" href="https://thepastor.github.io/read-fast/" target="_blank" rel="noopener" aria-label="Open Read Fast">
           <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/read-fast</span></div>
           <img src="images/read-fast.webp" alt="Read Fast home screen: 'Read at the speed of thought' with a drop zone for books" loading="lazy">
         </a>
         <div>
-          <div class="tag">[ READING ]</div>
+          <div class="tag">Reading</div>
           <h3>Read Fast</h3>
           <p class="one">Read at the speed of thought.</p>
           <p>Drop in a book and read it one word at a time, centred on the screen, at whatever pace you choose. The words come to you, so your eyes don't have to travel.</p>
@@ -317,13 +387,13 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
         </div>
       </article>
 
-      <article class="proj" id="uni-made-ez" data-cat="learn">
+      <article class="proj" id="uni-made-ez" data-cat="learn" style="--accent:#E1A23C">
         <a class="shot" href="https://thepastor.github.io/uni-made-ez/" target="_blank" rel="noopener" aria-label="Open UNI Made EZ">
           <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/uni-made-ez</span></div>
           <img src="images/uni-made-ez.webp" alt="UNI Made EZ welcome screen listing full courses and the upload-your-own-files option" loading="lazy">
         </a>
         <div>
-          <div class="tag">[ LEARNING ]</div>
+          <div class="tag">Learning</div>
           <h3>UNI Made EZ</h3>
           <p class="one">Your lecture files, turned into a study session.</p>
           <p>Two ways to study: full university courses written out in detail, or your own lecture files turned into study material in seconds.</p>
@@ -337,13 +407,13 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
         </div>
       </article>
 
-      <article class="proj" id="vamos" data-cat="learn">
+      <article class="proj" id="vamos" data-cat="learn" style="--accent:#7E8C5C">
         <a class="shot" href="https://thepastor.github.io/vamos/" target="_blank" rel="noopener" aria-label="Open Vamos">
           <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/vamos</span></div>
           <img src="images/vamos.webp" alt="Vamos home screen with a quetzal companion, lesson button and streak tracker" loading="lazy">
         </a>
         <div>
-          <div class="tag">[ LANGUAGES ]</div>
+          <div class="tag">Languages</div>
           <h3>Vamos</h3>
           <p class="one">From the very first word to real fluency.</p>
           <p>A full language course with a lesson path, daily streaks and games that make practice feel like play. Earn XP to grow a companion character that evolves as you do.</p>
@@ -357,13 +427,13 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
         </div>
       </article>
 
-      <article class="proj" id="syllabus-desk" data-cat="plan">
+      <article class="proj" id="syllabus-desk" data-cat="plan" style="--accent:#0A4D63">
         <a class="shot" href="https://thepastor.github.io/syllabus-desk/" target="_blank" rel="noopener" aria-label="Open Syllabus Desk">
           <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/syllabus-desk</span></div>
           <img src="images/syllabus-desk.webp" alt="Syllabus Desk: 'Every deadline in your term, on one page' with a three-step guide" loading="lazy">
         </a>
         <div>
-          <div class="tag">[ PLANNING ]</div>
+          <div class="tag">Planning</div>
           <h3>Syllabus Desk</h3>
           <p class="one">Every deadline in your term, on one page.</p>
           <p>Add each course outline once. Syllabus Desk pulls out the exams, quizzes and due dates, lets you check them, then gives you the whole term week by week.</p>
@@ -383,7 +453,7 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
     <div class="sec-head">
       <div>
         <div class="eyebrow">In development</div>
-        <h2>In the works</h2>
+        <h2>In the <em>works</em></h2>
       </div>
       <p>Larger systems being built and tested before release. Not available to the public yet.</p>
     </div>
@@ -405,24 +475,57 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
     <div class="sec-head">
       <div>
         <div class="eyebrow">Approach</div>
-        <h2>How we build</h2>
+        <h2>How we <em>build</em></h2>
       </div>
       <p>The same rules hold for a client's website and for our own apps.</p>
     </div>
     <div class="prin">
-      <div><div class="k">[ 01 ]</div><h4>Opens anywhere</h4><p>Everything runs in the browser. No app store, no account needed to start.</p></div>
-      <div><div class="k">[ 02 ]</div><h4>Private by default</h4><p>We collect only what's needed, and keep files in your browser wherever we can.</p></div>
-      <div><div class="k">[ 03 ]</div><h4>Fast on phones</h4><p>Lightweight pages that load quickly on a phone with one bar of signal.</p></div>
-      <div><div class="k">[ 04 ]</div><h4>Always looked after</h4><p>Updates go straight to the live site or app. Nothing to download.</p></div>
+      <div><div class="k">01</div><h4>Opens anywhere</h4><p>Everything runs in the browser. No app store, no account needed to start.</p></div>
+      <div><div class="k">02</div><h4>Private by default</h4><p>We collect only what's needed, and keep files in your browser wherever we can.</p></div>
+      <div><div class="k">03</div><h4>Fast on phones</h4><p>Lightweight pages that load quickly on a phone with one bar of signal.</p></div>
+      <div><div class="k">04</div><h4>Always looked after</h4><p>Updates go straight to the live site or app. Nothing to download.</p></div>
     </div>
   </section>
 
   <section class="block" id="about">
-    <div class="about">
+    <div class="sec-head">
       <div>
         <div class="eyebrow">About</div>
-        <h2>From the Caribbean to Kamloops</h2>
-        <p style="margin-top:18px"><strong>Altamar Digital Studio is a registered business in Kamloops, British Columbia, run by developer Anndy Johnson.</strong> Anndy grew up in the Bahamas and now builds from the Thompson Valley, so the studio carries a bit of both: clear Caribbean water and the gold benchlands above the river.</p>
+        <h2>From the <em>Caribbean</em> to Kamloops</h2>
+      </div>
+      <p>Two shores, one studio.</p>
+    </div>
+    <div class="shores">
+      <figure class="shore">
+        <svg viewBox="0 0 560 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a Bahamian beach at sunset with a palm tree">
+          <defs><linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7B58A"/><stop offset="1" stop-color="#FDE4C2"/></linearGradient><linearGradient id="bsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CD3DB"/><stop offset="1" stop-color="#0A7F8F"/></linearGradient></defs>
+          <rect width="560" height="330" fill="url(#bsky)"/><circle cx="380" cy="170" r="52" fill="#E1A23C"/>
+          <rect y="190" width="560" height="140" fill="url(#bsea)"/>
+          <path d="M0 214 q35 -10 70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+          <path d="M0 330 L0 280 Q160 250 300 300 Q360 320 380 330Z" fill="#F4EEE2"/>
+          <path d="M86 282 C88 230 92 200 104 160" stroke="#5A4630" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M104 160 q-40 -6 -64 18 M104 160 q30 -26 66 -14 M104 160 q-14 -34 -44 -44 M104 160 q20 -40 56 -42 M104 160 q-34 14 -48 42" stroke="#2F6B3F" stroke-width="9" fill="none" stroke-linecap="round"/>
+        </svg>
+        <figcaption>The Bahamas<i>25.06° N</i></figcaption>
+      </figure>
+      <div class="join" aria-hidden="true"><span class="mk"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hjc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hjm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hjc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hjm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg></span></div>
+      <figure class="shore">
+        <svg viewBox="0 0 560 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: the Kamloops hills above the Thompson River">
+          <defs><linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFEFF3"/><stop offset="1" stop-color="#F4EEE2"/></linearGradient></defs>
+          <rect width="560" height="330" fill="url(#ksky)"/>
+          <path d="M0 200 L60 150 L130 160 L190 110 L270 104 L320 140 L400 120 L470 80 L560 96 L560 230 L0 230Z" fill="#7E8C5C"/>
+          <path d="M0 220 L80 190 L170 196 L240 160 L330 170 L420 150 L560 176 L560 250 L0 250Z" fill="#D9A04A"/>
+          <path d="M0 238 L560 238" stroke="#B9822F" stroke-width="2" opacity=".6"/>
+          <path d="M0 260 Q140 236 280 262 T560 254 L560 330 L0 330Z" fill="#12A9B8"/>
+          <path d="M0 280 Q140 262 280 284 T560 276" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+          <g fill="#4E5A3A"><path d="M60 236 l10 -30 l10 30z"/><path d="M84 238 l8 -24 l8 24z"/><path d="M470 228 l10 -32 l10 32z"/><path d="M494 230 l8 -22 l8 22z"/></g>
+        </svg>
+        <figcaption>Kamloops<i>50.67° N</i></figcaption>
+      </figure>
+    </div>
+    <div class="about">
+      <div>
+        <p><strong>Altamar Digital Studio is a registered business in Kamloops, British Columbia, run by developer Anndy Johnson.</strong> Anndy grew up in the Bahamas and now builds from the Thompson Valley, so the studio carries a bit of both: clear Caribbean water and the gold benchlands above the river.</p>
         <p>Every website and app is designed, built and maintained in-house. You deal directly with the person doing the work.</p>
         <div class="name-note"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hnc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hnm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hnc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hnm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><p><strong>Why "Altamar"?</strong> In Spanish, <em>alta mar</em> means the open sea: far from shore, where the water is clearest and the horizon goes on.</p></div>
       </div>
@@ -438,21 +541,33 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
           <button class="copy" type="button" id="copy-phone">Copy</button>
         </div>
         <div class="line">
-          <div><span class="lbl">GitHub</span><a class="val" href="https://github.com/ThePastor" target="_blank" rel="noopener">github.com/ThePastor</a></div>
+          <div><span class="lbl">Based in</span><span class="val" style="user-select:auto">Kamloops, BC, Canada</span></div>
           <span class="status">OPEN</span>
         </div>
-        <div class="line">
-          <div><span class="lbl">Based in</span><span class="val" style="user-select:auto">Kamloops, BC, Canada</span></div>
-        </div>
+        <a class="btn primary" href="studio/#contact">Request a free mockup →</a>
       </div>
     </div>
   </section>
-
-  <footer class="foot">
-    <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hfc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hfm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hfc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hfm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
-    <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. · <a href="legal/">Legal &amp; privacy</a></span>
-  </footer>
 </main>
+
+<footer class="site">
+  <span class="wave" aria-hidden="true"></span>
+  <div class="shell">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hfc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hfm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hfc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hfm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
+        <p class="tl">Websites and everyday apps from Kamloops, BC, with a little Bahamian sunshine in every build.</p>
+      </div>
+      <div><h5>Studio</h5><ul><li><a href="studio/">Websites</a></li><li><a href="studio/#pricing">Pricing</a></li><li><a href="studio/#contact">Free mockup</a></li><li><a href="#about">About</a></li></ul></div>
+      <div><h5>Apps</h5><ul><li><a href="https://thepastor.github.io/read-fast/">Read Fast</a></li><li><a href="https://thepastor.github.io/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://thepastor.github.io/vamos/">Vamos</a></li><li><a href="https://thepastor.github.io/syllabus-desk/">Syllabus Desk</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:altamardigitalstudio@gmail.com">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="legal/">Legal &amp; privacy</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.</span>
+      <span class="co">50.67° N · 120.33° W</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function(){
