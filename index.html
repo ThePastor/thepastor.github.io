@@ -303,6 +303,176 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
   footer.site .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.scene .w{animation:none}}
+
+/* ===== v2 site: live template previews, compact apps, sub-page heroes, pricing, process, FAQ, form ===== */
+header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
+/* live template viewer: a laptop and a phone showing the real sample, scaled */
+.tv{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:center}
+.tv.single{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.tv-tabs{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.tv-tab{font:600 14px var(--body);border:1.5px solid var(--rule);background:var(--surface);color:var(--muted);border-radius:999px;padding:10px 18px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.tv-tab small{font-weight:500;color:var(--faint)}
+.tv-tab[aria-selected="true"]{background:var(--sea);border-color:var(--sea);color:#fff}
+.tv-tab[aria-selected="true"] small{color:#CFEFF3}
+.tv-stage{position:relative;padding:0 9% 34px 0}
+.tv-laptop{position:relative;border-radius:14px;background:var(--surface);box-shadow:var(--shadow),0 0 0 1px var(--rule);overflow:hidden}
+.tv-laptop .chrome{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#EEF3F2;border-bottom:1px solid var(--rule)}
+.tv-laptop .chrome i{width:9px;height:9px;border-radius:50%;background:#D4DDDB}
+.tv-laptop .chrome span{margin-left:10px;font:500 12px var(--mono);color:var(--faint);background:#fff;border-radius:999px;padding:3px 12px;flex:1;max-width:320px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tv-screen{position:relative;width:100%;overflow:hidden;background:#F2F5F4}
+.tv-screen img.tv-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.tv-screen iframe{position:absolute;left:0;top:0;border:0;width:calc(var(--w)*1px);height:calc(var(--h)*1px);transform:scale(var(--k,.3));transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .45s ease;background:#fff}
+.tv-screen iframe.on{opacity:1}
+.tv-phone{position:absolute;right:0;bottom:0;width:27%;min-width:132px;max-width:230px;border-radius:30px;padding:9px;background:#10232B;box-shadow:0 30px 50px -24px rgba(11,47,63,.6)}
+.tv-phone .tv-screen{border-radius:22px}
+.tv-phone::before{content:"";position:absolute;top:15px;left:50%;width:30%;height:9px;margin-left:-15%;border-radius:9px;background:#10232B;z-index:2}
+.tv-hit{position:absolute;inset:0;z-index:3;border-radius:14px}
+.tv-live{position:absolute;left:14px;bottom:48px;z-index:4;display:inline-flex;align-items:center;gap:8px;font:600 12px var(--body);color:#fff;background:rgba(11,47,63,.86);padding:7px 12px;border-radius:999px;pointer-events:none}
+.tv-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#5CD3DB;box-shadow:0 0 0 4px rgba(92,211,219,.25)}
+.tv-info .tag{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--turq-text)}
+.tv-info h3{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.1;margin:8px 0 4px;letter-spacing:-.01em}
+.tv-info .biz{color:var(--faint);font-size:14px;margin:0 0 14px}
+.tv-info p{color:var(--muted);margin:0 0 14px}
+.tv-info ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
+.tv-info li{display:flex;gap:10px;font-size:15px}
+.tv-info li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:radial-gradient(circle at 50% 50%,var(--turq) 0 4px,transparent 5px),#DDF3F4}
+.tv-info .fits{font-size:14px;color:var(--muted);border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.tv-info .fits b{color:var(--ink)}
+.tv-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tv-pages{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tv-pages span{font-size:12.5px;border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:4px 10px;color:var(--muted)}
+.tv-note{margin-top:22px;font-size:13.5px;color:var(--faint)}
+/* compact apps strip on the homepage */
+.apps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.app4{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.app4:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.app4 .ph{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--rule);background:var(--raise)}
+.app4 .ph img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.app4 .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.app4 .k{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc,var(--turq-text))}
+.app4 h3{font-family:var(--serif);font-weight:600;font-size:22px;margin:0}
+.app4 p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.app4 .go{margin-top:10px;font-weight:600;font-size:14px;color:var(--sea)}
+.more{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between;margin-top:22px;padding:18px 22px;border:1px dashed var(--rule);border-radius:18px;background:color-mix(in srgb,var(--surface) 60%,transparent)}
+.more p{margin:0;color:var(--muted)}
+.more p b{color:var(--ink)}
+/* sub-page hero: sky over a band of sea */
+.phero{position:relative;overflow:hidden;margin-top:24px;border-radius:28px;padding:56px 48px 92px;background:linear-gradient(180deg,#F2FAFB 0%,#E2F4F5 calc(100% - 54px),#BFE9EC calc(100% - 54px),#A3DFE5 100%);box-shadow:0 18px 40px -26px rgba(11,47,63,.35)}
+.phero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:47px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M0 7 q14 -7 28 0 t28 0' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3C/svg%3E") repeat-x}
+.phero::before{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(225,162,60,.28),transparent 65%)}
+.phero > *{position:relative;z-index:1}
+.phero h1{max-width:18ch;margin:10px 0 14px}
+.phero .lede{max-width:58ch;color:var(--muted);font-size:18px;margin:0 0 22px}
+.phero .crumb{font:500 12.5px var(--mono);color:var(--faint);letter-spacing:.04em}
+.phero .crumb a{color:var(--turq-text);text-decoration:none}
+.phero.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{font:600 13.5px var(--body);text-decoration:none;color:var(--sea);background:rgba(255,255,255,.75);border:1px solid var(--rule);border-radius:999px;padding:7px 14px}
+.jump a:hover{background:#fff}
+/* the free-mockup card */
+.offer{background:var(--surface);border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--rule);overflow:hidden}
+.offer .head{display:flex;justify-content:space-between;padding:14px 20px;background:var(--sea);color:#CFEFF3;font:500 11.5px var(--mono);letter-spacing:.1em}
+.steps-mini{list-style:none;margin:0;padding:8px 20px}
+.steps-mini li{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.steps-mini li:last-child{border-bottom:0}
+.steps-mini .n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#DDF3F4;color:var(--sea);font:700 14px var(--display)}
+.steps-mini b{display:block;font-size:15.5px}
+.steps-mini .cat{display:block;color:var(--muted);font-size:14px}
+.offer .foot{padding:12px 20px;background:#FBF4E6;color:var(--gold-text);font-size:13.5px;font-weight:600}
+/* template cards (Websites page) */
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.tcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.tcard .shot{border-radius:0;box-shadow:none;border:0;border-bottom:1px solid var(--rule)}
+.tcard .tbody{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tcard .tag{font:500 11.5px var(--mono);letter-spacing:.08em;color:var(--turq-text)}
+.tcard h3{font-family:var(--serif);font-weight:600;font-size:24px;margin:0}
+.tcard p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.tcard .open{margin-top:8px;font-weight:600;font-size:14px;color:var(--sea)}
+.proof{margin-top:20px;color:var(--muted)}
+.proof a{color:var(--sea);font-weight:600}
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.price{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:24px 22px;display:flex;flex-direction:column}
+.price.feat{border:2px solid var(--sea);box-shadow:var(--shadow)}
+.price .flag{position:absolute;top:-12px;left:22px;background:var(--gold);color:#2A1A03;font:700 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.price .pname{font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--turq-text)}
+.price .amt{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.1;margin:8px 0 8px}
+.price .amt small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--faint)}
+.price p{color:var(--muted);font-size:14.5px;margin:0 0 12px}
+.price ul{list-style:none;padding:0;margin:0;display:grid;gap:7px;font-size:14.5px}
+.price li{display:flex;gap:9px}
+.price li::before{content:"✓";color:var(--turq);font-weight:700}
+.addons{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px;padding:16px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--rule);font-size:14.5px;color:var(--muted)}
+.addons .lbl{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gold-text)}
+.addons b{color:var(--ink)}
+/* process */
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:f}
+.flow li{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:20px 18px}
+.flow .k{font:500 12px var(--mono);color:var(--turq-text)}
+.flow h4{font-family:var(--serif);font-weight:600;font-size:21px;margin:6px 0 6px}
+.flow p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+.flow .t{font:600 12.5px var(--body);color:var(--gold-text);background:#FBF4E6;border-radius:999px;padding:3px 10px}
+/* FAQ */
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:500 22px var(--display);color:var(--turq-text);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 18px;color:var(--muted)}
+/* request form */
+.req{background:var(--surface);border:1px solid var(--rule);border-radius:24px;padding:26px;box-shadow:var(--shadow);display:grid;gap:6px;align-content:start}
+.req h3{font-family:var(--serif);font-weight:600;font-size:26px;margin:0}
+.req > p{margin:0 0 10px;color:var(--muted)}
+.req label{font-weight:600;font-size:14px;margin-top:8px}
+.req input,.req select,.req textarea{width:100%;font:16px var(--body);color:var(--ink);background:#FBFCFC;border:1.5px solid var(--rule);border-radius:12px;padding:11px 13px}
+.req input:focus,.req select:focus,.req textarea:focus{outline:none;border-color:var(--turq);box-shadow:0 0 0 4px rgba(18,169,184,.15)}
+.req .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.req .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.req .consent{display:flex;gap:10px;font-weight:500;font-size:13.5px;color:var(--muted);align-items:flex-start;margin-top:12px}
+.req .consent input{width:18px;height:18px;margin-top:2px;flex:none}
+.req .btn{justify-content:center;margin-top:14px}
+.formnote{margin:6px 0 0;font-size:14px;color:#B33A2A}
+.formnote.ok{color:var(--live)}
+.req.sent{border-color:var(--live)}
+.cband{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:30px 34px;border-radius:24px;background:var(--sea);color:#E6F6F7}
+.cband h3{font-family:var(--serif);font-weight:600;font-size:28px;margin:0;color:#fff}
+.cband p{margin:4px 0 0;color:#BFE3E7}
+.cband .btn.primary{background:var(--gold);color:#2A1A03}
+.other{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.other span{font-size:14px;background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:6px 12px;color:var(--muted)}
+.tblock{padding-block:44px;border-top:1px solid var(--rule)}
+.tblock:first-of-type{border-top:0}
+@media (max-width:980px){
+  .tv,.tv.single{grid-template-columns:minmax(0,1fr);gap:26px}
+  .apps4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .prices{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tgrid{grid-template-columns:minmax(0,1fr)}
+  .phero.split{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .tv-stage{padding:0}
+  .tv-laptop{display:none}
+  .tv-phone{position:relative;margin:0 auto;width:62%;max-width:260px;min-width:0}
+  .tv-live{left:50%;transform:translateX(-50%);bottom:auto;top:-14px;white-space:nowrap}
+  .tv-info h3{font-size:28px}
+  .tv-tab small{display:none}
+  .apps4{grid-template-columns:minmax(0,1fr)}
+  .app4{flex-direction:row}
+  .app4 .ph{aspect-ratio:auto;width:38%;flex:none;border-bottom:0;border-right:1px solid var(--rule)}
+  .app4 .bd{padding:14px}
+  .app4 h3{font-size:19px}
+  .app4 p{font-size:13.5px}
+  .phero{padding:36px 22px 84px;border-radius:22px;margin-top:16px}
+  .phero .lede{font-size:16.5px}
+  .prices{grid-template-columns:minmax(0,1fr)}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .req{padding:20px}
+  .req .two{grid-template-columns:minmax(0,1fr)}
+  .cband{padding:24px 22px}
+}
 </style>
 </head>
 <body>
@@ -312,10 +482,9 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
     <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hhc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hhm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hhc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hhm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
     <nav aria-label="Main">
       <a href="studio/">Websites</a>
-      <a href="#apps">Apps</a>
-      <a href="#approach">Approach</a>
+      <a href="studio/templates/">Templates</a>
+      <a href="apps/">Apps</a>
       <a href="#about">About</a>
-      <a href="legal/">Legal</a>
     </nav>
     <a class="btn primary" href="studio/#contact">Free mockup</a>
   </div>
@@ -349,7 +518,7 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
       <p class="lede">A Kamloops studio with Bahamian roots. We build websites that bring local businesses customers, and small apps people use every day.</p>
       <div class="cta">
         <a class="btn primary" href="studio/#contact">Get a free mockup →</a>
-        <a class="btn ghost" href="#apps">See our apps</a>
+        <a class="btn ghost" href="#templates">See sample websites</a>
       </div>
     </div>
     <div class="tag"><b>Free homepage mockup</b>Ready in about 2 business days</div>
@@ -376,9 +545,9 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
         <h3>A site that brings in customers</h3>
         <p>Menu-first sites for cafés, book-first sites for barbers and salons, call-first sites for trades. A free mockup comes first.</p>
         <span class="price">From $150</span>
-        <span class="go">Templates &amp; pricing →</span>
+        <span class="go">Websites &amp; pricing →</span>
       </a>
-      <a class="svc apps" href="#apps">
+      <a class="svc apps" href="apps/">
         <span class="k">Apps · free to open</span>
         <h3>Small apps, used every day</h3>
         <p>Read Fast, UNI Made EZ, Vamos and Syllabus Desk run in any browser, install like phone apps and keep what you put in them private.</p>
@@ -395,175 +564,74 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
     </div>
   </section>
 
-  <section class="block" id="apps">
+  <section class="block" id="templates" aria-labelledby="tpl-h">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Sample websites · try them live</div>
+        <h2 id="tpl-h">See what your site <em>could look like</em></h2>
+      </div>
+      <p>Three working samples, one for each kind of local business. Each is a real site you can tap through, shown here on a computer and a phone.</p>
+    </div>
+    <div class="tv" data-tv data-base="studio/templates/" data-start="cafe">
+      <div class="tv-tabs" role="tablist" aria-label="Sample websites"><button class="tv-tab" type="button" role="tab" data-t="cafe" aria-selected="true">Café &amp; restaurant <small>Menu-first</small></button><button class="tv-tab" type="button" role="tab" data-t="barber" aria-selected="false">Barber &amp; salon <small>Book-first</small></button><button class="tv-tab" type="button" role="tab" data-t="trades" aria-selected="false">Trades &amp; home services <small>Call-first</small></button></div>
+      <div class="tv-stage">
+        <div class="tv-laptop"><div class="chrome"><i></i><i></i><i></i><span class="tv-url">copperleafcafe.ca</span></div>
+          <div class="tv-screen" data-w="1280" data-h="800" style="--w:1280;--h:800"><img class="tv-poster" src="studio/images/cafe.webp" data-pfx="studio/images/" alt=""><iframe title="Live preview of the sample website on a computer" tabindex="-1" loading="lazy"></iframe></div>
+          <a class="tv-hit" href="studio/templates/cafe/" target="_blank" rel="noopener" aria-label="Open the live sample in a new tab"></a></div>
+        <div class="tv-phone"><div class="tv-screen" data-w="390" data-h="780" style="--w:390;--h:780"><iframe class="tv-auto" title="Live preview of the sample website on a phone" tabindex="-1" loading="lazy"></iframe></div>
+          <a class="tv-hit" href="studio/templates/cafe/" target="_blank" rel="noopener" aria-label="Open the live sample in a new tab" style="border-radius:30px"></a></div>
+        <span class="tv-live">Live sample</span>
+      </div>
+      <div class="tv-info" data-panel="cafe" data-url="copperleafcafe.ca">
+        <div class="tag">Café &amp; restaurant · Menu-first</div>
+        <h3>Menu-first</h3>
+        <p class="biz">Shown as Copperleaf Café, a fictional business</p>
+        <p>Hungry people want three things: is it open, what is on the menu, and how do I get there. This layout answers all three before anyone scrolls.</p>
+        <ul><li>An open-now badge that follows your hours</li><li>A menu with photos, prices and dietary tags</li><li>Order ahead and directions one tap away on phones</li><li>Reviews, catering and gift cards</li></ul>
+        
+        <p class="fits"><b>Works for</b> Cafés · restaurants · bakeries · food trucks</p>
+        <div class="tv-actions"><a class="btn primary" href="studio/templates/cafe/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="studio/#contact">Get one like this</a></div>
+      </div><div class="tv-info" data-panel="barber" data-url="fadetheory.ca" hidden>
+        <div class="tag">Barber &amp; salon · Book-first</div>
+        <h3>Book-first</h3>
+        <p class="biz">Shown as Fade Theory Barbers, a fictional business</p>
+        <p>Every screen leads to a booking. Clients see prices with times, pick their barber, and book in under a minute, any time of day.</p>
+        <ul><li>A Book button on every screen and for each barber</li><li>Prices listed with appointment times</li><li>A gallery of recent work</li><li>Hours, location and clear booking rules</li></ul>
+        
+        <p class="fits"><b>Works for</b> Barbers · salons · spas · nail and lash studios</p>
+        <div class="tv-actions"><a class="btn primary" href="studio/templates/barber/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="studio/#contact">Get one like this</a></div>
+      </div><div class="tv-info" data-panel="trades" data-url="basaltplumbing.ca" hidden>
+        <div class="tag">Trades &amp; home services · Call-first</div>
+        <h3>Call-first</h3>
+        <p class="biz">Shown as Basalt Plumbing &amp; Heating, a fictional business</p>
+        <p>When a pipe bursts nobody reads a paragraph. A call button follows you down the page, with a short quote form and proof you can be trusted.</p>
+        <ul><li>A call button that follows you down the page</li><li>A four-question quote form and a 15-minute callback</li><li>Licensed and insured badges, upfront prices</li><li>Service area, recent jobs and reviews</li></ul>
+        
+        <p class="fits"><b>Works for</b> Plumbers · electricians · HVAC · cleaning · landscaping</p>
+        <div class="tv-actions"><a class="btn primary" href="studio/templates/trades/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="studio/#contact">Get one like this</a></div>
+      </div>
+    </div>
+    <div class="more"><p><b>Every site is designed around your business.</b> These are starting points, built on the layouts the busiest sites in each industry use.</p><a class="btn ghost" href="studio/templates/">Compare all templates →</a></div>
+  </section>
+
+  <section class="block" id="apps" aria-labelledby="apps-h">
     <div class="sec-head">
       <div>
         <div class="eyebrow">Live products</div>
-        <h2>Our <em>apps</em></h2>
+        <h2 id="apps-h">Our <em>apps</em></h2>
       </div>
-      <div class="chips" role="group" aria-label="Filter apps">
-        <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-f="learn" aria-pressed="false">Learning</button>
-        <button class="chip" type="button" data-f="read" aria-pressed="false">Reading</button>
-        <button class="chip" type="button" data-f="plan" aria-pressed="false">Planning</button>
-      </div>
+      <p>Four apps we build and run ourselves. Free to open in any browser, and they install like phone apps.</p>
     </div>
-
-    <div class="work">
-      <article class="proj" id="read-fast" data-cat="read" style="--accent:#12A9B8">
-        <a class="shot" href="https://thepastor.github.io/read-fast/" target="_blank" rel="noopener" aria-label="Open Read Fast">
-          <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/read-fast</span></div>
-          <img src="images/read-fast.webp" alt="Read Fast library: a book up next with a wave cover, and the library of books below" loading="lazy">
-        </a>
-        <div>
-          <div class="tag">Reading</div>
-          <h3>Read Fast</h3>
-          <p class="one">Read at the speed of thought.</p>
-          <p>Drop in a book and read it one word at a time, centred on the screen, at whatever pace you choose. The words come to you, so your eyes don't have to travel.</p>
-          <ul>
-            <li>Opens PDF, EPUB, DOCX, TXT, Markdown and ZIP</li>
-            <li>Words-per-minute control, pause, and a live page counter</li>
-            <li>Your library stays in your browser; nothing is uploaded</li>
-          </ul>
-          <div class="facts"><span>Installable</span><span>Private by design</span><span>Free</span></div>
-          <a class="open" href="https://thepastor.github.io/read-fast/" target="_blank" rel="noopener">Open Read Fast ↗</a>
-        </div>
-      </article>
-
-      <article class="proj" id="uni-made-ez" data-cat="learn" style="--accent:#E1A23C">
-        <a class="shot" href="https://thepastor.github.io/uni-made-ez/" target="_blank" rel="noopener" aria-label="Open UNI Made EZ">
-          <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/uni-made-ez</span></div>
-          <img src="images/uni-made-ez.webp" alt="UNI Made EZ welcome screen listing full courses and the upload-your-own-files option" loading="lazy">
-        </a>
-        <div>
-          <div class="tag">Learning</div>
-          <h3>UNI Made EZ</h3>
-          <p class="one">Your lecture files, turned into a study session.</p>
-          <p>Two ways to study: full university courses written out in detail, or your own lecture files turned into study material in seconds.</p>
-          <ul>
-            <li>Flash cards, a summary, key information and a quiz from any file</li>
-            <li>Courses in math, law, accounting, sciences, economics and statistics</li>
-            <li>Multiple-choice, true/false and fill-in-the-blank questions</li>
-          </ul>
-          <div class="facts"><span>Runs in your browser</span><span>Installable</span><span>Free</span></div>
-          <a class="open" href="https://thepastor.github.io/uni-made-ez/" target="_blank" rel="noopener">Open UNI Made EZ ↗</a>
-        </div>
-      </article>
-
-      <article class="proj" id="vamos" data-cat="learn" style="--accent:#7E8C5C">
-        <a class="shot" href="https://thepastor.github.io/vamos/" target="_blank" rel="noopener" aria-label="Open Vamos">
-          <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/vamos</span></div>
-          <img src="images/vamos.webp" alt="Vamos home screen: Tuk the quetzal on an island above the sea, with the lesson button and streak tracker" loading="lazy">
-        </a>
-        <div>
-          <div class="tag">Languages</div>
-          <h3>Vamos</h3>
-          <p class="one">From the very first word to real fluency.</p>
-          <p>A full language course with a lesson path, daily streaks and games that make practice feel like play. Earn XP to grow a companion character that evolves as you do.</p>
-          <ul>
-            <li>Spanish, French and Japanese</li>
-            <li>Speaking practice, dictation, sentence building and spaced review</li>
-            <li>Games like Mercado, Lotería and a daily crossword</li>
-          </ul>
-          <div class="facts"><span>3 languages</span><span>Progress syncs across devices</span><span>Installable</span></div>
-          <a class="open" href="https://thepastor.github.io/vamos/" target="_blank" rel="noopener">Open Vamos ↗</a>
-        </div>
-      </article>
-
-      <article class="proj" id="syllabus-desk" data-cat="plan" style="--accent:#0A4D63">
-        <a class="shot" href="https://thepastor.github.io/syllabus-desk/" target="_blank" rel="noopener" aria-label="Open Syllabus Desk">
-          <div class="chrome"><i></i><i></i><i></i><span>thepastor.github.io/syllabus-desk</span></div>
-          <img src="images/syllabus-desk.webp" alt="Syllabus Desk: 'Every deadline in your term, on one page' with a three-step guide" loading="lazy">
-        </a>
-        <div>
-          <div class="tag">Planning</div>
-          <h3>Syllabus Desk</h3>
-          <p class="one">Every deadline in your term, on one page.</p>
-          <p>Add each course outline once. Syllabus Desk pulls out the exams, quizzes and due dates, lets you check them, then gives you the whole term week by week.</p>
-          <ul>
-            <li>Paste an outline or drop in the PDF or Word file</li>
-            <li>Every date lands in an editable table first, so nothing is guessed</li>
-            <li>Export to Google or Apple Calendar so reminders follow you</li>
-          </ul>
-          <div class="facts"><span>Used by students at TRU</span><span>Installable</span><span>Free</span></div>
-          <a class="open" href="https://thepastor.github.io/syllabus-desk/" target="_blank" rel="noopener">Open Syllabus Desk ↗</a>
-        </div>
-      </article>
+    <div class="apps4">
+      <a class="app4" href="apps/#read-fast" style="--acc:#12A9B8"><span class="ph"><img src="images/read-fast.webp" alt="Read Fast screenshot" loading="lazy"></span><span class="bd"><span class="k">Reading</span><h3>Read Fast</h3><p>Read at the speed of thought, one word at a time.</p><span class="go">Details →</span></span></a>
+      <a class="app4" href="apps/#uni-made-ez" style="--acc:#B37B1E"><span class="ph"><img src="images/uni-made-ez.webp" alt="UNI Made EZ screenshot" loading="lazy"></span><span class="bd"><span class="k">Learning</span><h3>UNI Made EZ</h3><p>Your lecture files, turned into a study session.</p><span class="go">Details →</span></span></a>
+      <a class="app4" href="apps/#vamos" style="--acc:#6E7C4E"><span class="ph"><img src="images/vamos.webp" alt="Vamos screenshot" loading="lazy"></span><span class="bd"><span class="k">Languages</span><h3>Vamos</h3><p>Spanish, French and Japanese, with a companion that grows.</p><span class="go">Details →</span></span></a>
+      <a class="app4" href="apps/#syllabus-desk" style="--acc:#0A4D63"><span class="ph"><img src="images/syllabus-desk.webp" alt="Syllabus Desk screenshot" loading="lazy"></span><span class="bd"><span class="k">Planning</span><h3>Syllabus Desk</h3><p>Every deadline in your term, on one page.</p><span class="go">Details →</span></span></a>
     </div>
+    <div class="more"><p><b>In the works:</b> Invest EZ and AcquireCanada, two larger systems being tested privately.</p><a class="btn ghost" href="apps/">All apps &amp; what's next →</a></div>
   </section>
 
-  <section class="block" id="lab">
-    <div class="sec-head">
-      <div>
-        <div class="eyebrow">In development</div>
-        <h2>In the <em>works</em></h2>
-      </div>
-      <p>Two larger systems being built and tested privately. Each keeps its own look. The previews below use sample data, and neither is available to the public yet.</p>
-    </div>
-    <div class="lab-grid">
-      <article class="lab-card">
-        <div class="ie" role="img" aria-label="Illustrative preview of the Invest EZ desktop app: a dark trading desk with a paper-trading badge, a signal list and a small price chart">
-          <div class="ie-bar"><span class="ie-logo">InvestEZ</span><span class="ie-badge">PAPER</span><span class="ie-clock">09:42 ET · market open</span></div>
-          <div class="ie-body">
-            <div class="ie-col">
-              <div class="ie-k">Today&#39;s signals</div>
-              <div class="ie-row"><b>AAPL</b><span class="ie-tag">Breakout</span><span class="ie-score">82</span></div>
-              <div class="ie-row"><b>NVDA</b><span class="ie-tag">PEAD</span><span class="ie-score">77</span></div>
-              <div class="ie-row"><b>COST</b><span class="ie-tag">Mean rev.</span><span class="ie-score dim">64</span></div>
-              <div class="ie-row"><b>AMD</b><span class="ie-tag">Gap &amp; go</span><span class="ie-score dim">58</span></div>
-            </div>
-            <div class="ie-col">
-              <div class="ie-k">AAPL · 1D</div>
-              <svg class="ie-chart" viewBox="0 0 200 90" aria-hidden="true"><g stroke-width="1.4">
-                <line x1="12" y1="58" x2="12" y2="74" stroke="#FF5C7A"/><rect x="9" y="62" width="6" height="8" fill="#FF5C7A"/>
-                <line x1="30" y1="52" x2="30" y2="70" stroke="#2BD98F"/><rect x="27" y="56" width="6" height="10" fill="#2BD98F"/>
-                <line x1="48" y1="48" x2="48" y2="64" stroke="#2BD98F"/><rect x="45" y="50" width="6" height="9" fill="#2BD98F"/>
-                <line x1="66" y1="50" x2="66" y2="66" stroke="#FF5C7A"/><rect x="63" y="53" width="6" height="7" fill="#FF5C7A"/>
-                <line x1="84" y1="42" x2="84" y2="60" stroke="#2BD98F"/><rect x="81" y="45" width="6" height="11" fill="#2BD98F"/>
-                <line x1="102" y1="36" x2="102" y2="52" stroke="#2BD98F"/><rect x="99" y="38" width="6" height="10" fill="#2BD98F"/>
-                <line x1="120" y1="38" x2="120" y2="54" stroke="#FF5C7A"/><rect x="117" y="41" width="6" height="7" fill="#FF5C7A"/>
-                <line x1="138" y1="28" x2="138" y2="46" stroke="#2BD98F"/><rect x="135" y="30" width="6" height="12" fill="#2BD98F"/>
-                <line x1="156" y1="22" x2="156" y2="38" stroke="#2BD98F"/><rect x="153" y="24" width="6" height="10" fill="#2BD98F"/>
-                <line x1="174" y1="16" x2="174" y2="32" stroke="#2BD98F"/><rect x="171" y="18" width="6" height="10" fill="#2BD98F"/></g>
-                <line x1="0" y1="14" x2="200" y2="14" stroke="#4F8CFF" stroke-dasharray="3 3" stroke-width="1"/><line x1="0" y1="66" x2="200" y2="66" stroke="#FF5C7A" stroke-dasharray="3 3" stroke-width="1"/></svg>
-              <div class="ie-agents"><span class="on">Scan</span><span class="on">Score</span><span class="on">Size</span><span>Execute</span><span>Learn</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="top"><h3>Invest EZ</h3><span class="status lab">PRIVATE · IN TESTING</span></div>
-        <p>A systematic swing-trading research desk for one personal account. A team of software agents scans a watchlist, scores setups across four strategies, sizes risk and reviews its own results. It runs on paper trading only while it is being tested. It is not a fund and is not offered to anyone else.</p>
-        <div class="stack">Desktop app · multi-agent research · paper trading</div>
-      </article>
-      <article class="lab-card">
-        <div class="ac" role="img" aria-label="Illustrative preview of the AcquireCanada platform: a dark dashboard with a red and gold maple accent, a business listing with an evaluation score and a deal pipeline">
-          <div class="ac-bar"><span class="ac-logo"><i></i>AcquireCanada</span><span class="ac-search">Search 13 provinces &amp; territories</span></div>
-          <div class="ac-body">
-            <div class="ac-list">
-              <div class="ac-k">Listing · Kamloops, BC</div>
-              <h5>Riverside Bakery &amp; Café</h5>
-              <div class="ac-meta">Food service · Est. 2009 · 11 staff</div>
-              <div class="ac-score"><span>AI evaluation</span><b>8.1<small>/10</small></b></div>
-              <div class="ac-bars"><i style="width:82%"></i></div>
-              <div class="ac-chips"><span>Valuation</span><span>Due diligence</span><span>Letter of intent</span></div>
-            </div>
-            <div class="ac-pipe">
-              <div class="ac-k">Pipeline</div>
-              <div class="ac-cols">
-                <div><small>Sourcing</small><span></span><span></span></div>
-                <div><small>Diligence</small><span class="g"></span></div>
-                <div><small>Offer</small><span class="r"></span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="top"><h3>AcquireCanada</h3><span class="status lab">PRIVATE · IN DEVELOPMENT</span></div>
-        <p>A platform for evaluating, tracking and closing small-business acquisitions across all 13 provinces and territories. It brings together listings, an AI evaluation and valuation assistant, a deal pipeline, due-diligence checklists and a First Nations business module built on FPIC principles.</p>
-        <div class="stack">Web platform · AI evaluation · deal pipeline</div>
-      </article>
-    </div>
-    <p class="lab-note">Previews are illustrations with made-up data, not screenshots of real accounts or listings.</p>
-  </section>
-
+  
   <section class="block" id="approach">
     <div class="sec-head">
       <div>
@@ -648,11 +716,11 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
   <div class="shell">
     <div class="cols">
       <div>
-        <a class="brand" href="#top" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hfc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hfm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hfc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hfm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
+        <a class="brand" href="./" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="ffc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="ffm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#ffc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#ffm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
         <p class="tl">Websites and everyday apps from Kamloops, BC, with a little Bahamian sunshine in every build.</p>
       </div>
-      <div><h5>Studio</h5><ul><li><a href="studio/">Websites</a></li><li><a href="studio/#pricing">Pricing</a></li><li><a href="studio/#contact">Free mockup</a></li><li><a href="#about">About</a></li></ul></div>
-      <div><h5>Apps</h5><ul><li><a href="https://thepastor.github.io/read-fast/">Read Fast</a></li><li><a href="https://thepastor.github.io/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://thepastor.github.io/vamos/">Vamos</a></li><li><a href="https://thepastor.github.io/syllabus-desk/">Syllabus Desk</a></li></ul></div>
+      <div><h5>Studio</h5><ul><li><a href="studio/">Websites</a></li><li><a href="studio/templates/">Templates</a></li><li><a href="studio/#pricing">Pricing</a></li><li><a href="studio/#contact">Free mockup</a></li></ul></div>
+      <div><h5>Apps</h5><ul><li><a href="apps/">All apps</a></li><li><a href="https://thepastor.github.io/read-fast/">Read Fast</a></li><li><a href="https://thepastor.github.io/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://thepastor.github.io/vamos/">Vamos</a></li><li><a href="https://thepastor.github.io/syllabus-desk/">Syllabus Desk</a></li></ul></div>
       <div><h5>Contact</h5><ul><li><a href="mailto:altamardigitalstudio@gmail.com">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="legal/">Legal &amp; privacy</a></li></ul></div>
     </div>
     <div class="legal">
@@ -663,6 +731,46 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
 </footer>
 
 <script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-tv]').forEach(function(tv){
+    var base=tv.getAttribute('data-base'), cur=tv.getAttribute('data-start'), seen=false;
+    var tabs=tv.querySelectorAll('[data-t]'), panels=tv.querySelectorAll('[data-panel]');
+    var frames=tv.querySelectorAll('iframe'), poster=tv.querySelector('.tv-poster'), url=tv.querySelector('.tv-url'), hits=tv.querySelectorAll('.tv-hit');
+    function fit(){tv.querySelectorAll('.tv-screen').forEach(function(s){var w=+s.getAttribute('data-w'),h=+s.getAttribute('data-h');var k=s.clientWidth/w;if(!k)return;s.style.setProperty('--k',k);s.style.height=(h*k)+'px';});}
+    function drift(f){
+      if(reduce||!f.classList.contains('tv-auto'))return;
+      var win,doc;try{win=f.contentWindow;doc=win.document;if(!doc||!doc.documentElement)return;}catch(e){return;}
+      var y=0,wait=90,hover=false;tv.addEventListener('mouseenter',function(){hover=true;});tv.addEventListener('mouseleave',function(){hover=false;});
+      f._drift&&cancelAnimationFrame(f._drift);
+      function step(){
+        if(f.getAttribute('data-cur')!==f._for){return;}
+        if(!hover&&f._vis){
+          if(wait>0)wait--;else{var max=doc.documentElement.scrollHeight-win.innerHeight;y+=1.1;if(y>=max){y=0;wait=150;}win.scrollTo(0,y);}
+        }
+        f._drift=requestAnimationFrame(step);
+      }
+      f._for=f.getAttribute('data-cur');f._drift=requestAnimationFrame(step);
+    }
+    function load(){frames.forEach(function(f){var want=base+cur+'/';if(f.getAttribute('data-cur')===cur)return;f.classList.remove('on');f.setAttribute('data-cur',cur);
+      f.onload=function(){f.classList.add('on');drift(f);};f.src=want;});}
+    function set(t){cur=t;
+      tabs.forEach(function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-t')===t));});
+      panels.forEach(function(p){p.hidden=p.getAttribute('data-panel')!==t;});
+      if(poster)poster.src=poster.getAttribute('data-pfx')+t+'.webp';
+      var on=tv.querySelector('[data-panel="'+t+'"]');if(url&&on)url.textContent=on.getAttribute('data-url');
+      hits.forEach(function(h){h.href=base+t+'/';});
+      if(seen)load();}
+    tabs.forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-t'));});
+      b.addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;var a=[].slice.call(tabs),i=a.indexOf(b)+(e.key==='ArrowRight'?1:-1);i=(i+a.length)%a.length;a[i].focus();a[i].click();});});
+    if(window.ResizeObserver)new ResizeObserver(fit).observe(tv);else window.addEventListener('resize',fit);
+    fit();
+    var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forEach(function(e){frames.forEach(function(f){f._vis=e.isIntersecting;});if(e.isIntersecting&&!seen){seen=true;load();}});},{rootMargin:'200px'}):null;
+    if(io)io.observe(tv);else{seen=true;load();}
+    set(cur);
+  });
+})();
+
 (function(){
   var chips=document.querySelectorAll('.chip');
   var cards=document.querySelectorAll('.proj');
