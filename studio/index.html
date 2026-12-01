@@ -248,6 +248,17 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
 @media (max-width:1000px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:minmax(0,1fr)}.flow li{border-right:0;border-bottom:1px solid var(--rule)}.flow li:last-child{border-bottom:0}.prin.inc{grid-template-columns:repeat(2,minmax(0,1fr))}.prin.inc > div{border-right:1px solid var(--rule)!important;border-bottom:1px solid var(--rule)!important}.prin.inc > div:nth-child(2n){border-right:0!important}.prin.inc > div:nth-child(n+7){border-bottom:0!important}}
 @media (max-width:920px){.tgrid{grid-template-columns:minmax(0,1fr)}.faq{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.prices{grid-template-columns:minmax(0,1fr)}.prin.inc{grid-template-columns:minmax(0,1fr)}.prin.inc > div{border-right:0!important}.prin.inc > div:nth-child(n+7){border-bottom:1px solid var(--rule)!important}.prin.inc > div:last-child{border-bottom:0!important}.req .two{grid-template-columns:1fr}}
+
+/* mobile: nav moves to a second, swipeable row instead of disappearing */
+@media (max-width:640px){
+  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
+  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px;-webkit-overflow-scrolling:touch}
+  header.bar nav::-webkit-scrollbar{display:none}
+  header.bar nav a{white-space:nowrap;flex:none}
+}
+
+/* Altamar: pill buttons, same as the homepage */
+.btn{border-radius:999px}
 </style>
 </head>
 <body>

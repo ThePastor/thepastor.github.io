@@ -208,6 +208,14 @@ footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:fle
   section.block{padding-block:56px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.scene .w{animation:none}}
+
+/* mobile: nav moves to a second, swipeable row instead of disappearing */
+@media (max-width:640px){
+  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
+  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px;-webkit-overflow-scrolling:touch}
+  header.bar nav::-webkit-scrollbar{display:none}
+  header.bar nav a{white-space:nowrap;flex:none}
+}
 </style>
 </head>
 <body>

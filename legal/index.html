@@ -251,6 +251,17 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
 .tbl tr:last-child td{border-bottom:0}
 .contactline{font-weight:600}
 @media (max-width:720px){.summary,.twocol{grid-template-columns:1fr}}
+
+/* mobile: nav moves to a second, swipeable row instead of disappearing */
+@media (max-width:640px){
+  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
+  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px;-webkit-overflow-scrolling:touch}
+  header.bar nav::-webkit-scrollbar{display:none}
+  header.bar nav a{white-space:nowrap;flex:none}
+}
+
+/* Altamar: pill buttons, same as the homepage */
+.btn{border-radius:999px}
 </style>
 </head>
 <body>
