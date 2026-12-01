@@ -29,7 +29,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Altamar Digital Studio","url":"https://thepastor.github.io/","email":"altamardigitalstudio@gmail.com","telephone":"+1-250-879-5043","logo":"https://thepastor.github.io/brand/icon-512.png","founder":{"@type":"Person","name":"Anndy Johnson"},"address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"sameAs":["https://github.com/ThePastor"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Playfair+Display:wght@700&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: Tidewater — a full-bleed landscape hero (benchlands dropping into Bahamian shallows), a numbers strip,
    then warm-sand sections with white cards. Fraunces for headlines, Outfit for the logo, Inter for text. */
@@ -164,11 +164,53 @@ section.first{border-top:0;padding-top:64px}
 .status.lab::before{background:var(--lab);box-shadow:0 0 0 3px color-mix(in srgb,var(--lab) 22%,transparent)}
 
 .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.lab-card{border:1.5px dashed #C9D5D2;border-radius:22px;padding:28px;background:color-mix(in srgb,#fff 45%,transparent)}
-.lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.lab-card{border:1px solid var(--rule);border-radius:22px;padding:14px 14px 26px;background:var(--surface)}
+.lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 14px 10px;flex-wrap:wrap}
 .lab-card h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;letter-spacing:-.015em}
-.lab-card p{color:var(--muted);margin:0 0 14px}
-.lab-card .stack{font-family:var(--mono);font-size:12px;color:var(--faint)}
+.lab-card p{color:var(--muted);margin:0 14px 14px}
+.lab-card .stack{font-family:var(--mono);font-size:12px;color:var(--faint);margin:0 14px}
+.lab-note{margin:16px 0 0;font-size:13.5px;color:var(--faint)}
+/* Invest EZ preview — its own dark trading-desk look */
+.ie{border-radius:14px;overflow:hidden;background:#0B0E14;color:#E8ECF4;font-family:-apple-system,"SF Pro Text",Inter,sans-serif;border:1px solid #232B3D}
+.ie-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#121722;border-bottom:1px solid #232B3D;font-size:12.5px}
+.ie-logo{font-weight:700;letter-spacing:-.01em}
+.ie-badge{font:600 10.5px var(--mono);letter-spacing:.08em;color:#6cd28a;background:#1e3d2a;padding:3px 7px;border-radius:5px}
+.ie-clock{margin-left:auto;font:500 11px var(--mono);color:#8B95AB}
+.ie-body{display:grid;grid-template-columns:1fr 1.1fr;gap:1px;background:#232B3D}
+.ie-col{background:#0B0E14;padding:12px 14px}
+.ie-k{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#5A6478;margin-bottom:8px}
+.ie-row{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #1A2130;font-size:12.5px}
+.ie-row b{font:600 12px var(--mono)}
+.ie-tag{font-size:11px;color:#8B95AB}
+.ie-score{font:600 11.5px var(--mono);color:#2BD98F;background:rgba(43,217,143,.12);padding:2px 7px;border-radius:6px}
+.ie-score.dim{color:#FFB454;background:rgba(255,180,84,.12)}
+.ie-chart{display:block;width:100%;height:auto}
+.ie-agents{display:flex;gap:4px;margin-top:8px;flex-wrap:wrap}
+.ie-agents span{font:500 10px var(--mono);color:#5A6478;border:1px solid #232B3D;padding:2px 6px;border-radius:5px}
+.ie-agents span.on{color:#4F8CFF;border-color:rgba(79,140,255,.45);background:rgba(79,140,255,.12)}
+/* AcquireCanada preview — its own red-and-gold look */
+.ac{border-radius:14px;overflow:hidden;background:#0f1117;color:#e8eaf0;font-family:Inter,system-ui,sans-serif;border:1px solid #2e3348}
+.ac-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#1a1f2e;border-bottom:1px solid #2e3348}
+.ac-logo{display:flex;align-items:center;gap:7px;font:700 15px "Playfair Display",Georgia,serif}
+.ac-logo i{width:12px;height:12px;background:#c8102e;transform:rotate(45deg);border-radius:2px}
+.ac-search{margin-left:auto;font-size:11px;color:#8892a4;background:#242938;border:1px solid #2e3348;border-radius:6px;padding:4px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ac-body{display:grid;grid-template-columns:1.25fr 1fr;gap:1px;background:#2e3348}
+.ac-list,.ac-pipe{background:#0f1117;padding:12px 14px}
+.ac-k{font:600 10px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#d4a017;margin-bottom:6px}
+.ac-list h5{font:700 17px/1.15 "Playfair Display",Georgia,serif;margin:0 0 4px}
+.ac-meta{font-size:11px;color:#8892a4;margin-bottom:10px}
+.ac-score{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:#8892a4}
+.ac-score b{font:700 20px "Playfair Display",Georgia,serif;color:#e8eaf0}
+.ac-score small{font-size:11px;color:#8892a4}
+.ac-bars{height:5px;background:#242938;border-radius:3px;overflow:hidden;margin:4px 0 10px}
+.ac-bars i{display:block;height:100%;background:linear-gradient(90deg,#c8102e,#d4a017)}
+.ac-chips{display:flex;gap:4px;flex-wrap:wrap}
+.ac-chips span{font-size:10px;color:#e8eaf0;background:#242938;border:1px solid #2e3348;border-radius:999px;padding:2px 7px}
+.ac-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ac-cols div{background:#1a1f2e;border:1px solid #2e3348;border-radius:6px;padding:6px;display:flex;flex-direction:column;gap:5px;min-height:96px}
+.ac-cols small{font-size:9.5px;color:#8892a4;text-transform:uppercase;letter-spacing:.05em}
+.ac-cols span{height:18px;border-radius:4px;background:#242938;border-left:3px solid #60a5fa}
+.ac-cols span.g{border-left-color:#d4a017}.ac-cols span.r{border-left-color:#c8102e}
 
 .prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .prin > div{padding:26px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--rule)}
@@ -250,6 +292,7 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
   .stats b{font-size:24px}
   .stats span{font-size:10.5px}
   .lab-grid{grid-template-columns:minmax(0,1fr)}
+  .ie-body,.ac-body{grid-template-columns:minmax(0,1fr)}
   .prin{grid-template-columns:minmax(0,1fr)}
   .proj h3{font-size:30px}
   section.block{padding-block:60px}
@@ -455,20 +498,70 @@ footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.
         <div class="eyebrow">In development</div>
         <h2>In the <em>works</em></h2>
       </div>
-      <p>Larger systems being built and tested before release. Not available to the public yet.</p>
+      <p>Two larger systems being built and tested privately. Each keeps its own look. The previews below use sample data, and neither is available to the public yet.</p>
     </div>
     <div class="lab-grid">
-      <div class="lab-card">
-        <div class="top"><h3>Invest EZ</h3><span class="status lab">IN DEVELOPMENT</span></div>
-        <p>A systematic swing-trading research desk. It generates daily trade ideas and learns from its own results. It runs on paper trading only while the strategy is being proven.</p>
-        <div class="stack">Desktop app · Python agents</div>
-      </div>
-      <div class="lab-card">
-        <div class="top"><h3>AcquireCanada</h3><span class="status lab">IN DEVELOPMENT</span></div>
-        <p>A platform for buying and selling Canadian businesses, with an AI deal assistant and a First Nations business module built on FPIC principles.</p>
-        <div class="stack">Next.js · TypeScript · PostgreSQL</div>
-      </div>
+      <article class="lab-card">
+        <div class="ie" role="img" aria-label="Illustrative preview of the Invest EZ desktop app: a dark trading desk with a paper-trading badge, a signal list and a small price chart">
+          <div class="ie-bar"><span class="ie-logo">InvestEZ</span><span class="ie-badge">PAPER</span><span class="ie-clock">09:42 ET · market open</span></div>
+          <div class="ie-body">
+            <div class="ie-col">
+              <div class="ie-k">Today&#39;s signals</div>
+              <div class="ie-row"><b>AAPL</b><span class="ie-tag">Breakout</span><span class="ie-score">82</span></div>
+              <div class="ie-row"><b>NVDA</b><span class="ie-tag">PEAD</span><span class="ie-score">77</span></div>
+              <div class="ie-row"><b>COST</b><span class="ie-tag">Mean rev.</span><span class="ie-score dim">64</span></div>
+              <div class="ie-row"><b>AMD</b><span class="ie-tag">Gap &amp; go</span><span class="ie-score dim">58</span></div>
+            </div>
+            <div class="ie-col">
+              <div class="ie-k">AAPL · 1D</div>
+              <svg class="ie-chart" viewBox="0 0 200 90" aria-hidden="true"><g stroke-width="1.4">
+                <line x1="12" y1="58" x2="12" y2="74" stroke="#FF5C7A"/><rect x="9" y="62" width="6" height="8" fill="#FF5C7A"/>
+                <line x1="30" y1="52" x2="30" y2="70" stroke="#2BD98F"/><rect x="27" y="56" width="6" height="10" fill="#2BD98F"/>
+                <line x1="48" y1="48" x2="48" y2="64" stroke="#2BD98F"/><rect x="45" y="50" width="6" height="9" fill="#2BD98F"/>
+                <line x1="66" y1="50" x2="66" y2="66" stroke="#FF5C7A"/><rect x="63" y="53" width="6" height="7" fill="#FF5C7A"/>
+                <line x1="84" y1="42" x2="84" y2="60" stroke="#2BD98F"/><rect x="81" y="45" width="6" height="11" fill="#2BD98F"/>
+                <line x1="102" y1="36" x2="102" y2="52" stroke="#2BD98F"/><rect x="99" y="38" width="6" height="10" fill="#2BD98F"/>
+                <line x1="120" y1="38" x2="120" y2="54" stroke="#FF5C7A"/><rect x="117" y="41" width="6" height="7" fill="#FF5C7A"/>
+                <line x1="138" y1="28" x2="138" y2="46" stroke="#2BD98F"/><rect x="135" y="30" width="6" height="12" fill="#2BD98F"/>
+                <line x1="156" y1="22" x2="156" y2="38" stroke="#2BD98F"/><rect x="153" y="24" width="6" height="10" fill="#2BD98F"/>
+                <line x1="174" y1="16" x2="174" y2="32" stroke="#2BD98F"/><rect x="171" y="18" width="6" height="10" fill="#2BD98F"/></g>
+                <line x1="0" y1="14" x2="200" y2="14" stroke="#4F8CFF" stroke-dasharray="3 3" stroke-width="1"/><line x1="0" y1="66" x2="200" y2="66" stroke="#FF5C7A" stroke-dasharray="3 3" stroke-width="1"/></svg>
+              <div class="ie-agents"><span class="on">Scan</span><span class="on">Score</span><span class="on">Size</span><span>Execute</span><span>Learn</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="top"><h3>Invest EZ</h3><span class="status lab">PRIVATE · IN TESTING</span></div>
+        <p>A systematic swing-trading research desk for one personal account. A team of software agents scans a watchlist, scores setups across four strategies, sizes risk and reviews its own results. It runs on paper trading only while it is being tested. It is not a fund and is not offered to anyone else.</p>
+        <div class="stack">Desktop app · multi-agent research · paper trading</div>
+      </article>
+      <article class="lab-card">
+        <div class="ac" role="img" aria-label="Illustrative preview of the AcquireCanada platform: a dark dashboard with a red and gold maple accent, a business listing with an evaluation score and a deal pipeline">
+          <div class="ac-bar"><span class="ac-logo"><i></i>AcquireCanada</span><span class="ac-search">Search 13 provinces &amp; territories</span></div>
+          <div class="ac-body">
+            <div class="ac-list">
+              <div class="ac-k">Listing · Kamloops, BC</div>
+              <h5>Riverside Bakery &amp; Café</h5>
+              <div class="ac-meta">Food service · Est. 2009 · 11 staff</div>
+              <div class="ac-score"><span>AI evaluation</span><b>8.1<small>/10</small></b></div>
+              <div class="ac-bars"><i style="width:82%"></i></div>
+              <div class="ac-chips"><span>Valuation</span><span>Due diligence</span><span>Letter of intent</span></div>
+            </div>
+            <div class="ac-pipe">
+              <div class="ac-k">Pipeline</div>
+              <div class="ac-cols">
+                <div><small>Sourcing</small><span></span><span></span></div>
+                <div><small>Diligence</small><span class="g"></span></div>
+                <div><small>Offer</small><span class="r"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="top"><h3>AcquireCanada</h3><span class="status lab">PRIVATE · IN DEVELOPMENT</span></div>
+        <p>A platform for evaluating, tracking and closing small-business acquisitions across all 13 provinces and territories. It brings together listings, an AI evaluation and valuation assistant, a deal pipeline, due-diligence checklists and a First Nations business module built on FPIC principles.</p>
+        <div class="stack">Web platform · AI evaluation · deal pipeline</div>
+      </article>
     </div>
+    <p class="lab-note">Previews are illustrations with made-up data, not screenshots of real accounts or listings.</p>
   </section>
 
   <section class="block" id="approach">
