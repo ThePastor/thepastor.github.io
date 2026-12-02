@@ -756,7 +756,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         f.reset(); f.classList.add('sent');
         say('Thanks, '+row.name.split(' ')[0]+'! Your request is in. I’ll reply within one business day. For anything urgent, call or text 250-879-5043.',true);
       })
-      .catch(function(){ say('That didn’t go through. Please call or text 250-879-5043, or email altamardigitalstudio@gmail.com, and I’ll get your mockup started.'); })
+      .catch(function(){ var body='Name: '+row.name+'\nBusiness: '+row.business+'\nPhone: '+(row.phone||'')+'\nEmail: '+(row.email||'')+'\nWebsite: '+(row.site||'')+'\nNeed: '+row.need+'\n\n'+(row.message||''); var href='mailto:altamardigitalstudio@gmail.com?subject='+encodeURIComponent('Website request: '+row.business)+'&body='+encodeURIComponent(body); note.className='formnote'; note.textContent='That didn’t go through on our side, but your details are still in the form. '; var a=document.createElement('a'); a.href=href; a.textContent='Send it by email instead'; a.style.fontWeight='700'; note.appendChild(a); note.appendChild(document.createTextNode(', or call or text 250-879-5043.')); })
       .finally(function(){ send.disabled=false; send.textContent='Send my request →'; });
   });
 })();
