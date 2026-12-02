@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /studio/admin/
-Sitemap: https://thepastor.github.io/sitemap.xml
+Sitemap: https://altamar.studio/sitemap.xml

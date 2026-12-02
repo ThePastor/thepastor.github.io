@@ -459,7 +459,7 @@ footer.foot a{color:inherit}
 <script>
 (function(){
 'use strict';
-var SB='https://uvrqyfxbabghyfwujyaz.supabase.co', KEY='sb_publishable_jmsUdKrFpv6iXi9ZUxDaFg_RXwI4i5C', HERE='https://thepastor.github.io/studio/admin/';
+var SB='https://uvrqyfxbabghyfwujyaz.supabase.co', KEY='sb_publishable_jmsUdKrFpv6iXi9ZUxDaFg_RXwI4i5C', HERE='https://altamar.studio/studio/admin/';
 var sb=window.supabase.createClient(SB,KEY,{auth:{persistSession:true,detectSessionInUrl:true,flowType:'implicit'}});
 var STAGES=[['new','New'],['contacted','Contacted'],['mockup','Mockup sent'],['proposal','Proposal'],['won','Won'],['launched','Launched'],['care','Care plan'],['lost','Lost']];
 var SL={}; STAGES.forEach(function(s){SL[s[0]]=s[1];});
@@ -479,7 +479,7 @@ function welcomeText(r){
   'WHAT HAPPENS NEXT\n1. A quick chat (about 10 minutes). I learn what you do and what isn\'t working today.\n2. Your free mockup (1-2 business days). A new homepage with your real details, at a link you can open on your phone.\n3. You decide. If you like it, we agree a price in a short written agreement. If not, no cost and no hard feelings.\n\n'+
   'WANT IT FASTER?\nReply to this email with any of these and I\'ll use them in your mockup:\n- your logo\n- 3-5 photos of your work, shop or team\n- your services or menu, with prices if you share them\n- your hours and address\n\n'+
   'YOUR REQUEST\nBusiness: '+r.business+'\nLooking for: '+(r.need||'A website')+(r.site?'\nCurrent site: '+r.site:'')+(r.message?'\nYour note: '+r.message:'')+
-  '\n\nQuestions? Just reply, or call or text 250-879-5043.\n\nAnndy Johnson\nAltamar Digital Studio\n250-879-5043 · altamardigitalstudio@gmail.com\nhttps://thepastor.github.io/studio/';
+  '\n\nQuestions? Just reply, or call or text 250-879-5043.\n\nAnndy Johnson\nAltamar Digital Studio\n250-879-5043 · hello@altamar.studio\nhttps://altamar.studio/studio/';
 }
 var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 
