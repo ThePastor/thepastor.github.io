@@ -331,7 +331,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .tv-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#5CD3DB;box-shadow:0 0 0 4px rgba(92,211,219,.25)}
 .tv-info .tag{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--turq-text)}
 .tv-info h3{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.1;margin:8px 0 4px;letter-spacing:-.01em}
-.tv-info .biz{color:var(--faint);font-size:14px;margin:0 0 14px}
+.tv-info .biz{color:var(--muted);font-size:14px;margin:0 0 14px}
 .tv-info p{color:var(--muted);margin:0 0 14px}
 .tv-info ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
 .tv-info li{display:flex;gap:10px;font-size:15px}
@@ -339,6 +339,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .tv-info .fits{font-size:14px;color:var(--muted);border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
 .tv-info .fits b{color:var(--ink)}
 .tv-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.tv-cta{font-size:14.5px;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px;margin-top:22px}.tv-cta a{color:var(--sea);font-weight:600}
 .tv-pages{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
 .tv-pages span{font-size:12.5px;border:1px solid var(--rule);background:var(--surface);border-radius:999px;padding:4px 10px;color:var(--muted)}
 .tv-note{margin-top:22px;font-size:13.5px;color:var(--faint)}
@@ -459,6 +460,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   .tv-live{left:50%;transform:translateX(-50%);bottom:auto;top:-14px;white-space:nowrap}
   .tv-info h3{font-size:28px}
   .tv-tab small{display:none}
+  .tv-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin:0 -16px;padding-inline:16px}.tv-tab{flex:none}
   .apps4{grid-template-columns:minmax(0,1fr)}
   .app4{flex-direction:row}
   .app4 .ph{aspect-ratio:auto;width:38%;flex:none;border-bottom:0;border-right:1px solid var(--rule)}
@@ -520,21 +522,84 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       </div>
       <p>Every site is designed around your business. These samples use the layouts the busiest sites in each industry rely on.</p>
     </div>
-    <div class="tgrid">
-      <a class="tcard" href="templates/#cafe" >
-        <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Sample · café &amp; restaurant</span></div><img src="images/cafe.webp" alt="Sample café website with menu, hours and location" loading="lazy"></div>
-        <div class="tbody"><div class="tag">[ CAFÉ · RESTAURANT ]</div><h3>Menu-first</h3><p>An open-now badge, a menu with photos and dietary tags, and order-ahead and directions one tap away on phones.</p><span class="open">See it live →</span></div>
-      </a>
-      <a class="tcard" href="templates/#barber" >
-        <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Sample · barber &amp; salon</span></div><img src="images/barber.webp" alt="Sample barbershop website with services, prices and booking" loading="lazy"></div>
-        <div class="tbody"><div class="tag">[ BARBER · SALON · SPA ]</div><h3>Book-first</h3><p>Prices with times, a book button for each barber, a gallery of recent work, and clear booking rules.</p><span class="open">See it live →</span></div>
-      </a>
-      <a class="tcard" href="templates/#trades" >
-        <div class="shot"><div class="chrome"><i></i><i></i><i></i><span>Sample · trades &amp; home services</span></div><img src="images/trades.webp" alt="Sample plumbing website with call button and quote form" loading="lazy"></div>
-        <div class="tbody"><div class="tag">[ TRADES · CLEANING · HOME ]</div><h3>Call-first</h3><p>A call button on every screen, a four-question quote form, trust badges, upfront prices and your service area.</p><span class="open">See it live →</span></div>
-      </a>
+    <div class="tv" data-tv data-base="templates/" data-start="cafe">
+      <div class="tv-tabs" role="tablist" aria-label="Sample websites"><button class="tv-tab" type="button" role="tab" data-t="cafe" aria-selected="true" aria-controls="tp-cafe">Café</button><button class="tv-tab" type="button" role="tab" data-t="barber" aria-selected="false" aria-controls="tp-barber">Barber</button><button class="tv-tab" type="button" role="tab" data-t="trades" aria-selected="false" aria-controls="tp-trades">Plumbing</button><button class="tv-tab" type="button" role="tab" data-t="restaurant" aria-selected="false" aria-controls="tp-restaurant">Restaurant</button><button class="tv-tab" type="button" role="tab" data-t="cleaning" aria-selected="false" aria-controls="tp-cleaning">Cleaning</button><button class="tv-tab" type="button" role="tab" data-t="salon" aria-selected="false" aria-controls="tp-salon">Salon</button><button class="tv-tab" type="button" role="tab" data-t="gym" aria-selected="false" aria-controls="tp-gym">Gym</button><button class="tv-tab" type="button" role="tab" data-t="auto" aria-selected="false" aria-controls="tp-auto">Auto repair</button><button class="tv-tab" type="button" role="tab" data-t="landscaping" aria-selected="false" aria-controls="tp-landscaping">Landscaping</button></div>
+      <div class="tv-stage">
+        <div class="tv-laptop"><div class="chrome"><i></i><i></i><i></i><span class="tv-url">copperleafcafe.ca</span></div>
+          <div class="tv-screen" data-w="1280" data-h="800" style="--w:1280;--h:800"><img class="tv-poster" loading="lazy" decoding="async" src="images/cafe.webp" data-pfx="images/" alt=""><iframe title="Live preview of the sample website on a computer" tabindex="-1" loading="lazy"></iframe></div>
+          <a class="tv-hit" href="templates/cafe/" target="_blank" rel="noopener" aria-label="Open the live sample in a new tab"></a></div>
+        <div class="tv-phone"><div class="tv-screen" data-w="390" data-h="780" style="--w:390;--h:780"><iframe class="tv-auto" title="Live preview of the sample website on a phone" tabindex="-1" loading="lazy"></iframe></div>
+          <a class="tv-hit" href="templates/cafe/" target="_blank" rel="noopener" aria-label="Open the live sample in a new tab" style="border-radius:30px"></a></div>
+        <span class="tv-live">Live sample</span>
+      </div>
+      <div class="tv-panels">
+        <div class="tv-info" id="tp-cafe" role="tabpanel" data-panel="cafe" data-url="copperleafcafe.ca">
+          <div class="tag">Café &amp; restaurant · Menu-first</div>
+          <h3>Menu-first</h3>
+          <p class="biz">Shown as Copperleaf Café, a fictional business</p>
+          <p>An open-now badge, a menu with photos and dietary tags, and order-ahead and directions one tap away on phones.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/cafe/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#cafe">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-barber" role="tabpanel" data-panel="barber" data-url="fadetheory.ca" hidden>
+          <div class="tag">Barber &amp; salon · Book-first</div>
+          <h3>Book-first</h3>
+          <p class="biz">Shown as Fade Theory Barbers, a fictional business</p>
+          <p>Prices with times, a book button for each barber, a gallery of recent work, and clear booking rules.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/barber/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#barber">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-trades" role="tabpanel" data-panel="trades" data-url="basaltplumbing.ca" hidden>
+          <div class="tag">Trades &amp; home services · Call-first</div>
+          <h3>Call-first</h3>
+          <p class="biz">Shown as Basalt Plumbing &amp; Heating, a fictional business</p>
+          <p>A call button on every screen, a four-question quote form, trust badges, upfront prices and your service area.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/trades/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#trades">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-restaurant" role="tabpanel" data-panel="restaurant" data-url="bunchgrasskitchen.ca" hidden>
+          <div class="tag">Family restaurant · Order-by-phone</div>
+          <h3>Order-by-phone</h3>
+          <p class="biz">Shown as Bunchgrass Family Kitchen, a fictional business</p>
+          <p>Families decide fast: what&#x27;s on the menu, what it costs, and whether they can call ahead. The menu board and the phone number do the selling.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/restaurant/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#restaurant">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-cleaning" role="tabpanel" data-panel="cleaning" data-url="ponderosahomecleaning.ca" hidden>
+          <div class="tag">House cleaning · Quote-first</div>
+          <h3>Quote-first</h3>
+          <p class="biz">Shown as Ponderosa Home Cleaning, a fictional business</p>
+          <p>People hiring a cleaner compare prices and want to know exactly what&#x27;s included. Clear packages and a short quote form close the deal.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/cleaning/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#cleaning">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-salon" role="tabpanel" data-panel="salon" data-url="silverthreadsalon.ca" hidden>
+          <div class="tag">Hair &amp; nail salon · Price-list</div>
+          <h3>Price-list</h3>
+          <p class="biz">Shown as Silverthread Hair &amp; Nails, a fictional business</p>
+          <p>Salon clients read the price list, pick a person, and ask for a time. An elegant two-column menu and a simple request form do the work.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/salon/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#salon">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-gym" role="tabpanel" data-panel="gym" data-url="coyotehillmuaythai.ca" hidden>
+          <div class="tag">Gym &amp; martial arts · Trial-first</div>
+          <h3>Trial-first</h3>
+          <p class="biz">Shown as Coyote Hill Muay Thai &amp; Fitness, a fictional business</p>
+          <p>New members want to know when classes run and whether they can try one. The schedule and a free-class form are the whole pitch.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/gym/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#gym">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-auto" role="tabpanel" data-panel="auto" data-url="valleylineauto.ca" hidden>
+          <div class="tag">Auto repair · Price-first</div>
+          <h3>Price-first</h3>
+          <p class="biz">Shown as Valleyline Auto Repair, a fictional business</p>
+          <p>Drivers worry about the bill. Typical price ranges, a no-surprises process and an easy service booking build the trust a garage needs.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/auto/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#auto">Details</a></div>
+        </div>
+        <div class="tv-info" id="tp-landscaping" role="tabpanel" data-panel="landscaping" data-url="juniperbenchyards.ca" hidden>
+          <div class="tag">Landscaping &amp; snow · Season-first</div>
+          <h3>Season-first</h3>
+          <p class="biz">Shown as Juniper Bench Landscaping &amp; Snow, a fictional business</p>
+          <p>Yard work changes with the season. A spring-fall and winter switch shows the right services at the right time, with an estimate one tap away.</p>
+          <div class="tv-actions"><a class="btn primary" href="templates/landscaping/" target="_blank" rel="noopener">Open the live sample ↗</a><a class="btn ghost" href="templates/#landscaping">Details</a></div>
+        </div>
+        <p class="tv-cta"><b>Like one of these?</b> We'll build your own homepage on it, free. <a href="#contact">Get my free mockup →</a></p>
+      </div>
     </div>
-    <div class="more"><p><b>Try them on a computer and a phone,</b> side by side, with what each layout is best for.</p><a class="btn ghost" href="templates/">Compare all templates →</a></div>
+    <div class="more"><p><b>Nine samples, nine industries.</b> See each one on a computer and a phone, with what the layout is best for.</p><a class="btn ghost" href="templates/">Compare all templates →</a></div>
   </section>
 
   <section class="block" id="pricing">
