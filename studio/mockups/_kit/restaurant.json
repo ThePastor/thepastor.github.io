@@ -1,0 +1,73 @@
+{
+  "template": "restaurant",
+  "kind": "family restaurant",
+  "name": "Bunchgrass Family Kitchen",
+  "logo": {"a": "Bunchgrass", "b": "Family Kitchen"},
+  "schema_type": "Restaurant",
+  "cuisine": ["Canadian", "Diner", "Family"],
+  "price_range": "$$",
+  "menu_anchor": "#menu",
+  "meta_description": "Bunchgrass Family Kitchen: all-day breakfast, burgers, pasta and pie, dine-in or takeout. Order by phone.",
+  "headline": "Big breakfasts, burgers and pie. Come hungry, bring the kids.",
+  "intro": "A family restaurant for the whole valley: breakfast all day, comfort food at dinner, and pie by the slice. Eat in, or call ahead and pick it up hot.",
+  "badges": ["Dine-in & takeout", "Kids eat for $7", "Breakfast all day"],
+  "rating": {"stars": "4.7", "count": "389"},
+  "phone": "250-555-0118",
+  "address": {"street": "210 Sample Street", "city": "Kamloops", "region": "BC", "postal": "V2B 0A1"},
+  "map_query": "Kamloops BC",
+  "parking": "Free lot behind the building. High chairs and booster seats for the little ones.",
+  "hours": {"mon": ["07:00", "20:00"], "tue": ["07:00", "20:00"], "wed": ["07:00", "20:00"], "thu": ["07:00", "20:00"], "fri": ["07:00", "21:00"], "sat": ["07:00", "21:00"], "sun": ["08:00", "15:00"]},
+  "hours_note": "Kitchen closes 30 minutes before close. Open on long weekends.",
+  "theme_color": "#12312B",
+  "fonts": "family=Alfa+Slab+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "specials": [
+    {"day": "Mon", "what": "Meatloaf dinner", "price": "$17"},
+    {"day": "Tue", "what": "Two-for-one kids' meals", "price": ""},
+    {"day": "Wed", "what": "Pasta night: any pasta + garlic toast", "price": "$16"},
+    {"day": "Thu", "what": "Turkey dinner", "price": "$19"},
+    {"day": "Fri", "what": "Fish & chips", "price": "$18"},
+    {"day": "Sat", "what": "Steak & eggs", "price": "$22"},
+    {"day": "Sun", "what": "Pancake stack, bottomless coffee", "price": "$12"}
+  ],
+  "services": [
+    {"id": "breakfast", "group": "Breakfast", "when": "all day", "photo": "pancakes.webp", "alt": "A tall stack of pancakes with blueberries and maple syrup",
+     "items": [
+       {"name": "Bunchgrass breakfast", "desc": "Two eggs, bacon or sausage, hash browns, toast", "price": "$14.50"},
+       {"name": "Buttermilk pancakes", "desc": "Three-stack with blueberries and real maple syrup", "price": "$12.00"},
+       {"name": "Denver omelette", "desc": "Ham, peppers, onion, cheddar, with toast", "price": "$15.00"},
+       {"name": "Breakfast poutine", "desc": "Hash browns, gravy, curds, fried egg", "price": "$14.00"}]},
+    {"id": "mains", "group": "Burgers & mains", "photo": "burger.webp", "alt": "A burger with lettuce and tomato next to a pile of fries",
+     "items": [
+       {"name": "Valley classic burger", "desc": "Local beef, cheddar, house sauce, fries or salad", "price": "$17.50"},
+       {"name": "Spaghetti & meatballs", "desc": "Slow-cooked tomato sauce, parmesan", "price": "$18.00"},
+       {"name": "Fish & chips", "desc": "Two pieces of cod, coleslaw, tartar", "price": "$19.00"},
+       {"name": "Harvest bowl", "tags": ["V"], "desc": "Grains, roast vegetables, greens, tahini", "price": "$16.00"}]},
+    {"id": "kids", "group": "Kids (10 and under)",
+     "items": [
+       {"name": "Mini pancakes", "price": "$7.00"},
+       {"name": "Grilled cheese & fries", "price": "$7.00"},
+       {"name": "Chicken strips & fries", "price": "$7.00"},
+       {"name": "Buttered noodles", "price": "$7.00"}]},
+    {"id": "pie", "group": "Pie & dessert", "photo": "pie.webp", "alt": "A slice of lattice apple pie on a plate with fresh apples",
+     "items": [
+       {"name": "Apple pie", "desc": "By the slice, add ice cream $2", "price": "$7.50"},
+       {"name": "Saskatoon berry pie", "price": "$8.00"},
+       {"name": "Whole pie to go", "desc": "Order a day ahead", "price": "$32.00"}]}
+  ],
+  "menu_legend": "V vegetarian. Gluten-free bread and buns available. Tell your server about allergies.",
+  "takeout_steps": ["Call us and tell us your order", "We tell you when it'll be ready, usually 20 minutes", "Pick it up at the takeout counter by the front door"],
+  "story": {"title": "Three generations at the grill", "text": "This is where the family's story goes: who opened it, the recipes that never left the menu, and why locals keep coming back on Sunday mornings."},
+  "reviews": [
+    {"text": "Best pancakes in town and the staff are amazing with our kids.", "who": "Megan S."},
+    {"text": "Called in a takeout order for six and it was ready and hot in 20 minutes.", "who": "Ravi P."},
+    {"text": "The Saskatoon berry pie is worth the drive from Barriere.", "who": "Lorraine K."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "Green leather booths and a wooden table in a warm, tiled dining room"},
+    "room": {"file": "booth.webp", "alt": "Red diner chairs and tables by a sunny window"},
+    "takeout": {"file": "takeout.webp", "alt": "Takeout boxes of pasta and noodles opened on a table"},
+    "g1": {"file": "spaghetti.webp", "alt": "A plate of spaghetti with tomato sauce and grated cheese"}
+  },
+  "sample_only": ["rating", "reviews", "story", "badges", "specials", "parking", "hours_note", "menu_legend", "takeout_steps"]
+}

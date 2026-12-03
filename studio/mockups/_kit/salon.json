@@ -1,0 +1,65 @@
+{
+  "template": "salon",
+  "kind": "hair and nail salon",
+  "name": "Silverthread Hair & Nails",
+  "logo": {"a": "Silverthread", "b": "Hair & Nails"},
+  "schema_type": "BeautySalon",
+  "price_range": "$$",
+  "meta_description": "Silverthread Hair & Nails: cuts, colour, gel and manicures in Kamloops. See prices and request an appointment online.",
+  "headline": "Hair and nails, done with care.",
+  "intro": "Cuts, colour and styling upstairs; manicures, pedicures and gel at the nail bar. Book one or both in the same visit.",
+  "badges": ["Hair & nails under one roof", "Evening appointments", "Gift cards"],
+  "rating": {"stars": "4.8", "count": "276"},
+  "phone": "250-555-0136",
+  "address": {"street": "88 Sample Avenue", "city": "Kamloops", "region": "BC", "postal": "V2C 0B2"},
+  "map_query": "Kamloops BC",
+  "parking": "Street parking out front; free two-hour lot across the road.",
+  "hours": {"tue": ["09:00", "18:00"], "wed": ["09:00", "18:00"], "thu": ["09:00", "20:00"], "fri": ["09:00", "20:00"], "sat": ["09:00", "17:00"]},
+  "hours_note": "Closed Sunday and Monday. Late appointments Thursday and Friday.",
+  "theme_color": "#3B1F3A",
+  "fonts": "family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "services": [
+    {"id": "hair", "group": "Hair", "photo": "blowdry.webp", "alt": "A stylist blow-drying a client's hair",
+     "items": [
+       {"name": "Women's cut & style", "price": "$68+"},
+       {"name": "Men's cut", "price": "$38+"},
+       {"name": "Kids' cut (12 & under)", "price": "$28"},
+       {"name": "Blow-dry & style", "price": "$45+"},
+       {"name": "Root colour", "price": "$95+"},
+       {"name": "Full highlights", "price": "$165+"},
+       {"name": "Balayage", "price": "$210+"},
+       {"name": "Toner / gloss", "price": "$40"}]},
+    {"id": "nails", "group": "Nails", "photo": "manicure.webp", "alt": "A manicurist shaping a client's nails",
+     "items": [
+       {"name": "Classic manicure", "price": "$35"},
+       {"name": "Gel manicure", "price": "$50"},
+       {"name": "Gel removal", "price": "$15"},
+       {"name": "Classic pedicure", "price": "$55"},
+       {"name": "Spa pedicure", "price": "$70"},
+       {"name": "Acrylic full set", "price": "$70+"},
+       {"name": "Nail art (per nail)", "price": "$5+"}]}
+  ],
+  "team": [
+    {"name": "Marisol", "role": "Owner · colour specialist"},
+    {"name": "Kenji", "role": "Cuts & men's grooming"},
+    {"name": "Tess", "role": "Stylist · curly hair"},
+    {"name": "Ana", "role": "Nail artist"}
+  ],
+  "reviews": [
+    {"text": "Marisol fixed a box-dye disaster and I left with the best colour I've ever had.", "who": "Hannah L."},
+    {"text": "Booked a cut and a gel mani back to back on a Thursday night. So easy.", "who": "Courtney B."},
+    {"text": "Finally a stylist who knows curly hair. Tess is a gem.", "who": "Amara O."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "Salon chairs facing round mirrors in a bright, quiet studio"},
+    "g1": {"file": "chair.webp", "alt": "A black salon chair beside a white wall"},
+    "g2": {"file": "polish.webp", "alt": "Five bottles of nail polish in different colours"},
+    "g3": {"file": "tools.webp", "alt": "Hands holding a comb and scissors"},
+    "g4": {"file": "nailtools.webp", "alt": "Manicure tools laid out on a white towel"},
+    "g5": {"file": "nails.webp", "alt": "Glitter polish being brushed onto pink nails"},
+    "g6": {"file": "nailsalon.webp", "alt": "A client's hands at the nail bar"},
+    "g7": {"file": "manicure.webp", "alt": "A manicurist shaping a client's nails"}
+  },
+  "sample_only": ["rating", "reviews", "badges", "team", "parking", "hours_note"]
+}

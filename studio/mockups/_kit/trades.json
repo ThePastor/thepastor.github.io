@@ -1,0 +1,324 @@
+{
+  "template": "trades",
+  "kind": "plumbing and heating",
+  "name": "Basalt Plumbing & Heating",
+  "logo": {
+    "a": "Basalt Plumbing",
+    "b": "& Heating · Kamloops"
+  },
+  "schema_type": "Plumber",
+  "price_range": "$$",
+  "meta_description": "Basalt Plumbing & Heating: licensed plumbers and gas fitters for leaks, furnaces and hot water tanks, with upfront pricing.",
+  "headline": "Kamloops plumbing & heating, fixed right the first time.",
+  "intro": "Licensed plumbers and gas fitters for leaks, furnaces and hot water tanks. Upfront pricing, clean work, and a real person answers the phone.",
+  "emergency": "24/7 emergency service",
+  "chips": [
+    "Licensed & insured",
+    "Free estimates",
+    "Local since 2004"
+  ],
+  "rating": {
+    "stars": "4.9",
+    "count": "258"
+  },
+  "phone": "250-555-0163",
+  "email": "office@basalt.example",
+  "address": {
+    "street": "789 Sample Road",
+    "city": "Kamloops",
+    "region": "BC",
+    "postal": "V2C 0A3"
+  },
+  "map_query": "Kamloops BC",
+  "hours": {
+    "mon": [
+      "07:00",
+      "18:00"
+    ],
+    "tue": [
+      "07:00",
+      "18:00"
+    ],
+    "wed": [
+      "07:00",
+      "18:00"
+    ],
+    "thu": [
+      "07:00",
+      "18:00"
+    ],
+    "fri": [
+      "07:00",
+      "18:00"
+    ],
+    "sat": [
+      "08:00",
+      "14:00"
+    ],
+    "sun": null
+  },
+  "hours_note": "Office hours. Emergency calls are answered 24/7.",
+  "area_served": [
+    "Kamloops",
+    "Sun Peaks",
+    "Logan Lake",
+    "Chase",
+    "Savona",
+    "Barriere"
+  ],
+  "towns": [
+    "Downtown",
+    "North Shore",
+    "Sahali",
+    "Aberdeen",
+    "Brocklehurst",
+    "Valleyview",
+    "Westsyde",
+    "Juniper Ridge",
+    "Dallas",
+    "Sun Peaks",
+    "Logan Lake",
+    "Chase",
+    "Savona",
+    "Barriere"
+  ],
+  "area_note": "No travel charge anywhere in Kamloops. Small travel fee for outlying towns.",
+  "theme_color": "#0F2340",
+  "fonts": "family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600;700",
+  "package": {
+    "name": "Standard Site",
+    "price": "$700"
+  },
+  "promise": {
+    "title": "15-minute callback",
+    "text": "Leave a message or a quote request and we call you back within 15 minutes, 7 am to 6 pm."
+  },
+  "trust": [
+    {
+      "big": "20+ years",
+      "small": "Serving the Thompson region"
+    },
+    {
+      "big": "2-hour window",
+      "small": "We show up when we say"
+    },
+    {
+      "big": "1-year warranty",
+      "small": "On all labour, in writing"
+    },
+    {
+      "big": "$0 surprises",
+      "small": "Price agreed before work starts"
+    }
+  ],
+  "services_intro": "Every job starts with a flat-rate price. If we can't fix it, you don't pay the service call.",
+  "services": [
+    {
+      "group": "Services",
+      "items": [
+        {
+          "name": "Emergency repairs",
+          "icon": "i-drop",
+          "urgent": true,
+          "desc": "Burst pipes, major leaks, backed-up drains and no-heat calls, day or night.",
+          "price": "Answered 24/7"
+        },
+        {
+          "name": "Furnaces & boilers",
+          "icon": "i-flame",
+          "desc": "Repairs, replacements and yearly tune-ups. We service all major brands.",
+          "price": "Tune-up from $149"
+        },
+        {
+          "name": "Hot water tanks",
+          "icon": "i-tank",
+          "desc": "Tank and tankless installs, often same day. Old tank hauled away.",
+          "price": "Installed from $1,650"
+        },
+        {
+          "name": "Drain cleaning",
+          "icon": "i-pipe",
+          "desc": "Kitchen, bathroom and main-line clogs cleared with the right tools.",
+          "price": "From $179"
+        },
+        {
+          "name": "Camera inspection",
+          "icon": "i-cam",
+          "desc": "See exactly what's in your line before anyone digs.",
+          "price": "From $249"
+        },
+        {
+          "name": "Bathroom & kitchen",
+          "icon": "i-bath",
+          "desc": "Fixtures, toilets, faucets and full renovation plumbing.",
+          "price": "Free on-site estimate"
+        },
+        {
+          "name": "Gas fitting",
+          "icon": "i-gas",
+          "desc": "BBQ lines, ranges, fireplaces and appliance hookups, permitted and inspected.",
+          "price": "Quoted per job"
+        },
+        {
+          "name": "Winterizing",
+          "icon": "i-snow",
+          "desc": "Cabins and seasonal homes drained and protected before the freeze.",
+          "price": "From $199"
+        },
+        {
+          "name": "Water treatment",
+          "icon": "i-drop",
+          "desc": "Softeners and filtration for hard Kamloops water.",
+          "price": "Free water test"
+        }
+      ]
+    }
+  ],
+  "quote_needs": [
+    "Leak or burst pipe",
+    "No heat / furnace",
+    "Hot water tank",
+    "Drain clog",
+    "Bathroom or kitchen",
+    "Gas fitting",
+    "Something else"
+  ],
+  "steps": [
+    {
+      "title": "Call or request a quote",
+      "text": "A real person answers. We ask a few questions and book a 2-hour window."
+    },
+    {
+      "title": "We diagnose on site",
+      "text": "Your plumber explains the problem and gives a flat-rate price before starting."
+    },
+    {
+      "title": "We do the work",
+      "text": "Floors covered, mess cleaned up, and everything tested before we leave."
+    },
+    {
+      "title": "Backed for a year",
+      "text": "Our labour is guaranteed in writing for 12 months."
+    }
+  ],
+  "work": [
+    {
+      "photo": "bath.webp",
+      "alt": "A finished modern bathroom with a glass shower and vanity",
+      "w": 1200,
+      "h": 800,
+      "title": "Bathroom renovation",
+      "where": "Aberdeen · shower, vanity and new lines"
+    },
+    {
+      "photo": "copper.webp",
+      "alt": "Copper pipe fittings sorted in bins",
+      "w": 800,
+      "h": 600,
+      "title": "Copper repipe",
+      "where": "Sahali · 1970s home"
+    },
+    {
+      "photo": "faucet.webp",
+      "alt": "A new kitchen faucet running water",
+      "w": 800,
+      "h": 600,
+      "title": "Kitchen faucet & sink",
+      "where": "Juniper Ridge"
+    },
+    {
+      "photo": "tools.webp",
+      "alt": "Hand tools organized on a workshop wall",
+      "w": 800,
+      "h": 600,
+      "title": "Fully stocked vans",
+      "where": "Most repairs done in one visit"
+    }
+  ],
+  "creds": [
+    {
+      "title": "Licensed gas contractor",
+      "text": "Technical Safety BC · #LGC-0000 (sample)"
+    },
+    {
+      "title": "Red Seal plumbers",
+      "text": "Every tech is journeyman-certified"
+    },
+    {
+      "title": "WorkSafeBC covered",
+      "text": "Clearance letter on request"
+    },
+    {
+      "title": "$5M liability insurance",
+      "text": "Certificate on request"
+    }
+  ],
+  "about": "This is where the owner's story goes: how long you've worked in Kamloops, who's on the team, and why customers call back. A real photo of you and your truck builds more trust than any stock photo, and it goes here in place of this one.",
+  "financing": "Financing available on furnaces and tanks over $1,000, on approved credit.",
+  "faq": [
+    {
+      "q": "How much does a service call cost?",
+      "a": "$99, and it's credited toward the repair if you go ahead. You get a flat-rate price before any work starts."
+    },
+    {
+      "q": "How fast can you get here?",
+      "a": "Emergencies usually within 1–2 hours in Kamloops. Regular jobs are booked in a 2-hour window, often the same or next day."
+    },
+    {
+      "q": "Do you work evenings and weekends?",
+      "a": "Yes. Emergency calls are answered 24/7. Evening and weekend rates are shown before we book."
+    },
+    {
+      "q": "Is your work guaranteed?",
+      "a": "All labour is guaranteed for 12 months, in writing. Parts carry the manufacturer's warranty."
+    },
+    {
+      "q": "How can I pay?",
+      "a": "Debit, credit card or e-Transfer. Financing is available on larger installs."
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Called at 11 pm with water coming through the ceiling. They were here in 40 minutes.",
+      "who": "Westsyde"
+    },
+    {
+      "text": "Gave me the price before starting and it didn't change. New tank in by lunch.",
+      "who": "Brocklehurst"
+    },
+    {
+      "text": "Clean, polite and explained everything. Our furnace has never run better.",
+      "who": "Sahali"
+    }
+  ],
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "alt": "A plumber in overalls working on the pipes in a bathroom"
+    },
+    "team": {
+      "file": "belt.webp",
+      "alt": "A worn leather tool belt with a hammer and pliers"
+    }
+  },
+  "sample_only": [
+    "rating",
+    "reviews",
+    "trust",
+    "creds",
+    "work",
+    "chips",
+    "faq",
+    "financing",
+    "email",
+    "promise",
+    "emergency",
+    "hours_note",
+    "services_intro",
+    "area_note",
+    "steps",
+    "team_title",
+    "towns"
+  ],
+  "team_title": "Local, licensed and on time"
+}

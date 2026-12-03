@@ -1,0 +1,21 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{#mode_sample}}<title>{{name}} — sample {{kind}} website · Altamar Digital Studio</title>
+<meta name="description" content="{{meta_description}} A sample website by Altamar Digital Studio; the business, names and reviews are fictional.">
+<link rel="canonical" href="https://altamar.studio/studio/templates/{{template}}/">
+<meta property="og:title" content="{{name}} — sample {{kind}} website">
+<meta property="og:description" content="A sample {{kind}} website by Altamar Digital Studio, Kamloops BC.">
+<meta property="og:url" content="https://altamar.studio/studio/templates/{{template}}/">
+<meta property="og:image" content="https://altamar.studio/studio/images/{{template}}.webp">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{{{ld_json}}}</script>{{/mode_sample}}
+{{#mode_mockup}}<title>{{name}} — free website mockup by Altamar Digital Studio</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="A free website mockup prepared for {{name}} by Altamar Digital Studio.">{{/mode_mockup}}
+<meta name="theme-color" content="{{theme_color}}">
+<link rel="icon" href="{{site}}favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="{{img}}{{photos.hero.file}}" imagesrcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?{{{fonts}}}&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{{fonts}}}&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{{fonts}}}&display=swap"></noscript>

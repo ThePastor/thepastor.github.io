@@ -1,0 +1,324 @@
+<!doctype html>
+<!-- {{name}} — website by Altamar Digital Studio. Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. Proprietary template; not for reuse without a licence. -->
+<html lang="en-CA">
+<head>
+{{>head}}
+<style>
+
+
+:root{--cream:#F6F1E7;--paper:#FFFCF6;--forest:#1F4A38;--forest-2:#16382A;--sun:#F2C14E;--ink:#1D2A24;--muted:#5C665F;--rule:#E4DCCB;--tag:#EDE5D3;
+--serif:"Young Serif",Georgia,serif;--sans:"Work Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--sans)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--forest);font-size:16px;cursor:pointer}
+.btn.solid{background:var(--forest);color:#fff}.btn.solid:hover{background:var(--forest-2)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--forest-2)}
+.btn.ghost{background:transparent;color:var(--forest)}
+.btn.light{border-color:#fff;color:#fff}
+/* header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(246,241,231,.94);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--rule)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:var(--serif);font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo i{width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--forest);display:inline-block;transform:rotate(-45deg)}
+nav.main{display:flex;gap:24px;align-items:center;font-weight:500}
+nav.main a{text-decoration:none}nav.main a:hover{color:var(--forest)}
+/* hero */
+.hero{position:relative;color:#fff;min-height:min(78vh,720px);min-height:min(78svh,720px);display:flex;align-items:flex-end}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,22,.15) 20%,rgba(15,30,22,.82) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-block:120px 56px;width:100%}
+.status{display:inline-flex;align-items:center;gap:8px;background:rgba(255,252,246,.95);color:var(--ink);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.status i{width:9px;height:9px;border-radius:50%;background:#2E9D62}.status.is-closed i{background:#C2553B}
+.hero h1{font-size:clamp(40px,7vw,78px);margin:16px 0 14px;max-width:14ch}
+.hero p{font-size:19px;max-width:48ch;margin:0 0 26px;color:#F3EEE4}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.rating{margin-top:22px;font-size:15px;color:#EDE6D8}.rating b{color:var(--sun)}
+/* sections */
+section{padding-block:80px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--forest);margin-bottom:10px}
+.lead{color:var(--muted);max-width:56ch;margin:12px 0 0}
+h2{font-size:clamp(32px,4.5vw,48px)}
+/* quick info strip */
+.strip{background:var(--forest);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.strip .wrap>div{padding:22px 20px;border-right:1px solid rgba(255,255,255,.15)}.strip .wrap>div:last-child{border:0}
+.strip small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sun);font-weight:600}
+.strip a{text-decoration:none}
+/* menu */
+.menuhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.chips{position:sticky;top:64px;z-index:30;background:var(--cream);display:flex;gap:8px;overflow-x:auto;padding-block:14px;margin-top:22px;border-bottom:1px solid var(--rule);scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;border:1px solid var(--rule);background:var(--paper);padding:8px 16px;border-radius:999px;font-weight:500;font-size:15px}
+.chips a:hover{border-color:var(--forest)}
+.cat{padding-top:34px;scroll-margin-top:130px}
+.cat h3{font-size:28px;margin-bottom:6px}
+.cat .note{color:var(--muted);font-size:15px;margin:0 0 14px}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.feat figure{margin:0;background:var(--paper);border:1px solid var(--rule);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:140px 1fr}
+.feat figure:only-child{grid-column:1/-1;grid-template-columns:220px 1fr}.feat figure:only-child img{width:220px}
+.feat img{width:140px;height:100%;min-height:140px;object-fit:cover}
+.feat figcaption{padding:16px 18px;display:grid;align-content:center;gap:4px}
+.feat figcaption b{font-size:18px}.feat figcaption span{color:var(--muted);font-size:15px}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px dashed var(--rule)}
+.item b{font-weight:600}.item .p{font-weight:600;font-variant-numeric:tabular-nums}
+.item small{grid-column:1/-1;color:var(--muted);font-size:14.5px}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;background:var(--tag);color:var(--forest);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.legend{margin-top:22px;font-size:14px;color:var(--muted)}
+/* order band */
+.band{background:var(--sun);color:var(--forest-2);border-radius:28px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.band h2{font-size:clamp(28px,4vw,40px)}
+.band p{margin:6px 0 0}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.story img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.story blockquote{font-family:var(--serif);font-size:22px;line-height:1.4;margin:22px 0 10px;color:var(--forest)}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px;margin-top:40px}
+.gallery img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.gallery img:first-child{aspect-ratio:auto}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.review{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start}
+.stars{color:#C98A12;letter-spacing:2px}
+.review p{margin:0}.review small{color:var(--muted)}
+.ex{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:6px;padding:1px 6px;justify-self:start}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:28px}
+.hours{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+.hours td{padding:10px 0;border-bottom:1px solid var(--rule)}.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.today td{font-weight:700;color:var(--forest)}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500;font-size:13px;color:var(--muted)}
+.hours tr.closed td:last-child{color:var(--muted)}
+.mapcard{display:grid;gap:14px;align-content:start}
+.mapart{height:170px;border-radius:16px;background:
+ linear-gradient(90deg,transparent 48%,#E9DFC9 48% 52%,transparent 52%),linear-gradient(0deg,transparent 58%,#E9DFC9 58% 62%,transparent 62%),
+ linear-gradient(25deg,transparent 30%,#DCE6D6 30% 44%,transparent 44%),#F1EADB;position:relative;overflow:hidden}
+.mapart::after{content:"";position:absolute;left:calc(50% - 14px);top:calc(40% - 30px);width:28px;height:28px;border-radius:50% 50% 50% 0;background:var(--forest);transform:rotate(-45deg);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.extras .card{padding:24px;display:grid;gap:10px;align-content:start}
+.extras h3{font-size:22px}
+.nl{display:flex;gap:8px;flex-wrap:wrap}.nl input{flex:1 1 160px;min-height:48px;border:1px solid var(--rule);border-radius:999px;padding:0 16px;font:inherit;background:#fff}
+/* footer */
+footer{background:var(--forest-2);color:#DCE3DE;padding-block:48px 110px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h3{font-size:20px;color:#fff;margin-bottom:10px}
+footer a{color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#AFC0B6}
+/* mobile action bar */
+.actionbar{display:none}
+@media(max-width:560px){nav.main .btn{min-height:40px;padding:0 14px;font-size:14px}}
+@media(max-width:380px){nav.main .btn{display:none}}
+@media(max-width:860px){
+ nav.main a:not(.btn){display:none}
+ .strip .wrap{grid-template-columns:1fr}.strip .wrap>div{border-right:0;border-bottom:1px solid rgba(255,255,255,.15);padding:14px 0}
+ .feat,.items,.story,.visit,.reviews,.extras{grid-template-columns:1fr}
+ .feat figure,.feat figure:only-child{grid-template-columns:110px 1fr}.feat img,.feat figure:only-child img{width:110px;min-height:110px}
+ .gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+ footer .wrap{grid-template-columns:1fr}
+ section{padding-block:60px}
+ .actionbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);border-top:1px solid var(--rule);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));gap:8px;box-shadow:0 -8px 24px rgba(0,0,0,.08)}
+ .actionbar a{min-height:52px;border-radius:14px;display:grid;place-items:center;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--rule)}
+ .actionbar a.go{background:var(--forest);color:#fff;border-color:var(--forest)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* iPhone / small-screen fixes */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip}
+.wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.hdr{-webkit-backdrop-filter:blur(8px)}
+@media(max-width:900px){
+ .hero{min-height:0!important}
+ .hero .wrap{padding-block:72px 32px!important}
+ .actionbar{padding-left:max(8px,env(safe-area-inset-left,0px))!important;padding-right:max(8px,env(safe-area-inset-right,0px))!important}
+ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+ footer{padding-bottom:40px!important}
+}
+
+/* v2: order-ahead demo, ax- footer note */
+.order{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+.band .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.ofm{background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:24px;display:grid;gap:14px;color:var(--ink)}
+.ofm h3{font-size:24px}
+.ofm label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.ofm input,.ofm select,.ofm textarea{font:inherit;font-weight:400;min-height:48px;border:1px solid #CFC5B0;border-radius:12px;padding:10px 14px;background:#fff;color:var(--ink);width:100%}
+.ofm textarea{min-height:92px;resize:vertical}
+.ofm .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ofm small{color:var(--muted);font-size:13.5px}
+.ax-fine{margin:0;color:#AFC0B6;font-size:14px}.ax-fine a{color:#fff}
+@media(max-width:860px){.order{grid-template-columns:1fr}.ofm .two{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+{{>topnote}}
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>{{name}}</a>
+    <nav class="main" aria-label="Main">
+      <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit</a>
+      <a class="btn solid" href="#order">Order pickup</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <picture>
+      <source type="image/webp" srcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" sizes="100vw">
+      <img src="{{img}}{{photos.hero.file}}" alt="{{photos.hero.alt}}" width="1600" height="900" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <span class="status" data-status><i aria-hidden="true"></i><span data-status-text>See today's hours below</span></span>
+      <h1>{{headline}}</h1>
+      <p>{{intro}}</p>
+      <div class="ctas">
+        <a class="btn sun" href="#order">Order pickup</a>
+        <a class="btn light" href="#menu">See the menu</a>
+      </div>
+      {{#rating}}<div class="rating"><b>★ {{stars}}</b> from {{count}} Google reviews{{#since}} · {{since}}{{/since}}</div>{{/rating}}
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><small>Today</small><span data-today>See hours</span></div>
+      <div><small>Find us</small><a href="{{map_url}}" target="_blank" rel="noopener">{{address.street}}, {{address.city}}</a></div>
+      <div><small>Call</small><a href="tel:{{tel}}">{{phone}}</a></div>
+    </div>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="menuhead">
+        <div>
+          <div class="eyebrow">Menu</div>
+          <h2>{{#menu_title}}{{menu_title}}{{/menu_title}}{{^menu_title}}Our menu{{/menu_title}}</h2>
+          {{#menu_intro}}<p class="lead">{{menu_intro}}</p>{{/menu_intro}}
+        </div>
+        <a class="btn ghost" href="#order">Order ahead</a>
+      </div>
+      <nav class="chips" aria-label="Menu sections">
+        {{#services}}<a href="#{{id}}">{{group}}</a>{{/services}}
+      </nav>
+      {{#services}}
+      <div class="cat" id="{{id}}">
+        <h3>{{group}}{{#when}} <span style="font-family:var(--sans);font-size:15px;color:var(--muted)">{{when}}</span>{{/when}}</h3>
+        {{#note}}<p class="note">{{note}}</p>{{/note}}
+        {{#featured.0}}<div class="feat">
+          {{#featured}}<figure><img src="{{img}}{{photo}}" alt="{{alt}}" width="{{w}}" height="{{h}}" loading="lazy" decoding="async">
+            <figcaption><b>{{name}}{{#tags}} <span class="tag">{{.}}</span>{{/tags}}</b><span>{{desc}}</span><b class="p">{{price}}</b></figcaption></figure>{{/featured}}
+        </div>{{/featured.0}}
+        <div class="items">
+          {{#items}}<div class="item"><b>{{name}}{{#tags}} <span class="tag">{{.}}</span>{{/tags}}</b><span class="p">{{price}}</span>{{#desc}}<small>{{desc}}</small>{{/desc}}</div>{{/items}}
+        </div>
+      </div>
+      {{/services}}
+      {{#menu_legend}}<p class="legend">{{menu_legend}}</p>{{/menu_legend}}
+    </div>
+  </section>
+
+  <section id="order" style="padding-top:0">
+    <div class="wrap order">
+      <div class="band" style="flex-direction:column;align-items:flex-start">
+        {{#order}}<h2>{{title}}</h2>
+        <p>{{text}}</p>{{/order}}{{^order}}<h2>Order ahead</h2><p>Send your order and pick it up at the counter.</p>{{/order}}
+        <div class="ctas"><a class="btn solid" href="tel:{{tel}}">Call in an order</a></div>
+      </div>
+      <form class="ofm" data-demo aria-labelledby="ofm-h">
+        <h3 id="ofm-h">Pickup order</h3>
+        <label>What would you like?<textarea name="items" required placeholder="2 Copperleaf lattes, 1 butter croissant"></textarea></label>
+        <div class="two">
+          <label>Pickup time<select name="time">{{#order}}{{#times}}<option>{{.}}</option>{{/times}}{{/order}}{{^order}}<option>As soon as possible</option><option>In 30 minutes</option><option>In 1 hour</option>{{/order}}</select></label>
+          <label>Your name<input name="name" autocomplete="given-name" required></label>
+        </div>
+        <label>Phone, for a text when it's ready<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <button class="btn solid" type="submit">Place pickup order</button>
+        <small>{{#mode_sample}}Sample form: nothing is sent.{{/mode_sample}}{{#mode_mockup}}Mockup form: nothing is sent yet.{{/mode_mockup}} Pay at the counter when you pick up.</small>
+      </form>
+    </div>
+  </section>
+
+  <section id="story" style="background:var(--paper)">
+    <div class="wrap">
+      <div class="story">
+        <img src="{{img}}{{photos.story.file}}" alt="{{photos.story.alt}}" width="1200" height="900" loading="lazy" decoding="async">
+        <div>
+          <div class="eyebrow">Our story</div>
+          {{#story}}<h2>{{title}}</h2>
+          <blockquote>"{{quote}}"</blockquote>
+          <p class="lead" style="margin-top:0">{{text}}</p>{{/story}}
+          {{^story}}<h2>About {{name}}</h2><p class="lead">{{about}}</p>{{/story}}
+        </div>
+      </div>
+      <div class="gallery">
+        <img src="{{img}}{{photos.g1.file}}" alt="{{photos.g1.alt}}" width="800" height="1000" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g2.file}}" alt="{{photos.g2.alt}}" width="800" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g3.file}}" alt="{{photos.g3.alt}}" width="800" height="800" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="eyebrow">Reviews</div>
+      <h2>What regulars say</h2>
+      <p class="lead">{{>reviews_note}}</p>
+      <div class="reviews">
+        {{#reviews}}<figure class="review" style="margin:0"><span class="ex">Fictional example</span><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote style="margin:0"><p>"{{text}}"</p></blockquote><figcaption><small>{{who}} · Google review</small></figcaption></figure>{{/reviews}}
+        {{^reviews}}<div class="review"><span class="ex">Coming from Google</span><p>Your newest reviews, with stars and names, update here by themselves.</p></div>{{/reviews}}
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Visit</div>
+      <h2 style="margin-bottom:26px">Come by</h2>
+      <div class="visit">
+        <div class="card">
+          <h3 style="font-size:26px">Hours</h3>
+          <table class="hours">
+            <caption class="sr" style="position:absolute;left:-9999px">Opening hours</caption>
+            {{#hours_rows}}<tr data-d="{{js}}"{{#closed}} class="closed"{{/closed}}><th scope="row" style="text-align:left;font-weight:inherit;padding:10px 0;border-bottom:1px solid var(--rule)">{{day}}</th><td>{{text}}</td></tr>{{/hours_rows}}
+          </table>
+          {{#hours_note}}<p style="color:var(--muted);font-size:14.5px;margin:12px 0 0">{{hours_note}}</p>{{/hours_note}}
+        </div>
+        <div class="card mapcard">
+          <h3 style="font-size:26px">Find us</h3>
+          <a class="mapart" href="{{map_url}}" target="_blank" rel="noopener" aria-label="Open the location in Google Maps"></a>
+          <div><b>{{address_line}}</b>{{#parking}}<br><span style="color:var(--muted)">{{parking}}</span>{{/parking}}</div>
+          <div><a href="tel:{{tel}}">{{phone}}</a>{{#email}} · {{email}}{{/email}}</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn solid" href="{{map_url}}" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="tel:{{tel}}">Call us</a></div>
+        </div>
+      </div>
+      <div class="extras">
+        {{#extras}}<div class="card"><h3>{{title}}</h3><p style="margin:0;color:var(--muted)">{{text}}</p><a class="btn ghost" href="tel:{{tel}}">Ask us</a></div>{{/extras}}
+        <div class="card"><h3>What's baking</h3><p style="margin:0;color:var(--muted)">One email a month with new bakes and events.</p>
+          <form class="nl" data-demo><label for="nl-email" style="position:absolute;left:-9999px">Email</label><input id="nl-email" type="email" autocomplete="email" placeholder="Your email" required><button class="btn solid" type="submit">Sign up</button></form></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>{{name}}</h3>{{address_line}}<br><a href="tel:{{tel}}">{{phone}}</a>{{#email}} · {{email}}{{/email}}{{#social.0}}<br><span style="display:inline-flex;gap:14px;margin-top:10px">{{#social}}<a href="#top">{{label}}</a>{{/social}}</span>{{/social.0}}</div>
+    <div><h3>Hours</h3>{{#hours_groups}}{{days}} {{text}}<br>{{/hours_groups}}</div>
+    <div><h3>Order</h3><a href="#order">Pickup order</a><br><a href="#menu">Menu</a><br><a href="#visit">Directions</a></div>
+    <div class="fine"><span>© {{year}} {{name}}{{#mode_sample}} (sample){{/mode_sample}}</span>{{>foot_note}}</div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:{{tel}}">Call</a>
+  <a href="{{map_url}}" target="_blank" rel="noopener">Directions</a>
+  <a class="go" href="#order">Order</a>
+</nav>
+{{>demo}}
+</body>
+</html>

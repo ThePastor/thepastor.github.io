@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /studio/admin/
+Disallow: /studio/mockups/
 Sitemap: https://altamar.studio/sitemap.xml

@@ -1,0 +1,234 @@
+<!doctype html>
+<!-- {{name}} — website by Altamar Digital Studio. Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. Proprietary template; not for reuse without a licence. -->
+<html lang="en-CA">
+<head>
+{{>head}}
+<style>
+:root{--bg:#FFFFFF;--sky:#EAF3FF;--sky-2:#D6E7FD;--surface:#FFFFFF;--ink:#1E2A4A;--muted:#4D5876;--line:#D9E2F0;--accent:#F4C430;--accent-ink:#1E2A4A;--accent-t:#3A55A4;--blue:#3A55A4;
+--display:"Lexend",system-ui,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;--btn-r:12px;--card-r:20px;--focus:#3A55A4;--field-r:12px;--map-bg:#EEF4FC;--map-road:#D6E2F2;--map-park:#DCEEDC}
+{{>base_css}}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em}
+.btn.blue{background:var(--ink);border-color:var(--ink);color:#fff}
+.hdr{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1.05}
+.logo .mk{width:38px;height:38px;border-radius:12px;background:var(--accent);display:grid;place-items:center}
+.logo .mk svg{width:22px;height:22px}
+.logo b{font-family:var(--display);font-size:19px;display:block}.logo small{font-size:13px;color:var(--muted);font-weight:600}
+nav.main{display:flex;align-items:center;gap:24px;font-weight:600}
+nav.main a:not(.btn){text-decoration:none}
+.hero{background:linear-gradient(180deg,var(--sky) 0 78%,var(--bg) 78%);padding-block:56px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px)}
+.hero p.lead{font-size:19px;margin:18px 0 22px;color:var(--muted)}
+.ticks{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:8px;font-weight:600}
+.ticks li{display:flex;gap:10px;align-items:center}
+.ticks li::before{content:"";width:22px;height:22px;border-radius:50%;flex:none;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231E2A4A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .rating{margin-top:16px;color:var(--muted);font-size:15px}.hero .rating b{color:var(--ink)}
+.hero .ph{position:relative}
+.hero .ph img{border-radius:28px;aspect-ratio:4/3.4;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(30,42,74,.45)}
+.hero .chip{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px -12px rgba(30,42,74,.35);display:grid;gap:2px;font-size:14px}
+.hero .chip b{font-family:var(--display);font-size:20px}
+.sh{max-width:680px;margin-bottom:34px}
+.sh h2{font-size:clamp(30px,4vw,44px);margin-bottom:10px}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.tier{border:1.5px solid var(--line);border-radius:var(--card-r);padding:28px;display:grid;gap:14px;align-content:start;background:#fff;scroll-margin-top:90px}
+.tier.feat{background:var(--ink);color:#fff;border-color:var(--ink);position:relative}
+.tier.feat .lead,.tier.feat li{color:#D7DEEF}
+.tier .flag{position:absolute;top:-13px;left:28px;background:var(--accent);color:var(--ink);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.tier h3{font-size:22px}
+.tier .pr{font-family:var(--display);font-size:42px;font-weight:700;line-height:1}
+.tier .pr small{font-family:var(--body);font-size:15px;font-weight:600;color:var(--muted);display:block;margin-top:6px}
+.tier.feat .pr small{color:#B9C4DE}
+.tier ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:15.5px}
+.tier li{display:grid;grid-template-columns:18px 1fr;gap:10px}
+.tier li::before{content:"✓";font-weight:800;color:var(--blue)}.tier.feat li::before{color:var(--accent)}
+.tier .btn{margin-top:auto}
+.tier.feat .btn.ghost{color:#fff}
+.addons{margin-top:24px;background:var(--sky);border-radius:var(--card-r);padding:20px 24px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.addons b{font-family:var(--display)}
+.addons span{font-size:15.5px}
+.rooms{background:var(--sky)}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.room{background:#fff;border-radius:var(--card-r);overflow:hidden}
+.room img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.room h3{font-size:18px;padding:14px 16px}
+.quote{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.quote .side img{border-radius:var(--card-r);aspect-ratio:4/3;object-fit:cover;width:100%;margin-top:22px}
+.qf{background:#fff;border:1.5px solid var(--line);border-radius:var(--card-r);padding:28px;box-shadow:0 24px 50px -34px rgba(30,42,74,.5)}
+.qf h3{font-size:24px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;display:block}
+.seg input{position:absolute;opacity:0;inset:0}
+.seg span{display:block;border:1.5px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:600;cursor:pointer;background:#fff}
+.seg input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.seg input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.area{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.card{border:1.5px solid var(--line);border-radius:var(--card-r);padding:26px;display:grid;gap:12px;align-content:start;background:#fff}
+.card h3{font-size:22px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.towns li{background:var(--sky);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;cursor:pointer;font-size:17.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--display);font-size:22px;line-height:1;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#C9D2E6;padding-block:48px 34px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h3{font-size:18px;color:#fff;margin-bottom:10px}
+footer a{color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#A9B5D1}
+@media(max-width:900px){
+ nav.main a:not(.btn){display:none}
+ .hero .wrap,.quote,.area,.tiers{grid-template-columns:1fr}
+ .hero{padding-top:32px}
+ .hero .chip{left:12px;bottom:12px}
+ .rgrid{grid-template-columns:1fr 1fr}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:400px){nav.main .btn{padding:0 14px;font-size:15px}.logo small{display:none}}
+</style>
+</head>
+<body>
+{{>topnote}}
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l5 8h-3l4 6h-4l3 5H7l3-5H6l4-6H7z" fill="#1E2A4A"/></svg></span><span><b>{{logo.a}}</b><small>{{logo.b}}</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#prices">Prices</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+      <a class="btn" href="#quote">{{#free_quote}}Free quote{{/free_quote}}{{^free_quote}}Quote{{/free_quote}}</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">House cleaning · {{address.city}}</div>
+        <h1>{{headline}}</h1>
+        <p class="lead">{{intro}}</p>
+        {{#badges.0}}<ul class="ticks">{{#badges}}<li>{{.}}</li>{{/badges}}</ul>{{/badges.0}}
+        <div class="ctas"><a class="btn" href="#quote">Get a {{#free_quote}}free {{/free_quote}}quote</a><a class="btn blue" href="tel:{{tel}}">Call {{phone}}</a></div>
+        {{#rating}}<div class="rating"><b>★ {{stars}}</b> from {{count}} Google reviews</div>{{/rating}}
+      </div>
+      <div class="ph">
+        <picture>
+          <source type="image/webp" srcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" sizes="(max-width: 900px) 100vw, 50vw">
+          <img src="{{img}}{{photos.hero.file}}" alt="{{photos.hero.alt}}" width="1600" height="1067" fetchpriority="high">
+        </picture>
+        <div class="chip"><span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>Office hours below</span></span><span>{{#mode_sample}}Quotes the same day{{/mode_sample}}{{^mode_sample}}Call {{phone}}{{/mode_sample}}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="sh"><div class="eyebrow">Prices</div>{{#mode_sample}}<h2>Three ways to clean. One flat price.</h2>{{/mode_sample}}{{^mode_sample}}<h2>Services &amp; prices</h2>{{/mode_sample}}<p class="lead">{{#mode_sample}}Prices start at the amount shown for a home up to 1,200 sq ft. Your quote is set before we book and doesn't change on the day.{{/mode_sample}}{{^mode_sample}}Ask for a quote for your home.{{/mode_sample}}</p></div>
+      <div class="tiers">
+        {{#services}}<article class="tier{{#featured}} feat{{/featured}}" id="{{id}}">
+          {{#featured}}{{#mode_sample}}<span class="flag">Most booked</span>{{/mode_sample}}{{/featured}}
+          <h3>{{name}}</h3>
+          <div class="pr">{{price}}<small>{{per}}</small></div>
+          <p class="lead" style="margin:0">{{desc}}</p>
+          {{#list.0}}<ul>{{#list}}<li>{{.}}</li>{{/list}}</ul>{{/list.0}}
+          <a class="btn{{^featured}} ghost{{/featured}}" href="#quote">Quote a {{name}}</a>
+        </article>{{/services}}
+      </div>
+      {{#addons.0}}<div class="addons"><b>Add-ons</b>{{#addons}}<span>{{name}} · <strong>{{price}}</strong></span>{{/addons}}</div>{{/addons.0}}
+    </div>
+  </section>
+
+  {{#rooms.0}}<section class="rooms">
+    <div class="wrap">
+      <div class="sh"><div class="eyebrow">Room by room</div><h2>What every clean covers</h2></div>
+      <div class="rgrid">{{#rooms}}<figure class="room" style="margin:0"><img src="{{img}}{{photo}}" alt="{{alt}}" width="1200" height="1200" loading="lazy" decoding="async"><figcaption><h3>{{name}}</h3></figcaption></figure>{{/rooms}}</div>
+    </div>
+  </section>{{/rooms.0}}
+
+  <section id="quote">
+    <div class="wrap quote">
+      <div class="side">
+        <div class="eyebrow">{{#free_quote}}Free quote{{/free_quote}}{{^free_quote}}Quote{{/free_quote}}</div>
+        <h2 style="font-size:clamp(30px,4vw,44px)">Tell us about your home</h2>
+        <p class="lead" style="margin-top:12px">{{#mode_sample}}We reply with a flat price, usually within the hour during office hours. Prefer to talk?{{/mode_sample}}{{^mode_sample}}Send the details and we'll get back to you. Prefer to talk?{{/mode_sample}} Call <a href="tel:{{tel}}">{{phone}}</a>.</p>
+        <img src="{{img}}{{photos.spray.file}}" alt="{{photos.spray.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+      </div>
+      <form class="qf fm" data-demo aria-labelledby="qf-h">
+        <h3 id="qf-h">Get my price</h3>
+        <fieldset><legend>Type of clean</legend><div class="seg">{{#services}}<label><input type="radio" name="type" value="{{name}}"{{#_first}} checked{{/_first}}><span>{{name}}</span></label>{{/services}}</div></fieldset>
+        <div class="two">
+          <label>Bedrooms<select name="beds"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+          <label>Bathrooms<select name="baths"><option>1</option><option selected>1.5</option><option>2</option><option>2.5</option><option>3+</option></select></label>
+        </div>
+        <fieldset><legend>How often?</legend><div class="seg"><label><input type="radio" name="freq" value="Weekly"><span>Weekly</span></label><label><input type="radio" name="freq" value="Every 2 weeks" checked><span>Every 2 weeks</span></label><label><input type="radio" name="freq" value="Monthly"><span>Monthly</span></label><label><input type="radio" name="freq" value="Once"><span>Just once</span></label></div></fieldset>
+        <div class="two">
+          <label>Preferred date<input type="date" name="date"></label>
+          <label>Neighbourhood<input name="area" autocomplete="address-level3" placeholder="e.g. Aberdeen"></label>
+        </div>
+        <div class="two">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        </div>
+        <button class="btn" type="submit">Send for a quote</button>
+        {{#mode_sample}}<small>No payment needed to get a quote.</small>{{/mode_sample}}
+      </form>
+    </div>
+  </section>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Reviews</div>
+      <h2 style="font-size:clamp(30px,4vw,44px)">Clean houses, happy clients</h2>
+      <p class="lead" style="margin-top:10px">{{>reviews_note}}</p>
+      <div class="revs">
+        {{#reviews}}<figure class="rev"><span class="ex">Fictional example</span><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>"{{text}}"</p></blockquote><figcaption><small>{{who}} · Google review</small></figcaption></figure>{{/reviews}}
+        {{^reviews}}<div class="rev"><span class="ex">Coming from Google</span><p>Your newest reviews, with stars and names, update here by themselves.</p></div>{{/reviews}}
+      </div>
+    </div>
+  </section>
+
+  <section id="area" style="background:var(--sky)">
+    <div class="wrap">
+      <div class="sh"><div class="eyebrow">Service area &amp; hours</div><h2>Where we clean</h2></div>
+      <div class="area">
+        <div class="card"><h3>Neighbourhoods</h3>
+          {{#area.0}}<ul class="towns">{{#area}}<li>{{.}}</li>{{/area}}</ul>{{/area.0}}{{^area.0}}<p>{{address.city}} and nearby. Call to check your street.</p>{{/area.0}}
+          <a class="map" href="{{map_url}}" target="_blank" rel="noopener" aria-label="Open {{address.city}} in Google Maps"></a>
+          <div><b>{{address_line}}</b></div>
+        </div>
+        <div class="card"><h3>Office hours</h3>
+          <span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>
+          <table class="hours"><caption class="sr">Office hours</caption>{{#hours_rows}}<tr data-d="{{js}}"><th scope="row">{{day}}</th><td>{{text}}</td></tr>{{/hours_rows}}</table>
+          {{#hours_note}}<p style="color:var(--muted);font-size:14.5px;margin:0">{{hours_note}}</p>{{/hours_note}}
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn blue" href="tel:{{tel}}">Call {{phone}}</a>{{#email}}<a class="btn ghost" href="mailto:{{email}}">Email us</a>{{/email}}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{#faq.0}}<section id="faq">
+    <div class="wrap" style="max-width:820px">
+      <div class="eyebrow">FAQ</div>
+      <h2 style="font-size:clamp(30px,4vw,44px);margin-bottom:14px">Good questions</h2>
+      {{#faq}}<details><summary>{{q}}</summary><p>{{a}}</p></details>{{/faq}}
+    </div>
+  </section>{{/faq.0}}
+</main>
+<footer>
+  <div class="wrap">
+    <div><h3>{{name}}</h3>{{address_line}}<br><a href="tel:{{tel}}">{{phone}}</a></div>
+    <div><h3>Office hours</h3>{{#hours_groups}}{{days}} {{text}}<br>{{/hours_groups}}</div>
+    <div><h3>Book</h3><a href="#prices">Prices</a><br><a href="#quote">{{#free_quote}}Free quote{{/free_quote}}{{^free_quote}}Quote{{/free_quote}}</a><br><a href="#area">Service area</a></div>
+    <div class="fine"><span>© {{year}} {{name}}{{#mode_sample}} (sample){{/mode_sample}}</span>{{>foot_note}}</div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="#prices">Prices</a>
+  <a href="tel:{{tel}}">Call</a>
+  <a class="go" href="#quote">{{#free_quote}}Free quote{{/free_quote}}{{^free_quote}}Quote{{/free_quote}}</a>
+</nav>
+{{>demo}}
+</body>
+</html>

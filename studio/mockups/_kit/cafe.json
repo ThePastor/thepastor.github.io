@@ -1,0 +1,368 @@
+{
+  "template": "cafe",
+  "kind": "café",
+  "name": "Copperleaf Café",
+  "short": "Copperleaf",
+  "schema_type": "CafeOrCoffeeShop",
+  "cuisine": [
+    "Coffee",
+    "Bakery",
+    "Brunch"
+  ],
+  "price_range": "$",
+  "menu_anchor": "#menu",
+  "meta_description": "Copperleaf Café: small-batch espresso, soups made that morning and pastries out of the oven by 7.",
+  "headline": "Slow coffee and warm bakes, five minutes from downtown.",
+  "intro": "Small-batch espresso, soups made that morning, and pastries out of the oven by 7. Stay a while, or order ahead and skip the line.",
+  "rating": {
+    "stars": "4.8",
+    "count": "312",
+    "since": "a local favourite since 2016"
+  },
+  "phone": "250-555-0142",
+  "email": "hello@copperleaf.example",
+  "address": {
+    "street": "123 Sample Street",
+    "city": "Kamloops",
+    "region": "BC",
+    "postal": "V2C 0A1"
+  },
+  "map_query": "Kamloops BC",
+  "parking": "Free street parking on 3rd Ave. Two blocks from the downtown bus exchange.",
+  "hours": {
+    "mon": [
+      "07:00",
+      "16:00"
+    ],
+    "tue": [
+      "07:00",
+      "16:00"
+    ],
+    "wed": [
+      "07:00",
+      "16:00"
+    ],
+    "thu": [
+      "07:00",
+      "16:00"
+    ],
+    "fri": [
+      "07:00",
+      "16:00"
+    ],
+    "sat": [
+      "08:00",
+      "16:00"
+    ],
+    "sun": [
+      "09:00",
+      "14:00"
+    ]
+  },
+  "hours_note": "Closed Christmas Day and New Year's Day.",
+  "theme_color": "#1F4A38",
+  "fonts": "family=Young+Serif&family=Work+Sans:wght@400;500;600",
+  "package": {
+    "name": "Standard Site",
+    "price": "$700"
+  },
+  "menu_intro": "Oat and almond milk at no extra cost. Ask us about allergies; we're happy to check every ingredient.",
+  "services": [
+    {
+      "id": "coffee",
+      "group": "Coffee",
+      "note": "Espresso from a local roaster, rotated seasonally.",
+      "featured": [
+        {
+          "name": "Copperleaf latte",
+          "desc": "Double shot, steamed milk, a touch of honey and cinnamon.",
+          "price": "$5.75",
+          "photo": "latte.webp",
+          "alt": "A latte with a heart in the foam, on a bed of coffee beans",
+          "w": 800,
+          "h": 800
+        },
+        {
+          "name": "Pour-over of the week",
+          "desc": "Single origin, brewed to order. Ask what's on.",
+          "price": "$5.00",
+          "photo": "pourover.webp",
+          "alt": "Coffee dripping through a glass pour-over brewer",
+          "w": 800,
+          "h": 1000
+        }
+      ],
+      "items": [
+        {
+          "name": "Espresso",
+          "price": "$3.25",
+          "desc": "Double shot, house blend"
+        },
+        {
+          "name": "Americano",
+          "price": "$3.75"
+        },
+        {
+          "name": "Flat white",
+          "price": "$4.75"
+        },
+        {
+          "name": "Cappuccino",
+          "price": "$4.75"
+        },
+        {
+          "name": "Chai latte",
+          "tags": [
+            "VG option"
+          ],
+          "price": "$5.25",
+          "desc": "House-made spice syrup"
+        },
+        {
+          "name": "London fog",
+          "price": "$5.00"
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "group": "Breakfast",
+      "when": "until 11 am",
+      "featured": [
+        {
+          "name": "Avocado toast",
+          "tags": [
+            "V"
+          ],
+          "desc": "Sourdough, smashed avocado, poached egg, grilled halloumi.",
+          "price": "$13.50",
+          "photo": "brunch.webp",
+          "alt": "Avocado toast topped with a poached egg and grilled halloumi",
+          "w": 800,
+          "h": 800
+        }
+      ],
+      "items": [
+        {
+          "name": "Breakfast sandwich",
+          "price": "$9.50",
+          "desc": "Egg, cheddar, bacon or tomato, on a brioche bun"
+        },
+        {
+          "name": "Granola bowl",
+          "tags": [
+            "V"
+          ],
+          "price": "$8.75",
+          "desc": "Yogurt, berries, house granola"
+        },
+        {
+          "name": "Overnight oats",
+          "tags": [
+            "VG",
+            "GF"
+          ],
+          "price": "$7.50"
+        },
+        {
+          "name": "Toast & jam",
+          "price": "$4.50"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "group": "Lunch",
+      "featured": [
+        {
+          "name": "Soup & half sandwich",
+          "desc": "Today's soup with half of any sandwich.",
+          "price": "$14.00",
+          "photo": "lunch.webp",
+          "alt": "A croissant sandwich next to a cup of soup",
+          "w": 800,
+          "h": 800
+        }
+      ],
+      "items": [
+        {
+          "name": "Soup of the day",
+          "price": "$9.50",
+          "desc": "With sourdough. Ask for the GF bread."
+        },
+        {
+          "name": "Turkey & brie melt",
+          "price": "$13.50"
+        },
+        {
+          "name": "Roast veg sandwich",
+          "tags": [
+            "V"
+          ],
+          "price": "$12.00"
+        },
+        {
+          "name": "Harvest bowl",
+          "tags": [
+            "VG",
+            "GF"
+          ],
+          "price": "$14.00",
+          "desc": "Grains, roast squash, greens, tahini"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "group": "Bakery",
+      "featured": [
+        {
+          "name": "Butter croissant",
+          "tags": [
+            "V"
+          ],
+          "desc": "Laminated in house over three days. Gone by noon.",
+          "price": "$3.75",
+          "photo": "croissant.webp",
+          "alt": "A tray of golden butter croissants",
+          "w": 800,
+          "h": 800
+        }
+      ],
+      "items": [
+        {
+          "name": "Cardamom bun",
+          "tags": [
+            "V"
+          ],
+          "price": "$4.25"
+        },
+        {
+          "name": "Morning glory muffin",
+          "tags": [
+            "V"
+          ],
+          "price": "$3.50"
+        },
+        {
+          "name": "Gluten-free brownie",
+          "tags": [
+            "GF"
+          ],
+          "price": "$4.00"
+        },
+        {
+          "name": "Scone of the day",
+          "price": "$3.75"
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "group": "Cold drinks",
+      "items": [
+        {
+          "name": "Cold brew",
+          "price": "$4.75"
+        },
+        {
+          "name": "Iced latte",
+          "price": "$5.25"
+        },
+        {
+          "name": "Fresh lemonade",
+          "price": "$4.00"
+        },
+        {
+          "name": "Kombucha on tap",
+          "price": "$5.00"
+        }
+      ]
+    }
+  ],
+  "menu_legend": "V vegetarian · VG vegan · GF gluten-free. Our kitchen handles nuts, wheat and dairy.",
+  "order": {
+    "title": "Order ahead, skip the line",
+    "text": "Pickup is ready in about 10 minutes. Pay online or at the counter.",
+    "times": [
+      "As soon as possible",
+      "In 15 minutes",
+      "In 30 minutes",
+      "In 1 hour"
+    ]
+  },
+  "story": {
+    "title": "A neighbourhood café since 2016",
+    "quote": "We wanted a place where you know the barista's name, and they know your order.",
+    "text": "This is where the owner's story goes: how it started, who's behind the counter, and where the beans and flour come from. Real photos of your space and team go here too."
+  },
+  "reviews": [
+    {
+      "text": "The croissants are the real thing, and they remember my order every morning.",
+      "who": "Sam R."
+    },
+    {
+      "text": "Great spot to work for an hour. Quiet, good Wi-Fi and the best soup downtown.",
+      "who": "Priya K."
+    },
+    {
+      "text": "Ordered ahead on my phone and it was ready when I walked in.",
+      "who": "Dan M."
+    }
+  ],
+  "extras": [
+    {
+      "title": "Catering",
+      "text": "Coffee boxes and pastry trays for offices and events. Two days' notice."
+    },
+    {
+      "title": "Gift cards",
+      "text": "Any amount, sent by email or picked up at the counter."
+    }
+  ],
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "alt": "The café counter with the espresso machine and warm pendant lights"
+    },
+    "story": {
+      "file": "barista.webp",
+      "alt": "A barista pouring steamed milk into a latte"
+    },
+    "g1": {
+      "file": "window.webp",
+      "alt": "Wooden chairs lined up at a sunny café window"
+    },
+    "g2": {
+      "file": "croissant.webp",
+      "alt": "Fresh croissants on a tray"
+    },
+    "g3": {
+      "file": "latte.webp",
+      "alt": "A heart latte from above"
+    }
+  },
+  "social": [
+    {
+      "label": "Instagram"
+    },
+    {
+      "label": "Facebook"
+    }
+  ],
+  "sample_only": [
+    "rating",
+    "reviews",
+    "story",
+    "email",
+    "social",
+    "extras",
+    "parking",
+    "hours_note",
+    "menu_intro",
+    "menu_legend",
+    "order",
+    "menu_title"
+  ],
+  "menu_title": "Made here, every morning"
+}

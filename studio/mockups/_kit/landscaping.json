@@ -1,0 +1,54 @@
+{
+  "template": "landscaping",
+  "kind": "landscaping and snow removal company",
+  "name": "Juniper Bench Landscaping & Snow",
+  "logo": {"a": "Juniper Bench", "b": "Landscaping & Snow"},
+  "schema_type": "HomeAndConstructionBusiness",
+  "price_range": "$$",
+  "meta_description": "Juniper Bench Landscaping & Snow: lawn care, patios, retaining walls and seasonal snow plans in Kamloops. Free estimates.",
+  "headline": "Your yard, handled. Every season.",
+  "intro": "Lawn care, hedges and stonework from spring to fall, then plowing and shovelling all winter. One crew, one call, one plan for the whole year.",
+  "badges": ["Free on-site estimates", "WorkSafeBC covered", "Seasonal contracts"],
+  "rating": {"stars": "4.9", "count": "187"},
+  "phone": "250-555-0193",
+  "email": "hello@example.com",
+  "address": {"street": "Sample yard, 900 Sample Lane", "city": "Kamloops", "region": "BC", "postal": "V2B 0C4"},
+  "map_query": "Kamloops BC",
+  "hours": {"mon": ["07:00", "17:00"], "tue": ["07:00", "17:00"], "wed": ["07:00", "17:00"], "thu": ["07:00", "17:00"], "fri": ["07:00", "17:00"], "sat": ["08:00", "12:00"]},
+  "hours_note": "Office hours. Snow crews run 24/7 on storm days for contract clients.",
+  "theme_color": "#1F3324",
+  "fonts": "family=Bitter:wght@600;800&family=Karla:wght@400;600;700",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "seasons": true,
+  "summer": [
+    {"name": "Weekly lawn care", "price": "from $45 / visit", "desc": "Mow, trim, edge and blow off. April to October.", "photo": "mower.webp", "alt": "A push mower on freshly cut grass"},
+    {"name": "Hedge & shrub trimming", "price": "from $120", "desc": "Shaped, tidied and hauled away.", "photo": "trimmer.webp", "alt": "A hedge trimmer shaping a green hedge"},
+    {"name": "Patios & walkways", "price": "quoted", "desc": "Pavers, flagstone and gravel paths, built on a proper base.", "photo": "patio.webp", "alt": "A round paved patio with a low stone wall"},
+    {"name": "Retaining walls", "price": "quoted", "desc": "Block and natural stone walls for sloped lots.", "photo": "wall.webp", "alt": "A stone retaining wall beside an outdoor patio"},
+    {"name": "Spring & fall clean-up", "price": "from $180", "desc": "Leaves, beds, aeration and the first or last cut.", "photo": "lawn.webp", "alt": "A freshly mown lawn in the sun"}
+  ],
+  "winter": [
+    {"name": "Seasonal driveway plan", "price": "from $480 / season", "desc": "Plowed every time it snows 5 cm or more, by 7 am on weekdays.", "photo": "plow.webp", "alt": "A snow plow parked at the side of a road"},
+    {"name": "Walks & steps", "price": "add $150 / season", "desc": "Shovelled and salted with the driveway.", "photo": "shovels.webp", "alt": "Snow shovels leaning against a white garage door"},
+    {"name": "One-time clear", "price": "from $75", "desc": "Not on a plan? Call after a storm and we'll fit you in."},
+    {"name": "Commercial lots", "price": "quoted", "desc": "Plowing, sanding and site checks for small businesses and strata."}
+  ],
+  "services": [
+    {"name": "Lawn care", "price": "from $45 / visit"},
+    {"name": "Hedges & shrubs", "price": "from $120"},
+    {"name": "Patios, walkways & walls", "price": "quoted"},
+    {"name": "Snow removal plans", "price": "from $480 / season"}
+  ],
+  "area": ["Kamloops", "Westsyde", "Brocklehurst", "Batchelor Heights", "Aberdeen", "Sahali", "Juniper Ridge", "Valleyview", "Dallas", "Rayleigh", "Pritchard"],
+  "reviews": [
+    {"text": "Driveway was clear before I left for work every single snow day last winter.", "who": "Rob H."},
+    {"text": "They rebuilt our sloped backyard with a stone wall and it looks incredible.", "who": "Natalie C."},
+    {"text": "Same crew every week, always tidy, always on time.", "who": "Gurpreet S."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "Curved stone steps leading through a neatly kept garden"},
+    "hedge": {"file": "hedge.webp", "alt": "A thick green hedge in front of a house"},
+    "path": {"file": "path.webp", "alt": "A brick path through a garden of flowers and trees"}
+  },
+  "sample_only": ["seasons", "rating", "reviews", "badges", "area", "email", "hours_note", "summer", "winter"]
+}

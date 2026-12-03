@@ -1,0 +1,237 @@
+<!doctype html>
+<!-- {{name}} — website by Altamar Digital Studio. Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. Proprietary template; not for reuse without a licence. -->
+<html lang="en-CA">
+<head>
+{{>head}}
+<style>
+:root{--bg:#ECEBE7;--surface:#F7F6F3;--ink:#141414;--muted:#4A4A46;--line:#CFCDC6;--accent:#E2621B;--accent-ink:#141414;--accent-t:#1D3B8C;--blue:#1D3B8C;--orange:#E2621B;
+--display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--btn-r:0;--card-r:0;--focus:#1D3B8C;--field-r:0;--field-line:#B9B7B0;--map-bg:#E2E1DC;--map-road:#CDCBC4;--map-park:#D3DACB}
+{{>base_css}}
+h1,h2,h3{font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.btn{text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.btn.blue{background:var(--blue);border-color:var(--blue);color:#fff}
+.hdr{position:sticky;top:0;z-index:40;background:var(--ink);color:#fff}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:.9}
+.logo .mk{width:40px;height:40px;background:var(--orange);clip-path:polygon(0 100%,30% 20%,48% 52%,70% 0,100% 100%)}
+.logo b{font-family:var(--display);font-weight:900;font-size:26px;text-transform:uppercase;display:block}
+.logo small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#CFCFCF}
+nav.main{display:flex;align-items:center;gap:24px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+nav.main a:not(.btn){text-decoration:none}
+.hero{position:relative;color:#fff;background:var(--ink);padding:0;overflow:hidden}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .wrap{position:relative;padding-block:96px 84px;display:grid;gap:18px;justify-items:start}
+.hero h1{font-size:clamp(52px,7.6vw,100px);max-width:14ch}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:19px;max-width:52ch;color:#E6E6E6;margin:0}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero .meta{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px;color:#DADADA}
+.hero .meta b{color:#fff}
+.hero .ostat{background:#fff;color:var(--ink);padding:6px 12px}
+.strip{background:var(--orange);color:var(--ink);overflow:hidden}
+.strip .wrap{display:flex;gap:34px;flex-wrap:wrap;justify-content:space-between;padding-block:16px;font-family:var(--display);font-weight:900;font-size:24px;text-transform:uppercase}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sh h2{font-size:clamp(44px,6vw,76px)}
+.progs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
+.prog{padding:24px 22px 28px;border-right:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.prog:last-child{border-right:0}
+.prog b{font-family:var(--display);font-size:13px;letter-spacing:.2em;color:var(--blue)}
+.prog h3{font-size:32px}
+.prog p{color:var(--muted);margin:0}
+.sched{background:var(--ink);color:#fff}
+.sched .eyebrow{color:#FF9A5C}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.days button{font:700 15px var(--body);text-transform:uppercase;letter-spacing:.08em;background:transparent;color:#fff;border:1.5px solid #555;min-height:44px;padding:0 16px;cursor:pointer}
+.days button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.tbl{overflow-x:auto;border:1px solid #333}
+table.cl{width:100%;border-collapse:collapse;min-width:760px}
+table.cl th,table.cl td{border:1px solid #333;padding:12px 10px;text-align:left;font-size:15px;vertical-align:top}
+table.cl thead th{font-family:var(--display);font-size:20px;text-transform:uppercase;background:#1E1E1E}
+table.cl tbody th{font-variant-numeric:tabular-nums;white-space:nowrap;color:#CFCFCF;font-weight:600}
+table.cl td.is-today,table.cl th.is-today{background:#2A1A10}
+.daylist{display:none}
+.daylist li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #333}
+.daylist ul{list-style:none;margin:0;padding:0}
+.daylist .t{color:#CFCFCF;font-variant-numeric:tabular-nums}
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--surface);border:3px solid var(--ink)}
+.trial .ph img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.trial form{padding:32px}
+.trial h2{font-size:clamp(40px,5vw,60px);margin-bottom:6px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.plan{border:2px solid var(--ink);background:var(--surface);padding:24px;display:grid;gap:8px;align-content:start}
+.plan.feat{background:var(--blue);color:#fff;border-color:var(--blue)}
+.plan h3{font-size:28px}
+.plan .pr{font-family:var(--display);font-size:56px;font-weight:900;line-height:1}
+.plan .pr small{font-family:var(--body);font-size:16px;font-weight:600}
+.plan p{margin:0;color:var(--muted)}.plan.feat p{color:#DCE3F7}
+.coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.coach{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:center;border-top:3px solid var(--ink);padding-top:16px}
+.coach .ini{width:72px;height:72px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:38px}
+.coach b{font-family:var(--display);font-size:30px;text-transform:uppercase;display:block;line-height:1}
+.coach span{color:var(--muted)}
+.duo{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-top:34px}
+.duo img{width:100%;height:220px;object-fit:cover}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.card{background:var(--surface);border:2px solid var(--ink);padding:26px;display:grid;gap:12px;align-content:start}
+.card h3{font-size:34px}
+footer{background:var(--ink);color:#CFCFCF;padding-block:48px 34px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h3{font-size:24px;color:#fff;margin-bottom:10px}
+footer a{color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#ABABAB}
+@media(max-width:900px){
+ nav.main a:not(.btn){display:none}
+ .hero .wrap{padding-block:64px 56px}
+ .progs{grid-template-columns:1fr 1fr}.prog:nth-child(2){border-right:0}.prog{border-bottom:1px solid var(--line)}
+ .plans{grid-template-columns:1fr 1fr}
+ .trial,.visit{grid-template-columns:1fr}
+ .trial .ph img{min-height:200px;max-height:260px}
+ .coaches{grid-template-columns:1fr}
+ .tbl{display:none}.daylist{display:block}
+ .duo{grid-template-columns:1fr 1fr}.duo img:first-child{grid-column:1/-1}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:520px){.progs,.plans{grid-template-columns:1fr}.prog{border-right:0}}
+@media(max-width:400px){nav.main .btn{padding:0 12px;font-size:14px}.logo small{display:none}}
+</style>
+</head>
+<body>
+{{>topnote}}
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mk" aria-hidden="true"></span><span><b>{{logo.a}}</b><small>{{logo.b}}</small></span></a>
+    <nav class="main" aria-label="Main">
+      {{#schedule.0}}<a href="#schedule">Schedule</a>{{/schedule.0}}<a href="#prices">Prices</a><a href="#visit">Visit</a>
+      <a class="btn" href="#trial">{{#free_quote}}Free trial{{/free_quote}}{{^free_quote}}Trial{{/free_quote}}</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <picture>
+      <source type="image/webp" srcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" sizes="100vw">
+      <img src="{{img}}{{photos.hero.file}}" alt="" width="1600" height="1067" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>
+      <h1>{{headline}}</h1>
+      <p>{{intro}}</p>
+      <div class="ctas"><a class="btn" href="#trial">Book a {{#free_quote}}free {{/free_quote}}class</a>{{#schedule.0}}<a class="btn light" href="#schedule">See the schedule</a>{{/schedule.0}}{{^schedule.0}}<a class="btn light" href="#prices">See prices</a>{{/schedule.0}}</div>
+      <div class="meta">{{#rating}}<span><b>★ {{stars}}</b> · {{count}} Google reviews</span>{{/rating}}<a href="tel:{{tel}}">{{phone}}</a></div>
+    </div>
+  </section>
+  {{#badges.0}}<div class="strip"><div class="wrap">{{#badges}}<span>{{.}}</span>{{/badges}}</div></div>{{/badges.0}}
+
+  {{#programs.0}}<section id="classes">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Classes</div><h2>Pick your start</h2></div></div>
+      <div class="progs">{{#programs}}<div class="prog"><b>0{{_n}}</b><h3>{{name}}</h3><p>{{desc}}</p></div>{{/programs}}</div>
+      <div class="duo">
+        <img src="{{img}}{{photos.mats.file}}" alt="{{photos.mats.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.kb.file}}" alt="{{photos.kb.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.kb3.file}}" alt="{{photos.kb3.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>{{/programs.0}}
+
+  {{#schedule.0}}<section class="sched" id="schedule">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Schedule</div><h2>This week</h2></div><span style="color:#CFCFCF">Beginners welcome in any class marked beginner or all levels.</span></div>
+      <div class="tbl" tabindex="0" role="region" aria-label="Weekly class schedule">
+        <table class="cl"><thead><tr><th scope="col"><span class="sr">Time</span></th><th scope="col" data-col="1">Mon</th><th scope="col" data-col="2">Tue</th><th scope="col" data-col="3">Wed</th><th scope="col" data-col="4">Thu</th><th scope="col" data-col="5">Fri</th><th scope="col" data-col="6">Sat</th><th scope="col" data-col="0">Sun</th></tr></thead>
+        <tbody>{{#schedule}}<tr><th scope="row">{{time}}</th><td data-col="1">{{mon}}</td><td data-col="2">{{tue}}</td><td data-col="3">{{wed}}</td><td data-col="4">{{thu}}</td><td data-col="5">{{fri}}</td><td data-col="6">{{sat}}</td><td data-col="0">{{sun}}</td></tr>{{/schedule}}</tbody></table>
+      </div>
+      <div class="daylist">
+        <div class="days" role="group" aria-label="Choose a day"><button type="button" data-day="1">Mon</button><button type="button" data-day="2">Tue</button><button type="button" data-day="3">Wed</button><button type="button" data-day="4">Thu</button><button type="button" data-day="5">Fri</button><button type="button" data-day="6">Sat</button><button type="button" data-day="0">Sun</button></div>
+        <ul aria-live="polite"></ul>
+      </div>
+    </div>
+  </section>{{/schedule.0}}
+
+  <section id="trial">
+    <div class="wrap">
+      <div class="trial">
+        <div class="ph"><img src="{{img}}{{photos.kb2.file}}" alt="{{photos.kb2.alt}}" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <form class="fm" data-demo aria-labelledby="tr-h">
+          {{#mode_sample}}<h2 id="tr-h">Try a class free</h2>{{/mode_sample}}{{^mode_sample}}<h2 id="tr-h">Book a class</h2>{{/mode_sample}}
+          {{#mode_sample}}<p class="lead" style="margin:0">No experience needed. Bring water and clothes you can move in; we lend gloves.</p>{{/mode_sample}}
+          <label>Class<select name="class" required><option value="">Choose a class</option>{{#programs}}<option>{{name}}</option>{{/programs}}{{^programs.0}}{{#services}}<option>{{name}}</option>{{/services}}{{/programs.0}}</select></label>
+          <div class="two"><label>Name<input name="name" autocomplete="name" required></label><label>Mobile<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label></div>
+          <div class="two"><label>Preferred day<input type="date" name="day"></label>{{#mode_sample}}<label>For<select name="who"><option>Me (adult)</option><option>My child (6–12)</option></select></label>{{/mode_sample}}</div>
+          {{#mode_sample}}<button class="btn" type="submit">Book my free class</button>{{/mode_sample}}{{^mode_sample}}<button class="btn" type="submit">Send request</button>{{/mode_sample}}
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" style="padding-top:0">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Memberships</div><h2>Simple prices</h2></div>{{#mode_sample}}<span class="lead">No sign-up fees. Cancel with 30 days' notice.</span>{{/mode_sample}}</div>
+      <div class="plans">{{#services}}<div class="plan{{#featured}} feat{{/featured}}"><h3>{{name}}</h3><div class="pr">{{price}}<small> {{per}}</small></div>{{#desc}}<p>{{desc}}</p>{{/desc}}</div>{{/services}}</div>
+    </div>
+  </section>
+
+  {{#team.0}}<section id="coaches" style="padding-top:0">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Coaches</div><h2>Who's on the mats</h2></div></div>
+      <div class="coaches">{{#team}}<div class="coach"><span class="ini" aria-hidden="true">{{initial}}</span><div><b>{{name}}</b><span>{{role}}</span></div></div>{{/team}}</div>
+    </div>
+  </section>{{/team.0}}
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Reviews</div>
+      <h2 style="font-size:clamp(44px,6vw,76px)">From the members</h2>
+      <p class="lead" style="margin-top:10px">{{>reviews_note}}</p>
+      <div class="revs">
+        {{#reviews}}<figure class="rev"><span class="ex">Fictional example</span><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>"{{text}}"</p></blockquote><figcaption><small>{{who}} · Google review</small></figcaption></figure>{{/reviews}}
+        {{^reviews}}<div class="rev"><span class="ex">Coming from Google</span><p>Your newest reviews, with stars and names, update here by themselves.</p></div>{{/reviews}}
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Visit</div>
+      <h2 style="font-size:clamp(44px,6vw,76px);margin-bottom:24px">Hours &amp; map</h2>
+      <div class="visit">
+        <div class="card"><h3>Hours</h3>
+          <span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>
+          <table class="hours"><caption class="sr">Opening hours</caption>{{#hours_rows}}<tr data-d="{{js}}"><th scope="row">{{day}}</th><td>{{text}}</td></tr>{{/hours_rows}}</table>
+          {{#hours_note}}<p style="color:var(--muted);font-size:14.5px;margin:0">{{hours_note}}</p>{{/hours_note}}
+        </div>
+        <div class="card"><h3>Find us</h3>
+          <a class="map" href="{{map_url}}" target="_blank" rel="noopener" aria-label="Open the location in Google Maps"></a>
+          <div><b>{{address_line}}</b></div>
+          {{#parking}}<div style="color:var(--muted)">{{parking}}</div>{{/parking}}
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn blue" href="{{map_url}}" target="_blank" rel="noopener">Directions</a><a class="btn ghost" href="tel:{{tel}}">Call</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><h3>{{name}}</h3>{{address_line}}<br><a href="tel:{{tel}}">{{phone}}</a></div>
+    <div><h3>Hours</h3>{{#hours_groups}}{{days}} {{text}}<br>{{/hours_groups}}</div>
+    <div><h3>Train</h3>{{#schedule.0}}<a href="#schedule">Schedule</a><br>{{/schedule.0}}<a href="#prices">Prices</a><br><a href="#trial">{{#free_quote}}Free trial{{/free_quote}}{{^free_quote}}Trial{{/free_quote}}</a></div>
+    <div class="fine"><span>© {{year}} {{name}}{{#mode_sample}} (sample){{/mode_sample}}</span>{{>foot_note}}</div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  {{#schedule.0}}<a href="#schedule">Schedule</a>{{/schedule.0}}{{^schedule.0}}<a href="#prices">Prices</a>{{/schedule.0}}
+  <a href="tel:{{tel}}">Call</a>
+  <a class="go" href="#trial">{{#free_quote}}Free class{{/free_quote}}{{^free_quote}}Class{{/free_quote}}</a>
+</nav>
+{{>demo}}
+<script>(function(){
+var t=document.querySelector('table.cl');if(!t)return;var today=new Date().getDay();
+t.querySelectorAll('[data-col="'+today+'"]').forEach(function(c){c.classList.add('is-today')});
+var ul=document.querySelector('.daylist ul'),btns=document.querySelectorAll('.days button');
+function show(d){btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.day==d?'true':'false')});ul.innerHTML='';
+t.querySelectorAll('tbody tr').forEach(function(r){var c=r.querySelector('td[data-col="'+d+'"]');if(c&&c.textContent.trim()){var li=document.createElement('li');var a=document.createElement('span');a.className='t';a.textContent=r.querySelector('th').textContent;var b=document.createElement('span');b.textContent=c.textContent;li.appendChild(a);li.appendChild(b);ul.appendChild(li);}});
+if(!ul.children.length){var li=document.createElement('li');li.textContent='No classes. Open gym for members.';ul.appendChild(li);}}
+btns.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.day)})});show(today);
+})();</script>
+</body>
+</html>

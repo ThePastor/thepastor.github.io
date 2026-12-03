@@ -1,0 +1,236 @@
+{
+  "template": "barber",
+  "kind": "barbershop",
+  "name": "Fade Theory Barbers",
+  "logo": {
+    "a": "Fade",
+    "b": "Theory"
+  },
+  "schema_type": "BarberShop",
+  "price_range": "$$",
+  "meta_description": "Fade Theory Barbers: fades, tapers, beard work and hot-towel shaves, booked online in under a minute.",
+  "headline_a": "Sharp cuts.",
+  "headline_b": "No wait.",
+  "intro": "Fades, tapers, beard work and hot-towel shaves in downtown Kamloops. Book online in under a minute, any time of day.",
+  "walkins": "Walk-ins welcome · book to skip the wait",
+  "rating": {
+    "stars": "4.9",
+    "count": "486"
+  },
+  "phone": "250-555-0177",
+  "address": {
+    "street": "456 Sample Avenue",
+    "city": "Kamloops",
+    "region": "BC",
+    "postal": "V2C 0A2"
+  },
+  "map_query": "Kamloops BC",
+  "parking": "Street parking out front, free after 6 pm. Two blocks from the Lansdowne bus stop.",
+  "hours": {
+    "mon": null,
+    "tue": [
+      "09:00",
+      "19:00"
+    ],
+    "wed": [
+      "09:00",
+      "19:00"
+    ],
+    "thu": [
+      "09:00",
+      "19:00"
+    ],
+    "fri": [
+      "09:00",
+      "19:00"
+    ],
+    "sat": [
+      "09:00",
+      "17:00"
+    ],
+    "sun": null
+  },
+  "theme_color": "#111110",
+  "fonts": "family=Anton&family=Inter+Tight:wght@400;500;600;700",
+  "package": {
+    "name": "Standard Site",
+    "price": "$700"
+  },
+  "services_intro": "Prices in CAD and include a hot-towel finish. Tip if you like it; we'll never ask.",
+  "services": [
+    {
+      "group": "Cuts",
+      "items": [
+        {
+          "name": "Skin fade",
+          "price": "$42",
+          "dur": "45 min",
+          "desc": "Bald or foil fade, scissor or clipper top"
+        },
+        {
+          "name": "Classic cut",
+          "price": "$36",
+          "dur": "30 min",
+          "desc": "Taper, scissor work, neck shave"
+        },
+        {
+          "name": "Buzz cut",
+          "price": "$25",
+          "dur": "20 min",
+          "desc": "One guard all over, lined up"
+        },
+        {
+          "name": "Long hair / restyle",
+          "price": "from $48",
+          "dur": "60 min",
+          "desc": "Big changes and longer styles"
+        }
+      ]
+    },
+    {
+      "group": "Beard & shave",
+      "items": [
+        {
+          "name": "Beard trim & line-up",
+          "price": "$24",
+          "dur": "20 min",
+          "desc": "Shape, razor edges, beard oil"
+        },
+        {
+          "name": "Hot-towel shave",
+          "price": "$40",
+          "dur": "40 min",
+          "desc": "Straight razor, two towels, balm"
+        },
+        {
+          "name": "Cut + beard",
+          "price": "$60",
+          "dur": "60 min",
+          "desc": "Our most-booked combo"
+        }
+      ]
+    },
+    {
+      "group": "Kids & more",
+      "items": [
+        {
+          "name": "Kids (12 and under)",
+          "price": "$26",
+          "dur": "30 min",
+          "desc": "Patient barbers, no rush"
+        },
+        {
+          "name": "Seniors (65+)",
+          "price": "$28",
+          "dur": "30 min",
+          "desc": "Tuesday to Thursday"
+        },
+        {
+          "name": "Line-up only",
+          "price": "$15",
+          "dur": "15 min",
+          "desc": "Between cuts"
+        },
+        {
+          "name": "Grey blending",
+          "price": "$30",
+          "dur": "30 min",
+          "desc": "Add to any cut"
+        }
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": "Marco",
+      "role": "Owner · skin fades, scissor work · 12 years",
+      "handle": "@marco.cuts",
+      "photo": "a1.webp",
+      "alt": "A barber fading the back of a client's head with clippers"
+    },
+    {
+      "name": "Dev",
+      "role": "Tapers, curly hair, beard design · 7 years",
+      "handle": "@devdoeshair",
+      "photo": "a2.webp",
+      "alt": "Tattooed hands lining up a haircut with a straight razor"
+    },
+    {
+      "name": "Luca",
+      "role": "Hot-towel shaves, classic cuts · 5 years",
+      "handle": "@luca.shaves",
+      "photo": "a3.webp",
+      "alt": "Clippers tidying the neckline of a client seen from behind"
+    }
+  ],
+  "slots": [
+    "9:00 am",
+    "9:45 am",
+    "10:30 am",
+    "11:15 am",
+    "1:00 pm",
+    "1:45 pm",
+    "2:30 pm",
+    "4:00 pm",
+    "5:30 pm"
+  ],
+  "booking_rules": [
+    "Book online 24/7: pick a service, a barber and a time.",
+    "Running late? Text us. After 10 minutes we may need to rebook.",
+    "Cancel or move your booking up to 4 hours before, free.",
+    "Reminders go out by text the day before."
+  ],
+  "reviews": [
+    {
+      "text": "Best fade I've had in Kamloops. Booked at 11 pm, in the chair at 9 the next morning.",
+      "who": "Jordan T."
+    },
+    {
+      "text": "Took my son for his first real haircut. Dev was patient and made it fun.",
+      "who": "Aisha B."
+    },
+    {
+      "text": "The hot-towel shave is worth every dollar. Clean shop, good music.",
+      "who": "Chris L."
+    }
+  ],
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "alt": "A barber cutting a client's hair with scissors"
+    },
+    "w1": {
+      "file": "shop.webp",
+      "alt": "Leather barber chairs in front of a brick wall"
+    },
+    "w2": {
+      "file": "fade.webp",
+      "alt": "Blending a fade with clippers"
+    },
+    "w3": {
+      "file": "razor.webp",
+      "alt": "A straight razor and shaving brush"
+    }
+  },
+  "social": [
+    {
+      "label": "Instagram"
+    },
+    {
+      "label": "TikTok"
+    }
+  ],
+  "gift": "Gift cards from $25, sent by text or email.",
+  "sample_only": [
+    "rating",
+    "reviews",
+    "team",
+    "parking",
+    "social",
+    "gift",
+    "services_intro",
+    "walkins",
+    "booking_rules",
+    "slots"
+  ]
+}

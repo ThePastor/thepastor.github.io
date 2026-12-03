@@ -1,0 +1,15 @@
+{
+  "name": "Example Coffee Co.",
+  "slug": "example-coffee-co",
+  "phone": "250-555-0199",
+  "address": {"street": "100 Example Street", "city": "Kamloops", "region": "BC", "postal": "V2C 0A9"},
+  "hours": {"mon": ["07:30", "15:00"], "tue": ["07:30", "15:00"], "wed": ["07:30", "15:00"], "thu": ["07:30", "15:00"], "fri": ["07:30", "15:00"], "sat": ["09:00", "15:00"], "sun": null},
+  "headline": "Coffee and fresh bakes on Example Street.",
+  "intro": "Write one or two sentences here using only what the business says about itself on its own website, menu board or Google profile.",
+  "about": "One short paragraph about the business, from its own published description.",
+  "services": [
+    {"id": "coffee", "group": "Coffee", "items": [
+      {"name": "Latte", "price": "$5.00"},
+      {"name": "Americano", "price": "$3.50"}]}
+  ]
+}

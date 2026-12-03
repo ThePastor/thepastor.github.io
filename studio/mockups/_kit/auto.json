@@ -1,0 +1,44 @@
+{
+  "template": "auto",
+  "kind": "auto repair shop",
+  "name": "Valleyline Auto Repair",
+  "logo": {"a": "Valleyline", "b": "Auto Repair"},
+  "schema_type": "AutoRepair",
+  "price_range": "$$",
+  "meta_description": "Valleyline Auto Repair: brakes, oil changes, tires, diagnostics and inspections in Kamloops. Upfront prices and a 24-month warranty.",
+  "headline": "Honest repairs. Straight prices. Back on the road today.",
+  "intro": "Brakes, tires, oil changes, diagnostics and everything in between, for all makes. We call with a price before any work starts, and show you the old parts.",
+  "badges": ["24-month / 40,000 km warranty", "Red Seal technicians", "Free shuttle in town"],
+  "rating": {"stars": "4.8", "count": "341"},
+  "phone": "250-555-0187",
+  "address": {"street": "1720 Sample Industrial Road", "city": "Kamloops", "region": "BC", "postal": "V2C 0C3"},
+  "map_query": "Kamloops BC",
+  "parking": "Drop your keys in the after-hours box by the office door.",
+  "hours": {"mon": ["07:30", "17:30"], "tue": ["07:30", "17:30"], "wed": ["07:30", "17:30"], "thu": ["07:30", "17:30"], "fri": ["07:30", "17:30"], "sat": ["08:00", "14:00"]},
+  "hours_note": "Tire season (October to November and April) runs extended Saturday hours.",
+  "theme_color": "#22272B",
+  "fonts": "family=Saira+Semi+Condensed:wght@600;800&family=Public+Sans:wght@400;600;700",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "services": [
+    {"name": "Oil & filter change", "price": "$79–$129", "time": "30 min", "desc": "Synthetic blend or full synthetic, with a 20-point check.", "icon": "oil"},
+    {"name": "Brake pads & rotors", "price": "$289–$549", "time": "2 hrs", "desc": "Per axle. Quality pads, resurfaced or new rotors.", "icon": "brake"},
+    {"name": "Tire swap & balance", "price": "$69–$99", "time": "45 min", "desc": "Seasonal swap on your rims, balanced, torqued, pressures set.", "icon": "tire"},
+    {"name": "Check-engine diagnostics", "price": "$129", "time": "1 hr", "desc": "Scan, test and a clear written answer. Credited to the repair.", "icon": "scan"},
+    {"name": "Pre-purchase inspection", "price": "$149", "time": "1.5 hrs", "desc": "Buying used? 120-point inspection with photos before you pay.", "icon": "check"},
+    {"name": "Battery test & replace", "price": "$40–$260", "time": "30 min", "desc": "Free test; installed battery with a 3-year warranty.", "icon": "bolt"}
+  ],
+  "steps": ["Book online or call", "We inspect and call you with a price", "You say yes, we fix it", "Pick up, with old parts on the seat"],
+  "certs": ["Red Seal automotive service technicians", "BC licensed repair facility", "All makes, including hybrids", "24-month / 40,000 km parts and labour warranty"],
+  "reviews": [
+    {"text": "They called with a price before touching anything and it came in under the quote.", "who": "Graham D."},
+    {"text": "Another shop said I needed new rotors. Valleyline showed me I didn't.", "who": "Kelsey R."},
+    {"text": "Shuttle dropped me at work and the car was ready by three.", "who": "Omar F."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "A tool chest and workbench in a dim repair shop"},
+    "engine": {"file": "engine.webp", "alt": "A technician's hands working on a car engine"},
+    "tires": {"file": "tires.webp", "alt": "Stacks of car tires"},
+    "spare": {"file": "spare.webp", "alt": "A tire with a wrench beside it"}
+  },
+  "sample_only": ["rating", "reviews", "badges", "certs", "parking", "hours_note", "steps"]
+}

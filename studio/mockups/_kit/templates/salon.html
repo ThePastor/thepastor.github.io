@@ -1,0 +1,233 @@
+<!doctype html>
+<!-- {{name}} — website by Altamar Digital Studio. Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. Proprietary template; not for reuse without a licence. -->
+<html lang="en-CA">
+<head>
+{{>head}}
+<style>
+:root{--bg:#F6F3F6;--surface:#FFFFFF;--ink:#3B1F3A;--muted:#6A5568;--line:#E4DAE3;--accent:#3B1F3A;--accent-ink:#FFFFFF;--accent-t:#9A3B63;--rose:#E8B7C8;--rose-2:#F4DCE5;--silver:#B9B3BD;
+--display:"Cormorant Garamond",Georgia,serif;--body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;--btn-r:0;--card-r:2px;--focus:#9A3B63;--field-r:0;--map-bg:#EFE8EE;--map-road:#E0D3DE;--map-park:#E5E9DD}
+{{>base_css}}
+body{font-size:17px}
+h1,h2,h3{font-weight:500;letter-spacing:-.01em}
+.btn{letter-spacing:.08em;text-transform:uppercase;font-size:14px;font-weight:600}
+.btn.rose{background:var(--rose);border-color:var(--rose);color:var(--ink)}
+.eyebrow{letter-spacing:.3em;font-weight:500}
+.hdr{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{font-family:var(--display);font-size:28px;font-weight:600;font-style:italic;display:block}
+.logo small{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--muted)}
+nav.main{display:flex;align-items:center;gap:26px;font-size:15px;letter-spacing:.06em}
+nav.main a:not(.btn){text-decoration:none}
+.hero{padding-block:46px 70px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,7vw,92px);line-height:.95}
+.hero h1 em{color:var(--accent-t)}
+.hero .lead{font-size:19px;margin:22px 0 26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .meta{margin-top:24px;display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:15px;align-items:center}
+.hero .meta b{color:var(--ink)}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:999px 999px 0 0}
+.arch::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--accent-t);border-radius:999px 999px 0 0;z-index:-1}
+.badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:18px 20px;border-block:1px solid var(--line);background:var(--surface);font-size:15px;letter-spacing:.06em}
+.badges span::before{content:"✦ ";color:var(--accent-t)}
+.menuwrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.svc{scroll-margin-top:90px}
+.svc .top{display:grid;grid-template-columns:1fr 150px;gap:20px;align-items:end;margin-bottom:12px}
+.svc h2{font-size:clamp(40px,5vw,60px);font-style:italic}
+.svc img{aspect-ratio:1/1;object-fit:cover;width:150px;border-radius:999px}
+.pl{list-style:none;margin:0;padding:0}
+.pl li{display:flex;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.pl li::after{content:none}
+.pl .n{flex:1}
+.pl .p{font-family:var(--display);font-size:22px;font-weight:600}
+.note{color:var(--muted);font-size:14.5px;margin-top:14px}
+.team{background:var(--ink);color:#F2E6EE}
+.team .eyebrow{color:var(--rose)}
+.team h2{font-size:clamp(36px,5vw,56px);margin-bottom:30px}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tm{border:1px solid rgba(232,183,200,.35);padding:24px;display:grid;gap:10px;justify-items:start}
+.tm .ini{width:64px;height:64px;border-radius:50%;background:var(--rose);color:var(--ink);display:grid;place-items:center;font-family:var(--display);font-size:32px;font-style:italic;font-weight:600}
+.tm b{font-family:var(--display);font-size:26px;font-weight:600}
+.tm span{color:#D9C6D3;font-size:15px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.bk{background:var(--surface);border:1px solid var(--line);padding:30px}
+.bk h3{font-size:34px;font-style:italic}
+.pick{display:flex;gap:8px;flex-wrap:wrap}
+.pick label{position:relative}
+.pick input{position:absolute;opacity:0;inset:0}
+.pick span{display:block;border:1px solid var(--line);padding:9px 16px;cursor:pointer;background:#fff;font-weight:500}
+.pick input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pick input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:160px;gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal img:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal img:nth-child(2){grid-column:span 2}
+.gal img:nth-child(3){grid-column:span 2;grid-row:span 2}
+.gal img:nth-child(4){grid-column:span 2}
+.gal img:nth-child(5){grid-column:span 3}
+.gal img:nth-child(6){grid-column:span 3}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);padding:28px;display:grid;gap:12px;align-content:start}
+.card h3{font-size:30px;font-style:italic}
+footer{background:var(--ink);color:#D9C6D3;padding-block:48px 34px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h3{font-size:24px;color:#fff;margin-bottom:10px;font-style:italic}
+footer a{color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#BFAABA}
+@media(max-width:900px){
+ nav.main a:not(.btn){display:none}
+ .hero .wrap,.menuwrap,.book,.visit{grid-template-columns:1fr}
+ .hero{padding-top:26px}
+ .arch{max-width:420px;margin:0 auto;width:calc(100% - 14px)}
+ .tgrid{grid-template-columns:1fr 1fr}
+ .svc .top{grid-template-columns:1fr 96px}.svc img{width:96px}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:140px}
+ .gal img:nth-child(n){grid-column:span 1;grid-row:span 1}
+ .gal img:nth-child(1){grid-column:span 2;grid-row:span 2}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:400px){nav.main .btn{padding:0 14px}.logo b{font-size:24px}}
+</style>
+</head>
+<body>
+{{>topnote}}
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>{{logo.a}}</b><small>{{logo.b}}</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="#hair">Hair</a><a href="#nails">Nails</a><a href="#visit">Visit</a>
+      <a class="btn" href="#book">Book</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">{{address.city}} salon</div>
+        <h1>{{headline}}</h1>
+        <p class="lead">{{intro}}</p>
+        <div class="ctas"><a class="btn" href="#book">Request an appointment</a><a class="btn ghost" href="tel:{{tel}}">Call {{phone}}</a></div>
+        <div class="meta"><span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>{{#rating}}<span><b>★ {{stars}}</b> · {{count}} Google reviews</span>{{/rating}}</div>
+      </div>
+      <div class="arch">
+        <picture>
+          <source type="image/webp" srcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" sizes="(max-width: 900px) 92vw, 55vw">
+          <img src="{{img}}{{photos.hero.file}}" alt="{{photos.hero.alt}}" width="1600" height="1067" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+  </section>
+  {{#badges.0}}<div class="badges">{{#badges}}<span>{{.}}</span>{{/badges}}</div>{{/badges.0}}
+
+  <section id="prices">
+    <div class="wrap">
+      <div class="menuwrap">
+        {{#services}}<div class="svc" id="{{id}}">
+          <div class="top"><div><div class="eyebrow">Prices</div><h2>{{group}}</h2></div>{{#photo}}<img src="{{img}}{{photo}}" alt="{{alt}}" width="1200" height="1200" loading="lazy" decoding="async">{{/photo}}</div>
+          <ul class="pl">{{#items}}<li><span class="n">{{name}}</span><span class="p">{{price}}</span></li>{{/items}}</ul>
+        </div>{{/services}}
+      </div>
+      {{#mode_sample}}<p class="note">"+" means the price starts there and depends on length and thickness. We confirm the price before we start.</p>{{/mode_sample}}
+    </div>
+  </section>
+
+  {{#team.0}}<section class="team" id="team">
+    <div class="wrap">
+      <div class="eyebrow">The team</div>
+      <h2>Who you'll see</h2>
+      <div class="tgrid">{{#team}}<div class="tm"><span class="ini" aria-hidden="true">{{initial}}</span><b>{{name}}</b><span>{{role}}</span></div>{{/team}}</div>
+    </div>
+  </section>{{/team.0}}
+
+  <section id="book">
+    <div class="wrap book">
+      <div>
+        <div class="eyebrow">Appointments</div>
+        <h2 style="font-size:clamp(36px,5vw,56px)">Request a time</h2>
+        <p class="lead" style="margin-top:12px">Choose what you'd like and when. {{#mode_sample}}We text back to confirm, usually the same day. For today, please call{{/mode_sample}}{{^mode_sample}}We get back to you to confirm. Or call{{/mode_sample}} <a href="tel:{{tel}}">{{phone}}</a>.</p>
+        <img src="{{img}}{{photos.g4.file}}" alt="{{photos.g4.alt}}" width="1200" height="800" loading="lazy" decoding="async" style="margin-top:22px;aspect-ratio:3/2;object-fit:cover">
+      </div>
+      <form class="bk fm" data-demo aria-labelledby="bk-h">
+        <h3 id="bk-h">Your appointment</h3>
+        <fieldset><legend>For</legend><div class="pick"><label><input type="checkbox" name="for" value="Hair" checked><span>Hair</span></label><label><input type="checkbox" name="for" value="Nails"><span>Nails</span></label></div></fieldset>
+        <label>Service<select name="service" required><option value="">Choose a service</option>{{#services}}<optgroup label="{{group}}">{{#items}}<option>{{name}} · {{price}}</option>{{/items}}</optgroup>{{/services}}</select></label>
+        <div class="two">
+          <label>With<select name="who"><option>First available</option>{{#team}}<option>{{name}}</option>{{/team}}</select></label>
+          <label>Day<input type="date" name="day" required></label>
+        </div>
+        <fieldset><legend>Time of day</legend><div class="pick"><label><input type="radio" name="tod" value="Morning" required><span>Morning</span></label><label><input type="radio" name="tod" value="Afternoon"><span>Afternoon</span></label><label><input type="radio" name="tod" value="Evening"><span>Evening</span></label></div></fieldset>
+        <div class="two">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Mobile<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        </div>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Inside the studio</div>
+      {{#mode_sample}}<h2 style="font-size:clamp(36px,5vw,56px);margin-bottom:24px">A calm place to sit</h2>{{/mode_sample}}{{^mode_sample}}<h2 style="font-size:clamp(36px,5vw,56px);margin-bottom:24px">Gallery</h2><p class="lead">Stock photos for this mockup. Your own photos go here.</p>{{/mode_sample}}
+      <div class="gal">
+        <img src="{{img}}{{photos.g1.file}}" alt="{{photos.g1.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g2.file}}" alt="{{photos.g2.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g3.file}}" alt="{{photos.g3.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g5.file}}" alt="{{photos.g5.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g6.file}}" alt="{{photos.g6.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="{{img}}{{photos.g7.file}}" alt="{{photos.g7.alt}}" width="1200" height="800" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Reviews</div>
+      <h2 style="font-size:clamp(36px,5vw,56px)">Kind words</h2>
+      <p class="lead" style="margin-top:10px">{{>reviews_note}}</p>
+      <div class="revs">
+        {{#reviews}}<figure class="rev"><span class="ex">Fictional example</span><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>"{{text}}"</p></blockquote><figcaption><small>{{who}} · Google review</small></figcaption></figure>{{/reviews}}
+        {{^reviews}}<div class="rev"><span class="ex">Coming from Google</span><p>Your newest reviews, with stars and names, update here by themselves.</p></div>{{/reviews}}
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Visit</div>
+      <h2 style="font-size:clamp(36px,5vw,56px);margin-bottom:24px">Hours &amp; directions</h2>
+      <div class="visit">
+        <div class="card"><h3>Hours</h3>
+          <span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>
+          <table class="hours"><caption class="sr">Opening hours</caption>{{#hours_rows}}<tr data-d="{{js}}"><th scope="row">{{day}}</th><td>{{text}}</td></tr>{{/hours_rows}}</table>
+          {{#hours_note}}<p style="color:var(--muted);font-size:14.5px;margin:0">{{hours_note}}</p>{{/hours_note}}
+        </div>
+        <div class="card"><h3>Find us</h3>
+          <a class="map" href="{{map_url}}" target="_blank" rel="noopener" aria-label="Open the location in Google Maps"></a>
+          <div><b>{{address_line}}</b></div>
+          {{#parking}}<div style="color:var(--muted)">{{parking}}</div>{{/parking}}
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="{{map_url}}" target="_blank" rel="noopener">Directions</a><a class="btn ghost" href="tel:{{tel}}">Call</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><h3>{{name}}</h3>{{address_line}}<br><a href="tel:{{tel}}">{{phone}}</a></div>
+    <div><h3>Hours</h3>{{#hours_groups}}{{days}} {{text}}<br>{{/hours_groups}}</div>
+    <div><h3>Book</h3><a href="#hair">Hair prices</a><br><a href="#nails">Nail prices</a><br><a href="#book">Request a time</a></div>
+    <div class="fine"><span>© {{year}} {{name}}{{#mode_sample}} (sample){{/mode_sample}}</span>{{>foot_note}}</div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="#prices">Prices</a>
+  <a href="tel:{{tel}}">Call</a>
+  <a class="go" href="#book">Book</a>
+</nav>
+{{>demo}}
+</body>
+</html>

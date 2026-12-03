@@ -1,0 +1,59 @@
+{
+  "template": "cleaning",
+  "kind": "house cleaning service",
+  "name": "Ponderosa Home Cleaning",
+  "logo": {"a": "Ponderosa", "b": "Home Cleaning"},
+  "schema_type": "HouseCleaning",
+  "price_range": "$$",
+  "meta_description": "Ponderosa Home Cleaning: regular, deep and move-out cleaning across Kamloops. Flat prices, insured cleaners, free quotes.",
+  "headline": "Come home to a clean house. We bring everything.",
+  "intro": "Regular, deep and move-out cleaning for homes across the valley. Flat prices you see up front, the same cleaners every visit, and supplies included.",
+  "badges": ["Insured & bonded", "Same cleaners every visit", "Supplies included"],
+  "rating": {"stars": "4.9", "count": "212"},
+  "phone": "250-555-0124",
+  "email": "hello@example.com",
+  "address": {"street": "Sample office, 455 Sample Road", "city": "Kamloops", "region": "BC", "postal": "V2C 0A1"},
+  "map_query": "Kamloops BC",
+  "hours": {"mon": ["08:00", "18:00"], "tue": ["08:00", "18:00"], "wed": ["08:00", "18:00"], "thu": ["08:00", "18:00"], "fri": ["08:00", "18:00"], "sat": ["09:00", "14:00"]},
+  "hours_note": "Office and phone hours. Cleanings run Monday to Saturday.",
+  "theme_color": "#1E2A4A",
+  "fonts": "family=Lexend:wght@500;700&family=Figtree:wght@400;600;700",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "services": [
+    {"id": "standard", "name": "Standard clean", "price": "$129+", "per": "every 1, 2 or 4 weeks", "desc": "The regular upkeep: kitchen, bathrooms, floors and dusting, done the same way every time.",
+     "list": ["Kitchen counters, sink, stovetop, outside of appliances", "Bathrooms scrubbed and disinfected", "Floors vacuumed and mopped", "Dusting of reachable surfaces", "Beds made, garbage out"]},
+    {"id": "deep", "name": "Deep clean", "price": "$249+", "per": "one-time or seasonal", "featured": true, "desc": "Everything in a standard clean plus the places that get skipped.",
+     "list": ["Baseboards, door frames and switches", "Inside microwave and oven", "Cabinet fronts and handles", "Window sills and tracks", "Behind and under furniture we can move"]},
+    {"id": "move", "name": "Move-in / move-out", "price": "$329+", "per": "empty home", "desc": "Top-to-bottom clean of an empty home so you get your deposit back or start fresh.",
+     "list": ["Inside all cupboards and drawers", "Inside fridge and oven", "Walls spot-cleaned", "Closets and shelves", "Garage sweep on request"]}
+  ],
+  "addons": [
+    {"name": "Inside fridge", "price": "$35"},
+    {"name": "Inside oven", "price": "$40"},
+    {"name": "Interior windows (per room)", "price": "$15"},
+    {"name": "Laundry, wash & fold (per load)", "price": "$20"}
+  ],
+  "rooms": [
+    {"name": "Kitchen", "photo": "wipe.webp", "alt": "A gloved hand wiping a counter with a paper towel"},
+    {"name": "Bathrooms", "photo": "bath.webp", "alt": "A bright bathroom with marble tiles and a large plant"},
+    {"name": "Living areas", "photo": "living.webp", "alt": "A tidy living room with a grey sofa and wooden coffee table"},
+    {"name": "Floors", "photo": "vacuum.webp", "alt": "A cordless vacuum cleaning a wood floor"}
+  ],
+  "area": ["Kamloops", "Brocklehurst", "Aberdeen", "Sahali", "Westsyde", "Valleyview", "Juniper Ridge", "Batchelor Heights", "Dallas", "Barnhartvale", "Sun Peaks (seasonal)"],
+  "faq": [
+    {"q": "Do I need to be home?", "a": "No. Most clients leave a key or a door code. Your cleaners text when they arrive and when they leave."},
+    {"q": "What do you bring?", "a": "All supplies and equipment. Tell us if you prefer unscented or your own products and we'll use those."},
+    {"q": "How is the price set?", "a": "By the size of the home and the type of clean. You get a flat quote before we book, and it doesn't change on the day."},
+    {"q": "What if something's missed?", "a": "Call within 24 hours and we'll come back and redo it free."}
+  ],
+  "reviews": [
+    {"text": "Same two cleaners every other Friday for a year now. The house has never looked better.", "who": "Danielle W."},
+    {"text": "The move-out clean got us our full deposit back. Worth every dollar.", "who": "Jordan T."},
+    {"text": "Quoted in an hour, booked for the next week, and the price was exactly what they said.", "who": "Priya N."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "A bright, tidy living room with neutral furniture and plants"},
+    "spray": {"file": "spray.webp", "alt": "A gloved hand holding a spray bottle"}
+  },
+  "sample_only": ["rating", "reviews", "badges", "addons", "faq", "area", "email", "hours_note", "rooms"]
+}

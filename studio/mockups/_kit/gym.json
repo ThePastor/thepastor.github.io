@@ -1,0 +1,60 @@
+{
+  "template": "gym",
+  "kind": "martial arts and fitness gym",
+  "name": "Coyote Hill Muay Thai & Fitness",
+  "logo": {"a": "Coyote Hill", "b": "Muay Thai & Fitness"},
+  "schema_type": "ExerciseGym",
+  "price_range": "$$",
+  "meta_description": "Coyote Hill Muay Thai & Fitness: Muay Thai, kickboxing, strength and kids' classes in Kamloops. First week free.",
+  "headline": "Learn to fight. Get strong. Start this week.",
+  "intro": "Muay Thai, kickboxing and strength classes for complete beginners and seasoned fighters. Every class is coached, every level is welcome, and your first week is free.",
+  "badges": ["First week free", "Beginner classes daily", "Kids 6–12"],
+  "rating": {"stars": "4.9", "count": "158"},
+  "phone": "250-555-0151",
+  "address": {"street": "Unit 4, 1300 Sample Way", "city": "Kamloops", "region": "BC", "postal": "V2H 0A1"},
+  "map_query": "Kamloops BC",
+  "parking": "Free parking in front of the unit. Showers and lockers inside.",
+  "hours": {"mon": ["06:00", "21:00"], "tue": ["06:00", "21:00"], "wed": ["06:00", "21:00"], "thu": ["06:00", "21:00"], "fri": ["06:00", "20:00"], "sat": ["08:00", "14:00"], "sun": ["09:00", "12:00"]},
+  "hours_note": "Open gym runs between classes for members.",
+  "theme_color": "#141414",
+  "fonts": "family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;600;700",
+  "package": {"name": "Standard Site", "price": "$700"},
+  "programs": [
+    {"name": "Muay Thai", "desc": "Stance, kicks, knees, clinch. Pads every class, sparring only when you choose."},
+    {"name": "Kickboxing fitness", "desc": "A hard hour on the bags. No contact, all the cardio."},
+    {"name": "Strength & conditioning", "desc": "Kettlebells, sleds and barbells in small coached groups."},
+    {"name": "Kids Muay Thai", "desc": "Ages 6 to 12. Focus, respect and fitness, with grading belts."}
+  ],
+  "schedule": [
+    {"time": "6:00 am", "mon": "Strength", "tue": "Kickboxing", "wed": "Strength", "thu": "Kickboxing", "fri": "Strength", "sat": "", "sun": ""},
+    {"time": "9:00 am", "mon": "", "tue": "", "wed": "", "thu": "", "fri": "", "sat": "Muay Thai · all levels", "sun": "Open mat"},
+    {"time": "12:00 pm", "mon": "Kickboxing", "tue": "Strength", "wed": "Kickboxing", "thu": "Strength", "fri": "Kickboxing", "sat": "Kids", "sun": ""},
+    {"time": "4:30 pm", "mon": "Kids", "tue": "Kids", "wed": "Kids", "thu": "Kids", "fri": "", "sat": "", "sun": ""},
+    {"time": "5:45 pm", "mon": "Muay Thai · beginner", "tue": "Muay Thai · beginner", "wed": "Muay Thai · beginner", "thu": "Muay Thai · beginner", "fri": "Muay Thai · all levels", "sat": "", "sun": ""},
+    {"time": "7:00 pm", "mon": "Muay Thai · advanced", "tue": "Strength", "wed": "Muay Thai · advanced", "thu": "Sparring", "fri": "", "sat": "", "sun": ""}
+  ],
+  "services": [
+    {"name": "Unlimited", "price": "$149", "per": "/ month", "desc": "Every class, open gym, no contract.", "featured": true},
+    {"name": "Twice a week", "price": "$109", "per": "/ month", "desc": "Any 8 classes a month."},
+    {"name": "Kids", "price": "$89", "per": "/ month", "desc": "Two kids' classes a week. Siblings $69."},
+    {"name": "Drop-in", "price": "$25", "per": "/ class", "desc": "Visiting? Train with us any day."}
+  ],
+  "team": [
+    {"name": "Nok", "role": "Head coach · 14 years in Muay Thai"},
+    {"name": "Darren", "role": "Strength coach"},
+    {"name": "Lia", "role": "Kids program lead"}
+  ],
+  "reviews": [
+    {"text": "I'd never thrown a punch. Six months later I'm in the best shape of my life.", "who": "Tyler M."},
+    {"text": "The kids' class has done wonders for my son's confidence.", "who": "Sarah J."},
+    {"text": "Real coaching, no egos. The beginner class is exactly that.", "who": "Ben K."}
+  ],
+  "photos": {
+    "hero": {"file": "hero.webp", "alt": "A pair of red boxing gloves resting in a dark training space"},
+    "mats": {"file": "mats.webp", "alt": "Blue and orange training mats on a gym floor"},
+    "kb": {"file": "kettlebells.webp", "alt": "A row of kettlebells lined up on a gym floor"},
+    "kb2": {"file": "kb-colour.webp", "alt": "Coloured kettlebells lined up against a wall"},
+    "kb3": {"file": "kettlebell.webp", "alt": "A single black kettlebell"}
+  },
+  "sample_only": ["rating", "reviews", "badges", "team", "parking", "hours_note", "schedule", "programs"]
+}

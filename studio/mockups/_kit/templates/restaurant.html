@@ -1,0 +1,214 @@
+<!doctype html>
+<!-- {{name}} — website by Altamar Digital Studio. Copyright (c) 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved. Proprietary template; not for reuse without a licence. -->
+<html lang="en-CA">
+<head>
+{{>head}}
+<style>
+:root{--bg:#F2F7F3;--surface:#FFFFFF;--ink:#12312B;--muted:#4C625C;--line:#D5E2DA;--accent:#B8301F;--accent-ink:#FFFFFF;--accent-t:#A82B1C;--mustard:#F2B632;--teal:#174C44;--teal-2:#163F39;
+--display:"Alfa Slab One",Rockwell,Georgia,serif;--body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--btn-r:10px;--card-r:14px;--focus:#E3A21A;--map-bg:#E8F0EA;--map-road:#D4E0D7;--map-park:#C9DECF}
+{{>base_css}}
+h1,h2,h3{font-weight:400;letter-spacing:.01em}
+.check{height:14px;background:conic-gradient(var(--ink) 25%,transparent 0 50%,var(--ink) 0 75%,transparent 0) 0 0/14px 14px;opacity:.9}
+.hdr{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:3px solid var(--ink)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.logo{text-decoration:none;display:grid;line-height:1}
+.logo b{font-family:var(--display);font-weight:400;font-size:24px;color:var(--accent-t)}
+.logo small{font-weight:800;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:3px}
+nav.main{display:flex;align-items:center;gap:22px;font-weight:700}
+nav.main a:not(.btn){text-decoration:none}
+.hero{padding:0;background:var(--teal-2);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch;padding-inline:0}
+.hero .txt{padding:64px 44px 56px max(20px,calc((100vw - 1160px)/2 + 20px));display:grid;align-content:center;gap:16px}
+.hero h1{font-size:clamp(38px,5.4vw,64px)}
+.hero p{font-size:18.5px;color:#DCEBE5;max-width:46ch;margin:0}
+.hero .badges{display:flex;flex-wrap:wrap;gap:8px}
+.hero .badges span{background:var(--mustard);color:var(--ink);font-weight:800;font-size:14px;padding:5px 12px;border-radius:6px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .btn.call{background:var(--mustard);border-color:var(--mustard);color:var(--ink)}
+.hero .stat{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14.5px;justify-self:start}
+.hero .stat i{width:9px;height:9px;border-radius:50%;background:#1F9D55}.hero .stat.is-closed i{background:#C24A2C}
+.hero .rating{font-size:15px;color:#CFE3DB}.hero .rating b{color:var(--mustard)}
+.hero picture,.hero picture img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.specials{background:var(--mustard)}
+.specials .wrap{display:flex;gap:24px;align-items:center;padding-block:18px;overflow-x:auto;scrollbar-width:none}
+.specials h2{font-size:22px;flex:none}
+.specials ul{display:flex;gap:10px;list-style:none;margin:0;padding:0}
+.specials li{flex:none;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:8px 12px;font-size:14.5px;line-height:1.3}
+.specials li b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-t)}
+.specials li.today{background:var(--ink);color:#fff}.specials li.today b{color:var(--mustard)}
+.mh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.mh h2{font-size:clamp(32px,4.4vw,50px)}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.mcat{background:var(--surface);border:2px solid var(--ink);border-radius:var(--card-r);overflow:hidden;display:grid;align-content:start;scroll-margin-top:90px}
+.mcat img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.mcat .in{padding:22px}
+.mcat h3{font-size:26px;color:var(--accent-t);margin-bottom:6px}
+.mcat h3 small{font-family:var(--body);font-size:14px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-left:6px}
+.mi{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line)}
+.mi b{font-weight:800}.mi i{border-bottom:2px dotted #A9BDB4;transform:translateY(-4px)}.mi .p{font-weight:800;font-variant-numeric:tabular-nums}
+.mi small{grid-column:1/-1;color:var(--muted);font-size:14.5px}
+.tag{display:inline-block;font-size:11px;font-weight:800;background:#E1EDE6;color:var(--teal);border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.legend{margin-top:18px;font-size:14.5px;color:var(--muted)}
+.togo{background:var(--teal);color:#fff}
+.togo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.togo h2{font-size:clamp(32px,4.4vw,48px)}
+.togo .eyebrow{color:var(--mustard)}
+.togo ol{list-style:none;margin:22px 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.togo li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;font-size:17.5px}
+.togo li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--mustard);color:var(--ink);display:grid;place-items:center;font-family:var(--display)}
+.togo .big{font-family:var(--display);font-size:clamp(28px,4vw,40px);text-decoration:none;color:#fff;display:inline-block;border-bottom:4px solid var(--mustard)}
+.togo img{border-radius:var(--card-r);aspect-ratio:4/3;object-fit:cover;width:100%;border:4px solid #fff}
+.room{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.room img{border-radius:var(--card-r);aspect-ratio:4/3;object-fit:cover;width:100%}
+.room h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.duo{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:end}.duo img:last-child{aspect-ratio:3/4;transform:translateY(24px);border:4px solid var(--bg)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:var(--card-r);padding:26px;display:grid;gap:12px;align-content:start}
+.card h3{font-size:26px}
+footer{background:var(--ink);color:#D3E2DC;padding-block:48px 36px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h3{font-size:20px;color:#fff;margin-bottom:10px}
+footer a{color:#fff}
+.fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#AFC7BF}
+@media(max-width:900px){
+ nav.main a:not(.btn){display:none}
+ .hero .wrap{grid-template-columns:1fr}
+ .hero .txt{padding:44px 20px 36px}
+ .hero picture,.hero picture img{min-height:240px;max-height:320px}
+ .hero picture{order:-1}
+ .board,.togo .wrap,.room,.visit{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:400px){nav.main .btn{padding:0 14px;font-size:15px}}
+</style>
+</head>
+<body>
+{{>topnote}}
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>{{logo.a}}</b><small>{{logo.b}}</small></a>
+    <nav class="main" aria-label="Main">
+      <a href="#menu">Menu</a><a href="#takeout">Takeout</a><a href="#visit">Hours &amp; map</a>
+      <a class="btn" href="tel:{{tel}}">Call to order</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="txt">
+        <span class="stat" data-status><i aria-hidden="true"></i><span data-status-text>See hours below</span></span>
+        <h1>{{headline}}</h1>
+        <p>{{intro}}</p>
+        {{#badges.0}}<div class="badges">{{#badges}}<span>{{.}}</span>{{/badges}}</div>{{/badges.0}}
+        <div class="ctas"><a class="btn call" href="tel:{{tel}}">Call · {{phone}}</a><a class="btn light" href="#menu">See the menu</a></div>
+        {{#rating}}<div class="rating"><b>★ {{stars}}</b> from {{count}} Google reviews</div>{{/rating}}
+      </div>
+      <picture>
+        <source type="image/webp" srcset="{{img}}hero-800.webp 800w, {{img}}{{photos.hero.file}} 1600w" sizes="(max-width: 900px) 100vw, 50vw">
+        <img src="{{img}}{{photos.hero.file}}" alt="{{photos.hero.alt}}" width="1600" height="1067" fetchpriority="high">
+      </picture>
+    </div>
+  </section>
+  <div class="check" aria-hidden="true"></div>
+  {{#specials.0}}<div class="specials" aria-labelledby="sp-h">
+    <div class="wrap">
+      <h2 id="sp-h">Daily specials</h2>
+      <ul>{{#specials}}<li data-d="{{_n}}"><b>{{day}}</b>{{what}}{{#price}} · {{price}}{{/price}}</li>{{/specials}}</ul>
+    </div>
+  </div>{{/specials.0}}
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="mh">
+        <div><div class="eyebrow">Menu &amp; prices</div><h2>What's cooking</h2></div>
+        <a class="btn ghost" href="tel:{{tel}}">Call in an order</a>
+      </div>
+      <div class="board">
+        {{#services}}<article class="mcat" id="{{id}}">
+          {{#photo}}<img src="{{img}}{{photo}}" alt="{{alt}}" width="1200" height="800" loading="lazy" decoding="async">{{/photo}}
+          <div class="in"><h3>{{group}}{{#when}}<small>{{when}}</small>{{/when}}</h3>
+          {{#items}}<div class="mi"><b>{{name}}{{#tags}}<span class="tag">{{.}}</span>{{/tags}}</b><i aria-hidden="true"></i><span class="p">{{price}}</span>{{#desc}}<small>{{desc}}</small>{{/desc}}</div>{{/items}}
+          </div>
+        </article>{{/services}}
+      </div>
+      {{#menu_legend}}<p class="legend">{{menu_legend}}</p>{{/menu_legend}}
+    </div>
+  </section>
+
+  <section class="togo" id="takeout">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Takeout</div>
+        <h2>Order by phone, pick it up hot</h2>
+        <ol>{{#takeout_steps}}<li>{{.}}</li>{{/takeout_steps}}{{^takeout_steps}}<li>Call us with your order</li><li>We tell you when it'll be ready</li><li>Pick it up at the counter</li>{{/takeout_steps}}</ol>
+        <a class="big" href="tel:{{tel}}">{{phone}}</a>
+      </div>
+      <img src="{{img}}{{photos.takeout.file}}" alt="{{photos.takeout.alt}}" width="1200" height="675" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="room">
+        <div class="duo"><img src="{{img}}{{photos.room.file}}" alt="{{photos.room.alt}}" width="1200" height="800" loading="lazy" decoding="async"><img src="{{img}}{{photos.g1.file}}" alt="{{photos.g1.alt}}" width="1200" height="800" loading="lazy" decoding="async"></div>
+        <div>
+          <div class="eyebrow">Dine in</div>
+          {{#story}}<h2>{{title}}</h2><p class="lead">{{text}}</p>{{/story}}
+          {{^story}}<h2>About {{name}}</h2><p class="lead">{{about}}</p>{{/story}}
+          {{#parking}}<p class="lead">{{parking}}</p>{{/parking}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Reviews</div>
+      <h2 style="font-size:clamp(30px,4vw,44px)">What families say</h2>
+      <p class="lead" style="margin-top:10px">{{>reviews_note}}</p>
+      <div class="revs">
+        {{#reviews}}<figure class="rev"><span class="ex">Fictional example</span><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p>"{{text}}"</p></blockquote><figcaption><small>{{who}} · Google review</small></figcaption></figure>{{/reviews}}
+        {{^reviews}}<div class="rev"><span class="ex">Coming from Google</span><p>Your newest reviews, with stars and names, update here by themselves.</p></div>{{/reviews}}
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Visit</div>
+      <h2 style="font-size:clamp(30px,4vw,44px);margin-bottom:24px">Hours &amp; map</h2>
+      <div class="visit">
+        <div class="card"><h3>Hours</h3>
+          <span class="ostat" data-status><i aria-hidden="true"></i><span data-status-text>See hours</span></span>
+          <table class="hours"><caption class="sr">Opening hours</caption>{{#hours_rows}}<tr data-d="{{js}}"><th scope="row">{{day}}</th><td>{{text}}</td></tr>{{/hours_rows}}</table>
+          {{#hours_note}}<p style="color:var(--muted);font-size:14.5px;margin:0">{{hours_note}}</p>{{/hours_note}}
+        </div>
+        <div class="card"><h3>Find us</h3>
+          <a class="map" href="{{map_url}}" target="_blank" rel="noopener" aria-label="Open the location in Google Maps"></a>
+          <div><b>{{address_line}}</b></div>
+          <div><a href="tel:{{tel}}">{{phone}}</a></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="{{map_url}}" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="tel:{{tel}}">Call</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="check" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <div><h3>{{name}}</h3>{{address_line}}<br><a href="tel:{{tel}}">{{phone}}</a></div>
+    <div><h3>Hours</h3>{{#hours_groups}}{{days}} {{text}}<br>{{/hours_groups}}</div>
+    <div><h3>Eat</h3><a href="#menu">Menu</a><br><a href="#takeout">Takeout</a><br><a href="#visit">Directions</a></div>
+    <div class="fine"><span>© {{year}} {{name}}{{#mode_sample}} (sample){{/mode_sample}}</span>{{>foot_note}}</div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="#menu">Menu</a>
+  <a href="{{map_url}}" target="_blank" rel="noopener">Directions</a>
+  <a class="go" href="tel:{{tel}}">Call to order</a>
+</nav>
+{{>demo}}
+<script>(function(){var d=new Date().getDay()||7;var li=document.querySelector('.specials li[data-d="'+d+'"]');if(li)li.classList.add('today');})();</script>
+</body>
+</html>
