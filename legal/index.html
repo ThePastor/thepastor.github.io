@@ -143,7 +143,7 @@ h2{font-family:var(--display);font-weight:700;font-size:clamp(30px,4vw,42px);let
 .copy{font-family:var(--mono);font-size:12px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:6px;padding:6px 10px;cursor:pointer;white-space:nowrap}
 .copy:hover{background:var(--raise)}
 
-footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--faint);font-size:13.5px}
+footer.foot{border-top:1px solid var(--rule);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:13.5px}
 footer.foot .wm{color:var(--ink);font-size:16px}
 
 @media (max-width:920px){
@@ -281,7 +281,7 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
 
 <main class="shell legal" id="top">
   <section class="lhead">
-    <div class="eyebrow"><b>~</b> Legal · Version 2.1 · Effective 2 December 2026</div>
+    <div class="eyebrow"><b>~</b> Legal · Version 2.2 · Effective 3 December 2026</div>
     <h1>Ownership, terms &amp; privacy</h1>
     <p class="lede"><strong>Altamar Digital Studio</strong> is the business name of Anndy Johnson in Kamloops, British Columbia. It makes its own apps and designs websites for small businesses. This page covers both, in plain English. If anything here is unclear, email <a href="mailto:hello@altamar.studio">hello@altamar.studio</a>.</p>
     <div class="summary">
@@ -330,7 +330,7 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
     <h3>The website pages</h3>
     <ul>
       <li><strong>Information only.</strong> Prices and timelines shown are starting points. A job is confirmed only by a written agreement.</li>
-      <li><strong>Sample sites are fictional.</strong> The café, barber and plumbing templates show made-up businesses. Any resemblance to a real business is coincidence. Their photos are licensed stock images, listed on the <a href="../studio/templates/credits.html">photo credits</a> page.</li>
+      <li><strong>Sample sites are fictional.</strong> The sample websites show made-up businesses. Any resemblance to a real business is coincidence. Their photos are licensed stock images, listed on the <a href="../studio/templates/credits.html">photo credits</a> page.</li>
     </ul>
 
     <h3 id="clients">Client work</h3>
@@ -355,10 +355,15 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
     </div>
     <h3>Payments</h3>
     <ul>
-      <li><strong>Free mockup.</strong> A mockup costs nothing and creates no obligation. Until a project is paid for, the mockup and its design remain the property of Altamar Digital Studio.</li>
-      <li><strong>Deposit.</strong> Work begins after a 50% deposit. If you cancel before work begins, the deposit is refunded in full. After work begins, it covers the work already done.</li>
-      <li><strong>Final payment</strong> is due at launch. The site goes live on your domain once it's paid.</li>
-      <li><strong>Care Plan.</strong> Billed monthly and can be cancelled at any time. Cancelling stops the next charge. Months already paid are not refunded.</li>
+      <li><strong>Free mockup and free missed-call audit.</strong> Both cost nothing and create no obligation. Until a project is paid for, the mockup and its design remain the property of Altamar Digital Studio.</li>
+      <li><strong>Prices.</strong> Front Desk $199 a month plus a $400 setup fee; Google Profile Tune-up $150; Starter Site $595; Standard Site $995; Care Plan $49 a month. Website owners pay for their own domain, about $20 a year.</li>
+      <li><strong>Founding client pricing.</strong> The first 5 Front Desk clients pay $149 a month with no setup fee. The first 3 clients for each of the Starter Site, Standard Site and Care Plan pay $400, $700 and $40 a month.</li>
+      <li><strong>Deposit.</strong> Website work begins after a 50% deposit. If you cancel before work begins, the deposit is refunded in full. After work begins, it covers the work already done.</li>
+      <li><strong>Final payment</strong> is due when you approve the finished site. The site goes live on your domain once it's paid.</li>
+      <li><strong>Front Desk.</strong> Billed monthly, with a 3-month minimum. After the first 3 months it can be cancelled at any time. Cancelling stops the next charge. Months already paid are not refunded.</li>
+      <li><strong>Care Plan.</strong> Billed monthly and can be cancelled at any time. Cancelling stops the next charge. Months already paid are not refunded. It includes up to 30 minutes of edits a month.</li>
+      <li><strong>If we stop the service.</strong> Your site and files are handed over in full and keep working. Care Plan and Front Desk clients get at least 30 days' notice.</li>
+      <li><strong>Text messages.</strong> Review-request and missed-call text-back messages are sent only on the client's behalf, to the client's own customers, with consent where required by Canada's anti-spam law (CASL).</li>
       <li><strong>Card payments</strong> are processed by Stripe. Card details go directly to Stripe and are never seen or stored by us.</li>
       <li><strong>Taxes.</strong> Prices are in Canadian dollars. GST will be added if and when Altamar Digital Studio is required to charge it.</li>
     </ul>
@@ -384,7 +389,7 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
     <div class="tbl"><table>
       <thead><tr><th>What</th><th>Why</th><th>Where it's kept</th></tr></thead>
       <tbody>
-        <tr><td>Mockup request form: name, business, phone, email, current website, what you need, your message</td><td>To reply to you and prepare your mockup</td><td>A private database run by Supabase, stored in Montréal, Canada. Only the owner can read it.</td></tr>
+        <tr><td>Request form: name, business, phone, website, and whether you want a missed-call audit or a mockup</td><td>To reply to you and prepare your audit or mockup</td><td>A private database run by Supabase, stored in Montréal, Canada. Only the owner can read it.</td></tr>
         <tr><td>An email alert with your request</td><td>So the owner sees new requests right away</td><td>Sent to the owner's inbox through an email delivery service (FormSubmit or Resend)</td></tr>
         <tr><td>A one-time confirmation email to you, if you gave an email address</td><td>To confirm your request arrived and explain the next steps</td><td>Sent through Brevo, an email delivery service. No marketing emails are sent.</td></tr>
         <tr><td>Emails, texts and calls with us</td><td>To talk about your project</td><td>Our email inbox (Gmail, run by Google) and phone</td></tr>
@@ -410,7 +415,7 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
     <h2>6 · Contact &amp; changes</h2>
     <p>For questions, permission requests or privacy requests, contact Anndy Johnson, Altamar Digital Studio:</p>
     <p class="contactline"><a href="mailto:hello@altamar.studio">hello@altamar.studio</a> · <a href="tel:+12508795043">250-879-5043</a> · Kamloops, BC, Canada</p>
-    <p>If this page changes, the version number and date at the top will change with it. Version 2.1 (2 December 2026) moves this site and the apps to altamar.studio and changes the contact email to hello@altamar.studio. No other terms changed. Version 2.0 (30 November 2026) brings JohnsonX Labs and JohnsonX Studio together as Altamar Digital Studio, a registered BC business, and updates the contact email. No other terms changed. Version 1.2 (2 November 2026) renamed JohnsonXCorp to JohnsonX Labs. Version 1.1 (24 September 2026) split the page into separate sections for the apps and the web design service.</p>
+    <p>If this page changes, the version number and date at the top will change with it. Version 2.2 (3 December 2026) updates the website prices, adds founding client pricing, the Front Desk plan and its 3-month minimum, the free missed-call audit and a line on text messages, and moves the final website payment to when you approve the finished site. Version 2.1 (2 December 2026) moves this site and the apps to altamar.studio and changes the contact email to hello@altamar.studio. No other terms changed. Version 2.0 (30 November 2026) brings JohnsonX Labs and JohnsonX Studio together as Altamar Digital Studio, a registered BC business, and updates the contact email. No other terms changed. Version 1.2 (2 November 2026) renamed JohnsonXCorp to JohnsonX Labs. Version 1.1 (24 September 2026) split the page into separate sections for the apps and the web design service.</p>
   </section>
 
   <footer class="foot">
