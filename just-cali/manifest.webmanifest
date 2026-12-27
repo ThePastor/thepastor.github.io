@@ -1,0 +1,10 @@
+{
+  "name": "Just Cali", "short_name": "Just Cali", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "lang": "en-CA",
+  "description": "Learn calisthenics one skill at a time, from your first push-up to the iron cross.",
+  "background_color": "#0B2F3F", "theme_color": "#0B2F3F", "categories": ["fitness", "health"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
