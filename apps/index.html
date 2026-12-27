@@ -168,6 +168,8 @@ section.first{border-top:0;padding-top:64px}
 .lab-card .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 14px 10px;flex-wrap:wrap}
 .lab-card h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;letter-spacing:-.015em}
 .lab-card p{color:var(--muted);margin:0 14px 14px}
+.lab-wide{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;align-items:center;padding-bottom:14px}.lab-wide img{display:block;width:100%;height:auto;border-radius:14px}.lab-wide .open-lab{display:inline-block;margin:0 14px 12px;color:var(--ink);font-weight:600;text-underline-offset:.2em}
+@media (max-width:900px){.lab-wide{grid-template-columns:minmax(0,1fr)}}
 .lab-card .stack{font-family:var(--mono);font-size:12px;color:var(--faint);margin:0 14px}
 .lab-note{margin:16px 0 0;font-size:13.5px;color:var(--faint)}
 /* Invest EZ preview — its own dark trading-desk look */
@@ -623,7 +625,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <div class="eyebrow">In development</div>
         <h2>In the <em>works</em></h2>
       </div>
-      <p>Two larger systems being built and tested privately. Each keeps its own look. The previews below use sample data, and neither is available to the public yet.</p>
+      <p>Three projects being built and tested privately. Each keeps its own look, and none is open to the public yet.</p>
     </div>
     <div class="lab-grid">
       <article class="lab-card">
@@ -685,8 +687,17 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <p>A platform for evaluating, tracking and closing small-business acquisitions across all 13 provinces and territories. It brings together listings, an AI evaluation and valuation assistant, a deal pipeline, due-diligence checklists and a First Nations business module built on FPIC principles.</p>
         <div class="stack">Web platform · AI evaluation · deal pipeline</div>
       </article>
+      <article class="lab-card lab-wide" id="go-timber">
+        <img src="../images/go-timber.webp?v=1" width="1280" height="860" alt="Go Timber login page: email and password boxes over tree rings" loading="lazy">
+        <div>
+          <div class="top"><h3>Go Timber</h3><span class="status lab">PRIVATE · PASSWORD NEEDED</span></div>
+          <p>A map tool for screening forest land around Kamloops, built on open BC government data and satellite images. It shortlists land worth a closer look. It is not a valuation.</p>
+          <a class="open-lab" href="https://altamar.studio/go-timber/">Log in to Go Timber</a>
+          <div class="stack">Web app · open government data · satellite imagery</div>
+        </div>
+      </article>
     </div>
-    <p class="lab-note">Previews are illustrations with made-up data, not screenshots of real accounts or listings.</p>
+    <p class="lab-note">The Invest EZ and AcquireCanada previews are illustrations with made-up data, not screenshots of real accounts or listings.</p>
   </section>
 
   <section class="block" id="approach">
