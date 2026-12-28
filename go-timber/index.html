@@ -7,9 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B2F3F">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; worker-src 'self' blob:; style-src 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src 'self' https: data: blob:; font-src 'self' data: blob:; form-action 'none'; base-uri 'none'">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<style>
+<style id="gate-style">
 @font-face { font-family: Archivo; src: url(./archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap }
 * { box-sizing: border-box; margin: 0 }
 body { min-height: 100dvh; display: grid; grid-template-rows: 1fr auto; background: #0B2F3F; color: #0B2F3F; font: 400 16px/1.5 Archivo, system-ui, sans-serif; overflow-x: hidden }
@@ -30,7 +30,7 @@ footer a { color: #F4EEE2 }
 </style>
 </head>
 <body>
-<main>
+<main class="gate">
   <svg class="rings" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#0A4D63" stroke-width="9"><path d="M505 372c38-4 62 18 60 52s-30 56-64 52-54-26-50-56 22-45 54-48Z"/><path d="M508 318c70-4 114 42 110 106s-56 108-120 102-104-52-98-112 48-92 108-96Z"/><path d="M512 254c108-4 174 70 166 168s-88 164-184 156-158-82-148-174 72-146 166-150Z"/><path d="M516 184c148-4 236 100 224 236s-122 222-252 210-212-112-198-238 98-204 226-208Z"/><path d="M520 108c188-4 300 134 284 306s-156 284-322 268-270-146-250-306 126-264 288-268Z"/><path d="M526 26c232-4 368 168 346 382s-194 350-396 328-332-182-306-378S328 30 526 26Z"/><path d="M530-66c280-4 440 204 414 466S712 818 470 792 74 572 106 338 292-62 530-66Z"/></g></svg>
   <h1>Go Timber</h1>
   <form id="f" novalidate>
@@ -41,7 +41,7 @@ footer a { color: #F4EEE2 }
     <p class="note">Your email stays on this device. This is a private screening tool, not a valuation.</p>
   </form>
 </main>
-<footer>© 2026 Anndy Johnson, operating as <a href="https://altamar.studio/">Altamar Digital Studio</a>. All rights reserved.</footer>
+<footer class="gate">© 2026 Anndy Johnson, operating as <a href="https://altamar.studio/">Altamar Digital Studio</a>. All rights reserved.</footer>
 <script src="./gate.js"></script>
 </body>
 </html>
