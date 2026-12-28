@@ -17,12 +17,13 @@ main { display: grid; align-content: center; justify-items: center; gap: 28px; p
 .rings { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; opacity: .55 }
 h1 { color: #fff; font-size: clamp(44px, 12vw, 72px); line-height: 1; font-weight: 820; font-stretch: 122%; letter-spacing: -.015em; text-align: center }
 form { width: min(100%, 380px); background: #fff; border-radius: 14px; padding: 26px 24px; display: grid; gap: 16px }
-label { display: grid; gap: 6px; font-weight: 640 }
+label { display: grid; gap: 6px; font-weight: 640 } [hidden] { display: none !important }
 input { font: inherit; font-weight: 400; color: inherit; width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid #6B838C; border-radius: 9px; background: #fff }
 button { font: 740 17px Archivo, system-ui, sans-serif; min-height: 50px; border: 0; border-radius: 25px; background: #E1A23C; color: #0B2F3F; cursor: pointer }
 button:disabled { opacity: .65; cursor: default }
 :focus-visible { outline: 3px solid #12A9B8; outline-offset: 2px }
 #say { min-height: 1.5em; font-size: 15px; color: #9C2F1B } #say.calm { color: #49636D }
+.link { background: none; min-height: 44px; font-size: 16px; font-weight: 640; text-decoration: underline; color: #0A4D63 }
 .note { font-size: 14px; color: #49636D }
 footer { position: relative; background: #0B2F3F; color: #B9D5DB; padding: 22px 20px; font-size: 14px; text-align: center }
 footer::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: linear-gradient(90deg, #12A9B8, #5CD3DB 45%, #E1A23C 55%, #7E8C5C) }
@@ -35,13 +36,18 @@ footer a { color: #F4EEE2 }
   <h1>Go Timber</h1>
   <form id="f" novalidate>
     <label>Email <input id="email" type="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
-    <label>Password <input id="pw" type="password" autocomplete="current-password" required></label>
+    <label id="team-row" hidden>Team password <input id="team" type="password" autocomplete="off"></label>
+    <label id="name-row" hidden>Your name <input id="name" type="text" autocomplete="name" maxlength="60"></label>
+    <label><span id="pw-label">Password</span> <input id="pw" type="password" autocomplete="current-password" required></label>
+    <p id="pw-note" class="note" hidden>10 or more characters. Only you should know it.</p>
     <button id="go">Log in</button>
     <p id="say" role="alert"></p>
-    <p class="note">Your email stays on this device. This is a private screening tool, not a valuation.</p>
+    <button id="swap" type="button" class="link">First time? Set up your login</button>
+    <p class="note">Your name, email and shared notes are kept on a server in Canada, for your team only. This is a private screening tool, not a valuation.</p>
   </form>
 </main>
 <footer class="gate">© 2026 Anndy Johnson, operating as <a href="https://altamar.studio/">Altamar Digital Studio</a>. All rights reserved.</footer>
+<script src="./server.js"></script>
 <script src="./gate.js"></script>
 </body>
 </html>
