@@ -99,7 +99,7 @@ function logout() {
 // ---- Opening the app ----
 /** Unlocks every file, then swaps the login page for the app. */
 async function openApp(raw, list, me) {
-  const key = await aes(raw, 'decrypt'), late = (n) => /^data\/(parcels-far|haul)/.test(n)
+  const key = await aes(raw, 'decrypt'), late = (n) => /^data\/(parcels-(far|small)|haul)/.test(n)
   const names = Object.keys(list).filter((n) => n !== 'index.html' && !late(n))
   let done = 0
   const load = async (n) => {
