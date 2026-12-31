@@ -14,7 +14,8 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <style>
 :root{
   color-scheme:light;
@@ -262,23 +263,199 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
 
 /* Altamar: pill buttons, same as the homepage */
 .btn{border-radius:999px}
+
+/* ===== site chrome (v3): same header and footer as the rest of altamar.studio ===== */
+:root{--serif:"Fraunces","Fraunces Fallback","Fraunces Fallback T",Georgia,"Times New Roman",serif;--sea:#0A4D63;--turq-text:#0B7A86}
+h1,h2{font-family:var(--serif);font-weight:600;font-variation-settings:"opsz" 120;letter-spacing:-.02em}
+header.bar .shell{height:72px}
+header.bar nav{display:flex;gap:26px;font-size:14.5px}
+header.bar nav a{padding-block:4px}
+@media (max-width:640px){
+  header.bar .shell{flex-wrap:wrap;height:auto;padding-block:10px 0;row-gap:4px}
+  header.bar nav{display:flex!important;order:3;width:100%;gap:20px;overflow-x:auto;scrollbar-width:none;padding-block:8px 10px}
+  header.bar nav a{white-space:nowrap;flex:none}
+}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{font:600 13.5px var(--body);text-decoration:none;color:var(--sea);background:rgba(255,255,255,.75);border:1px solid var(--rule);border-radius:999px;padding:7px 14px}
+.jump a:hover{background:#fff}
+footer.site{margin:40px -24px 0;padding:56px 24px 28px;background:#0B2F3F;color:#CFE3E6;position:relative;overflow:hidden;font-size:16px;line-height:1.6}
+footer.site .shell{max-width:1180px;margin:0 auto}
+footer.site .wave{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#12A9B8,#5CD3DB 45%,#E1A23C 55%,#7E8C5C)}
+footer.site .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
+footer.site .brand{color:#F4EEE2}
+footer.site .brand-txt small{color:#5CD3DB}
+footer.site .tl{margin:14px 0 0;max-width:21.5em;color:#A7BCC1;font-size:15px}
+footer.site h2.fh{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px;font-variation-settings:normal;line-height:1.4}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+footer.site a{color:#E6F1F2;text-decoration:none}
+footer.site a:hover{color:#5CD3DB}
+footer.site .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid #1C4554;font-size:13.5px;color:#8AA2A8}
+footer.site .legal .co{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em}
+@media (max-width:980px){footer.site .cols{grid-template-columns:repeat(3,minmax(0,1fr))}footer.site .cols > div:first-child{grid-column:1/-1}}
+@media (max-width:640px){footer.site{margin:40px -16px 0;padding:48px 16px 24px}footer.site .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px;z-index:20}.skip:focus{left:16px}
+
+/* ===== TIDEWATER MOTION (v3, Dec 2026) — patterns from claude/web-motion-playbook.md =====
+   Content is visible by default; motion only where supported and wanted. */
+:root{
+  --dur-1:150ms; --dur-2:300ms; --dur-3:600ms; --dur-4:1200ms;
+  --ease-out:cubic-bezier(.22,1,.36,1); --ease-in-out:cubic-bezier(.65,0,.35,1); --ease-press:cubic-bezier(.34,1.4,.64,1);
+  --rise-1:8px; --rise-2:16px; --rise-3:32px; --scale-in:.96;
+  --z-deco:10; --z-content:20; --z-float:30;
+}
+/* metric-matched fallbacks so the web fonts swap in without shifting layout */
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:96%;ascent-override:96%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:"Fraunces Fallback T";src:local("Times New Roman"),local("Liberation Serif");size-adjust:100%;ascent-override:94%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+:root{
+  --serif:"Fraunces","Fraunces Fallback","Fraunces Fallback T",Georgia,"Times New Roman",serif;
+  --body:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--dur-2)}
+
+/* 1. Masked headline rise */
+.rise .ln{display:inline-block;overflow:clip;padding-block:.06em .1em;margin-block:-.06em -.1em;vertical-align:top}
+.rise .ln > span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .rise .ln > span{animation:rise-up var(--dur-3) var(--ease-out) both}
+  .rise .ln + .ln > span{animation-delay:110ms}
+}
+@keyframes rise-up{from{transform:translateY(108%)}}
+
+/* 3. Grain over the hero gradient */
+.hero::after{content:"";position:absolute;inset:0;z-index:var(--z-deco);pointer-events:none;opacity:.07;mix-blend-mode:multiply;border-radius:inherit;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .hcopy,.hero .float-chip,.hero .coords{z-index:var(--z-content)}
+
+/* 2. Horizon parallax band: far layers move less than near ones */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .hero .px{animation:px-drift linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
+    .hero .px-sun{--d:-26px} .hero .px-far{--d:-10px} .hero .px-near{--d:-22px}
+  }
+}
+@keyframes px-drift{to{translate:0 var(--d)}}
+
+/* 5. Floating glass chips */
+.hero .float-chip{position:absolute;background:rgb(255 255 255 / .84);border:1px solid rgb(255 255 255 / .9);
+  -webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);
+  border-radius:16px;padding:14px 18px;font-size:14px;color:var(--muted);box-shadow:0 20px 40px -24px rgba(11,47,63,.5)}
+.hero .float-chip b{display:block;color:var(--ink);font-size:15px}
+.hero .chip-2{right:40px;top:96px}
+@media (prefers-reduced-motion:no-preference){
+  .hero .float-chip{animation:bob 7s ease-in-out infinite alternate}
+  .hero .chip-2{animation-duration:9s;animation-delay:-3s}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media (max-width:980px){.hero .chip-2{display:none}}
+
+/* 18/19. Magnetic primary CTA and wave-fill ghost button */
+.magnet{transition:transform var(--dur-2) var(--ease-press),background var(--dur-1)}
+.btn.wave{position:relative;overflow:clip;isolation:isolate;transition:color var(--dur-2) var(--ease-out),border-color var(--dur-2)}
+.btn.wave::before{content:"";position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:320%;aspect-ratio:1;translate:-50% -50%;scale:0;border-radius:50%;
+  background:var(--sky,#CFEFF3);transition:scale var(--dur-3) var(--ease-out)}
+.btn.wave:hover::before,.btn.wave:focus-visible::before{scale:1}
+
+/* 10/26. Tide reveal + stagger cascade (scroll-linked where supported) */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{animation:tide-in linear both;animation-timeline:view();
+      animation-range:entry calc(var(--i,0) * 5%) entry calc(35% + var(--i,0) * 5%)}
+  }
+}
+@keyframes tide-in{from{opacity:0;transform:translateY(var(--rise-3)) scale(var(--scale-in))}to{opacity:1;transform:none}}
+/* fallback state, added by script only */
+.will-reveal{opacity:0;transform:translateY(var(--rise-2));transition:opacity var(--dur-3) var(--ease-out),transform var(--dur-3) var(--ease-out);transition-delay:calc(var(--i,0) * 60ms)}
+.will-reveal.is-in{opacity:1;transform:none}
+
+/* 20. Tilt cards (pointer devices only; set by script) */
+.tilt{position:relative;transform-style:preserve-3d}
+.tilt.tilting{transition:transform var(--dur-1) linear}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity var(--dur-2);
+  background:radial-gradient(60% 80% at var(--hx,50%) 0%,rgb(255 255 255 / .35),transparent 60%)}
+.tilt.tilting::after{opacity:1}
+
+/* 13. Gold trail drawn above the approach principles */
+.trail-svg{display:block;width:100%;height:44px;margin:-6px 0 14px;overflow:visible}
+.trail{fill:none;stroke:var(--gold,#E1A23C);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .trail{animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 50%}
+  }
+}
+@keyframes draw{from{stroke-dashoffset:1}}
+@media (max-width:640px){.trail-svg{display:none}}
+
+/* 15. Shore illustrations open from a slit */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .clipin{animation:clip-open linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+    .clipin svg{animation:clip-settle linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+  }
+}
+@keyframes clip-open{from{clip-path:inset(38% 0 38% 0 round 24px)}to{clip-path:inset(0 0 0 0 round 24px)}}
+@keyframes clip-settle{from{transform:scale(1.12)}}
+
+/* 16. Counters keep their width while ticking */
+.stats b{font-variant-numeric:tabular-nums}
+
+/* 25. Condensing header */
+#top-sentinel{position:absolute;top:0;left:0;width:1px;height:80px;pointer-events:none}
+header.bar{transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2)}
+header.bar.is-scrolled{box-shadow:0 10px 30px -22px rgba(11,47,63,.55)}
+header.bar.is-hidden{transform:translateY(-110%)}
+header.bar:focus-within{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .rise .ln > span,.hero .float-chip,.hero .px,.reveal,.trail,.clipin,.clipin svg{animation:none!important}
+  header.bar.is-hidden{transform:none}
+  @view-transition{navigation:none}
+}
+
+/* ---- sub-pages (v3) ---- */
+/* grain over the sub-page sky (an extra background layer; ::before/::after are taken) */
+.phero{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#F2FAFB 0%,#E2F4F5 calc(100% - 54px),#BFE9EC calc(100% - 54px),#A3DFE5 100%)}
+/* the sub-page wave line drifts slowly */
+@media (prefers-reduced-motion:no-preference){ .phero::after{animation:phero-wave 16s linear infinite} }
+@keyframes phero-wave{to{background-position:56px 0}}
+/* 22. Smooth FAQ accordion where supported */
+:root{interpolate-size:allow-keywords}
+.faq details::details-content{height:0;overflow:clip;transition:height var(--dur-2) var(--ease-out),content-visibility var(--dur-2) allow-discrete}
+.faq details[open]::details-content{height:auto}
+/* 17. Reading progress on long pages */
+.progress{position:fixed;inset:0 0 auto;height:3px;z-index:11;transform-origin:0 50%;background:linear-gradient(90deg,#12A9B8,#E1A23C);transform:scaleX(0);pointer-events:none}
+@supports (animation-timeline: scroll()){ .progress{animation:grow linear both;animation-timeline:scroll(root)} }
+@supports not (animation-timeline: scroll()){ .progress{display:none} }
+@keyframes grow{to{transform:scaleX(1)}}
+/* phone: the sticky process trail sits above the steps */
+.flow-wrap .trail-svg{margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){ .phero::after{animation:none!important} }
+
+/* live previews reserve their final size before the script measures them (no layout shift) */
+.tv-screen[style*="--w"]{aspect-ratio:calc(var(--w) / var(--h))}
+/* contrast: small grey text darkened to pass 4.5:1 on sand */
+:root{--faint:#566A70}
+.ie-k,.ie-agents span{color:#7C879D}
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 <header class="bar">
   <div class="shell">
-    <a class="brand" href="../" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="lhc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="lhm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#lhc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#lhm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
+    <a class="brand" href="../" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hhc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hhm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hhc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hhm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
     <nav aria-label="Main">
-      <a href="#who">Who</a>
-      <a href="#ownership">Apps &amp; site</a>
-      <a href="#studio">Websites</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#contact">Contact</a>
+      <a href="../studio/">Websites</a>
+      <a href="../studio/templates/">Templates</a>
+      <a href="../apps/">Apps</a>
+      <a href="../#about">About</a>
     </nav>
-    <a class="btn primary" href="../studio/">Websites</a>
+    <a class="btn primary" href="../studio/#contact">Free mockup</a>
   </div>
 </header>
 
+<span id="top-sentinel" aria-hidden="true"></span>
 <main class="shell legal" id="top">
   <section class="lhead">
     <div class="eyebrow"><b>~</b> Legal · Version 2.3 · Effective 27 December 2026</div>
@@ -289,6 +466,7 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
       <div><b>Proprietary.</b> The apps, this site and the website templates are all rights reserved.</div>
       <div><b>Your details stay private.</b> They are used only to reply to you or to run the service you use, and they are never sold.</div>
     </div>
+    <nav class="jump" aria-label="On this page"><a href="#who">Who</a> <a href="#ownership">Apps &amp; site</a> <a href="#studio">Websites</a> <a href="#privacy">Privacy</a> <a href="#contact">Contact</a></nav>
   </section>
 
   <section class="lsec" id="who">
@@ -420,10 +598,86 @@ header.bar .btn.primary{padding:8px 14px;font-size:14px}
     <p>If this page changes, the version number and date at the top will change with it. Version 2.3 (27 December 2026) spells out what our copyright covers, protects each app’s name and icon, and says our work may not be used to train AI models. Version 2.2 (3 December 2026) updates the website prices, adds founding client pricing, the Front Desk plan and its 3-month minimum, the free missed-call audit and a line on text messages, and moves the final website payment to when you approve the finished site. Version 2.1 (2 December 2026) moves this site and the apps to altamar.studio and changes the contact email to hello@altamar.studio. No other terms changed. Version 2.0 (30 November 2026) brings JohnsonX Labs and JohnsonX Studio together as Altamar Digital Studio, a registered BC business, and updates the contact email. No other terms changed. Version 1.2 (2 November 2026) renamed JohnsonXCorp to JohnsonX Labs. Version 1.1 (24 September 2026) split the page into separate sections for the apps and the web design service.</p>
   </section>
 
-  <footer class="foot">
-    <a class="brand" href="../" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="lfc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="lfm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#lfc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#lfm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
-    <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.</span>
-  </footer>
+  
 </main>
+
+<footer class="site">
+  <span class="wave" aria-hidden="true"></span>
+  <div class="shell">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="ffc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="ffm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#ffc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#ffm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
+        <p class="tl">Websites and everyday apps from Kamloops, BC, with a little Bahamian sunshine in every build.</p>
+      </div>
+      <div><h2 class="fh">Studio</h2><ul><li><a href="../studio/">Websites</a></li><li><a href="../studio/templates/">Templates</a></li><li><a href="../studio/#pricing">Pricing</a></li><li><a href="../studio/#contact">Free mockup</a></li></ul></div>
+      <div><h2 class="fh">Apps</h2><ul><li><a href="../apps/">All apps</a></li><li><a href="https://altamar.studio/read-fast/">Read Fast</a></li><li><a href="https://altamar.studio/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://altamar.studio/vamos/">Vamos</a></li><li><a href="https://altamar.studio/syllabus-desk/">Syllabus Desk</a></li><li><a href="https://altamar.studio/just-cali/">Just Cali</a></li></ul></div>
+      <div><h2 class="fh">Contact</h2><ul><li><a href="mailto:hello@altamar.studio">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="../legal/">Legal &amp; privacy</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.</span>
+      <span class="co">50.67° N · 120.33° W</span>
+    </div>
+  </div>
+</footer>
+<script>
+/* Tidewater Motion (v3): small, progressive enhancements. Everything works without this script. */
+(function(){
+  var mm=function(q){return window.matchMedia&&matchMedia(q).matches;};
+  var calm=mm('(prefers-reduced-motion: reduce)');
+  var fine=mm('(hover: hover) and (pointer: fine)')&&!calm;
+
+  /* Reveal fallback for browsers without scroll-driven animations */
+  if(!calm&&window.IntersectionObserver&&!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){
+      var r=el.getBoundingClientRect(); if(r.top<innerHeight)return; /* already on screen: leave visible */
+      el.classList.add('will-reveal'); io.observe(el);
+    });
+  }
+
+  /* Magnetic CTA */
+  if(fine)document.querySelectorAll('.magnet').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
+      var dx=(e.clientX-r.left-r.width/2)/r.width, dy=(e.clientY-r.top-r.height/2)/r.height;
+      b.style.transform='translate('+(dx*8).toFixed(1)+'px,'+(dy*6).toFixed(1)+'px)';});
+    b.addEventListener('pointerleave',function(){b.style.transform='';});
+  });
+
+  /* Wave fill starts where the pointer enters */
+  document.querySelectorAll('.btn.wave').forEach(function(b){
+    b.addEventListener('pointerenter',function(e){var r=b.getBoundingClientRect();
+      b.style.setProperty('--x',(e.clientX-r.left)+'px'); b.style.setProperty('--y',(e.clientY-r.top)+'px');});
+  });
+
+  /* Tilt cards */
+  if(fine)document.querySelectorAll('.tilt').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      c.classList.add('tilting');
+      c.style.transform='perspective(900px) rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg) translateY(-2px)';
+      c.style.setProperty('--hx',((x+.5)*100).toFixed(0)+'%');});
+    c.addEventListener('pointerleave',function(){c.classList.remove('tilting');c.style.transform='';});
+  });
+
+  /* Counters tick up once (final number is already in the HTML) */
+  if(!calm&&window.IntersectionObserver){
+    var ease=function(t){return 1-Math.pow(1-t,3);};
+    var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);
+      var el=e.target,end=+el.getAttribute('data-to'),suf=el.getAttribute('data-suffix')||'',t0=performance.now();
+      (function step(n){var p=Math.min((n-t0)/900,1);el.textContent=Math.round(end*ease(p))+suf;if(p<1)requestAnimationFrame(step);})(t0);
+    });},{threshold:.6});
+    document.querySelectorAll('[data-to]').forEach(function(el){co.observe(el);});
+  }
+
+  /* Header: condense after the first scroll, hide while scrolling down, return on scroll up */
+  var h=document.querySelector('header.bar'),s=document.getElementById('top-sentinel');
+  if(h&&s&&window.IntersectionObserver){
+    new IntersectionObserver(function(es){h.classList.toggle('is-scrolled',!es[0].isIntersecting);}).observe(s);
+    if(!calm){var last=scrollY,tick=false;
+      addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){var y=scrollY;
+        h.classList.toggle('is-hidden',y>last+4&&y>600);if(y<last-4)h.classList.remove('is-hidden');last=y;tick=false;});},{passive:true});}
+  }
+})();
+
+</script>
 </body>
 </html>

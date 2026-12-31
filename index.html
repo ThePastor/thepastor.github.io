@@ -547,7 +547,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 @supports (animation-timeline: view()){
   @media (prefers-reduced-motion:no-preference){
     .reveal{animation:tide-in linear both;animation-timeline:view();
-      animation-range:entry calc(var(--i,0) * 6%) entry calc(55% + var(--i,0) * 6%)}
+      animation-range:entry calc(var(--i,0) * 5%) entry calc(35% + var(--i,0) * 5%)}
   }
 }
 @keyframes tide-in{from{opacity:0;transform:translateY(var(--rise-3)) scale(var(--scale-in))}to{opacity:1;transform:none}}
@@ -598,6 +598,31 @@ header.bar:focus-within{transform:none}
   header.bar.is-hidden{transform:none}
   @view-transition{navigation:none}
 }
+
+/* ---- sub-pages (v3) ---- */
+/* grain over the sub-page sky (an extra background layer; ::before/::after are taken) */
+.phero{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#F2FAFB 0%,#E2F4F5 calc(100% - 54px),#BFE9EC calc(100% - 54px),#A3DFE5 100%)}
+/* the sub-page wave line drifts slowly */
+@media (prefers-reduced-motion:no-preference){ .phero::after{animation:phero-wave 16s linear infinite} }
+@keyframes phero-wave{to{background-position:56px 0}}
+/* 22. Smooth FAQ accordion where supported */
+:root{interpolate-size:allow-keywords}
+.faq details::details-content{height:0;overflow:clip;transition:height var(--dur-2) var(--ease-out),content-visibility var(--dur-2) allow-discrete}
+.faq details[open]::details-content{height:auto}
+/* 17. Reading progress on long pages */
+.progress{position:fixed;inset:0 0 auto;height:3px;z-index:11;transform-origin:0 50%;background:linear-gradient(90deg,#12A9B8,#E1A23C);transform:scaleX(0);pointer-events:none}
+@supports (animation-timeline: scroll()){ .progress{animation:grow linear both;animation-timeline:scroll(root)} }
+@supports not (animation-timeline: scroll()){ .progress{display:none} }
+@keyframes grow{to{transform:scaleX(1)}}
+/* phone: the sticky process trail sits above the steps */
+.flow-wrap .trail-svg{margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){ .phero::after{animation:none!important} }
+
+/* live previews reserve their final size before the script measures them (no layout shift) */
+.tv-screen[style*="--w"]{aspect-ratio:calc(var(--w) / var(--h))}
+/* contrast: small grey text darkened to pass 4.5:1 on sand */
+:root{--faint:#566A70}
+.ie-k,.ie-agents span{color:#7C879D}
 </style>
 </head>
 <body>

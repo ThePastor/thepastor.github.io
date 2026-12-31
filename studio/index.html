@@ -29,7 +29,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Altamar Digital Studio","description":"Google Business Profile care, missed-call text-back, review requests and websites for small businesses in Kamloops.","url":"https://altamar.studio/studio/","telephone":"+1-250-879-5043","email":"hello@altamar.studio","image":"https://altamar.studio/studio/og-image.png","priceRange":"$40–$995","areaServed":{"@type":"City","name":"Kamloops"},"address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"founder":{"@type":"Person","name":"Anndy Johnson","url":"https://altamar.studio/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Playfair+Display:wght@700&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <style>
 /* Layout: Tidewater — a full-bleed landscape hero (benchlands dropping into Bahamian shallows), a numbers strip,
    then warm-sand sections with white cards. Fraunces for headlines, Outfit for the logo, Inter for text. */
@@ -90,9 +91,9 @@ h2{font-size:clamp(32px,4.2vw,48px);letter-spacing:-.02em;line-height:1.06;margi
 .hero{position:relative;margin-top:28px;border-radius:30px;overflow:hidden;min-height:660px;background:linear-gradient(180deg,#FBF3E2 0%,#EEF7F3 52%,#CFEFF3 100%);isolation:isolate}
 .hero .scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
 .hero .hcopy{position:relative;max-width:860px;padding:64px 0 0 64px}
-.hero h1{max-width:15ch}
+.hero h1{max-width:9.2em}
 .hero .eyebrow{color:#7A4E0B}
-.hero p.lede{font-size:19px;line-height:1.6;color:#23434F;margin:0 0 28px;max-width:44ch}
+.hero p.lede{font-size:19px;line-height:1.6;color:#23434F;margin:0 0 28px;max-width:27.8em}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .coords{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:rgba(255,255,255,.8);border-radius:999px;padding:5px 11px;color:var(--ink)}
 .coords.k{top:22px;right:22px}
@@ -118,7 +119,7 @@ h2{font-size:clamp(32px,4.2vw,48px);letter-spacing:-.02em;line-height:1.06;margi
 section.block{padding-block:84px;border-top:1px solid var(--rule)}
 section.first{border-top:0;padding-top:64px}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:38px}
-.sec-head p{color:var(--muted);max-width:46ch;margin:0}
+.sec-head p{color:var(--muted);max-width:29em;margin:0}
 .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .svc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:30px;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease}
 .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
@@ -150,7 +151,7 @@ section.first{border-top:0;padding-top:64px}
 .proj .tag{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.08em;text-transform:uppercase}
 .proj h3{font-family:var(--serif);font-weight:600;font-size:36px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.05}
 .proj .one{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--sea);margin:0 0 14px}
-.proj p{color:var(--muted);margin:0 0 16px;max-width:52ch}
+.proj p{color:var(--muted);margin:0 0 16px;max-width:32.8em}
 .proj ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
 .proj li{padding-left:24px;position:relative;font-size:15.5px}
 .proj li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-bottom:2px solid var(--turq);border-radius:0 0 8px 8px}
@@ -215,7 +216,7 @@ section.first{border-top:0;padding-top:64px}
 .prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .prin > div{padding:26px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--rule)}
 .prin .k{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.06em}
-.prin h4{font-family:var(--serif);font-size:21px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
+.prin h3,.prin h4{font-family:var(--serif);font-size:21px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
 .prin p{color:var(--muted);font-size:15px;margin:0}
 
 /* about: two shores */
@@ -229,7 +230,7 @@ section.first{border-top:0;padding-top:64px}
 .join .mk{position:relative;width:78px;height:78px;border-radius:50%;background:var(--ground);display:grid;place-items:center}
 .join .brand-mark{width:64px;height:64px}
 .about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
-.about p{color:var(--muted);max-width:58ch;font-size:17.5px}
+.about p{color:var(--muted);max-width:36.6em;font-size:17.5px}
 .about p strong{color:var(--ink);font-weight:600}
 .name-note{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px 20px;border-radius:18px;background:var(--raise)}
 .name-note .brand-mark{width:44px;height:44px}
@@ -250,8 +251,8 @@ footer.site .wave{position:absolute;left:0;right:0;top:0;height:6px;background:l
 footer.site .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
 footer.site .brand{color:#F4EEE2}
 footer.site .brand-txt small{color:#5CD3DB}
-footer.site .tl{margin:14px 0 0;max-width:34ch;color:#A7BCC1;font-size:15px}
-footer.site h5{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px}
+footer.site .tl{margin:14px 0 0;max-width:21.5em;color:#A7BCC1;font-size:15px}
+footer.site h5,footer.site h2.fh{font-variation-settings:normal;line-height:1.4;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px}
 footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
 footer.site a{color:#E6F1F2;text-decoration:none}
 footer.site a:hover{color:#5CD3DB}
@@ -362,9 +363,9 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .phero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:47px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M0 7 q14 -7 28 0 t28 0' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3C/svg%3E") repeat-x}
 .phero::before{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(225,162,60,.28),transparent 65%)}
 .phero > *{position:relative;z-index:1}
-.phero h1{max-width:18ch;margin:10px 0 14px}
+.phero h1{max-width:11.1em;margin:10px 0 14px}
 .callline{margin:12px 0 0;font-size:15px;color:var(--muted)}.callline a{color:var(--sea);font-weight:600}
-.phero .lede{max-width:58ch;color:var(--muted);font-size:18px;margin:0 0 22px}
+.phero .lede{max-width:36.6em;color:var(--muted);font-size:18px;margin:0 0 22px}
 .phero .crumb{font:500 12.5px var(--mono);color:var(--faint);letter-spacing:.04em}
 .phero .crumb a{color:var(--turq-text);text-decoration:none}
 .phero.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
@@ -444,7 +445,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:f}
 .flow li{position:relative;background:var(--surface);border:1px solid var(--rule);border-radius:20px;padding:20px 18px}
 .flow .k{font:500 12px var(--mono);color:var(--turq-text)}
-.flow h4{font-family:var(--serif);font-weight:600;font-size:21px;margin:6px 0 6px}
+.flow h3,.flow h4{font-family:var(--serif);font-weight:600;font-size:21px;margin:6px 0 6px}
 .flow p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
 .flow .t{font:600 12.5px var(--body);color:var(--gold-text);background:#FBF4E6;border-radius:999px;padding:3px 10px}
 /* FAQ */
@@ -511,6 +512,149 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   .req .two{grid-template-columns:minmax(0,1fr)}
   .cband{padding:24px 22px}
 }
+
+/* ===== TIDEWATER MOTION (v3, Dec 2026) — patterns from claude/web-motion-playbook.md =====
+   Content is visible by default; motion only where supported and wanted. */
+:root{
+  --dur-1:150ms; --dur-2:300ms; --dur-3:600ms; --dur-4:1200ms;
+  --ease-out:cubic-bezier(.22,1,.36,1); --ease-in-out:cubic-bezier(.65,0,.35,1); --ease-press:cubic-bezier(.34,1.4,.64,1);
+  --rise-1:8px; --rise-2:16px; --rise-3:32px; --scale-in:.96;
+  --z-deco:10; --z-content:20; --z-float:30;
+}
+/* metric-matched fallbacks so the web fonts swap in without shifting layout */
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:96%;ascent-override:96%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:"Fraunces Fallback T";src:local("Times New Roman"),local("Liberation Serif");size-adjust:100%;ascent-override:94%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+:root{
+  --serif:"Fraunces","Fraunces Fallback","Fraunces Fallback T",Georgia,"Times New Roman",serif;
+  --body:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--dur-2)}
+
+/* 1. Masked headline rise */
+.rise .ln{display:inline-block;overflow:clip;padding-block:.06em .1em;margin-block:-.06em -.1em;vertical-align:top}
+.rise .ln > span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .rise .ln > span{animation:rise-up var(--dur-3) var(--ease-out) both}
+  .rise .ln + .ln > span{animation-delay:110ms}
+}
+@keyframes rise-up{from{transform:translateY(108%)}}
+
+/* 3. Grain over the hero gradient */
+.hero::after{content:"";position:absolute;inset:0;z-index:var(--z-deco);pointer-events:none;opacity:.07;mix-blend-mode:multiply;border-radius:inherit;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .hcopy,.hero .float-chip,.hero .coords{z-index:var(--z-content)}
+
+/* 2. Horizon parallax band: far layers move less than near ones */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .hero .px{animation:px-drift linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
+    .hero .px-sun{--d:-26px} .hero .px-far{--d:-10px} .hero .px-near{--d:-22px}
+  }
+}
+@keyframes px-drift{to{translate:0 var(--d)}}
+
+/* 5. Floating glass chips */
+.hero .float-chip{position:absolute;background:rgb(255 255 255 / .84);border:1px solid rgb(255 255 255 / .9);
+  -webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);
+  border-radius:16px;padding:14px 18px;font-size:14px;color:var(--muted);box-shadow:0 20px 40px -24px rgba(11,47,63,.5)}
+.hero .float-chip b{display:block;color:var(--ink);font-size:15px}
+.hero .chip-2{right:40px;top:96px}
+@media (prefers-reduced-motion:no-preference){
+  .hero .float-chip{animation:bob 7s ease-in-out infinite alternate}
+  .hero .chip-2{animation-duration:9s;animation-delay:-3s}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media (max-width:980px){.hero .chip-2{display:none}}
+
+/* 18/19. Magnetic primary CTA and wave-fill ghost button */
+.magnet{transition:transform var(--dur-2) var(--ease-press),background var(--dur-1)}
+.btn.wave{position:relative;overflow:clip;isolation:isolate;transition:color var(--dur-2) var(--ease-out),border-color var(--dur-2)}
+.btn.wave::before{content:"";position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:320%;aspect-ratio:1;translate:-50% -50%;scale:0;border-radius:50%;
+  background:var(--sky,#CFEFF3);transition:scale var(--dur-3) var(--ease-out)}
+.btn.wave:hover::before,.btn.wave:focus-visible::before{scale:1}
+
+/* 10/26. Tide reveal + stagger cascade (scroll-linked where supported) */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{animation:tide-in linear both;animation-timeline:view();
+      animation-range:entry calc(var(--i,0) * 5%) entry calc(35% + var(--i,0) * 5%)}
+  }
+}
+@keyframes tide-in{from{opacity:0;transform:translateY(var(--rise-3)) scale(var(--scale-in))}to{opacity:1;transform:none}}
+/* fallback state, added by script only */
+.will-reveal{opacity:0;transform:translateY(var(--rise-2));transition:opacity var(--dur-3) var(--ease-out),transform var(--dur-3) var(--ease-out);transition-delay:calc(var(--i,0) * 60ms)}
+.will-reveal.is-in{opacity:1;transform:none}
+
+/* 20. Tilt cards (pointer devices only; set by script) */
+.tilt{position:relative;transform-style:preserve-3d}
+.tilt.tilting{transition:transform var(--dur-1) linear}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity var(--dur-2);
+  background:radial-gradient(60% 80% at var(--hx,50%) 0%,rgb(255 255 255 / .35),transparent 60%)}
+.tilt.tilting::after{opacity:1}
+
+/* 13. Gold trail drawn above the approach principles */
+.trail-svg{display:block;width:100%;height:44px;margin:-6px 0 14px;overflow:visible}
+.trail{fill:none;stroke:var(--gold,#E1A23C);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .trail{animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 50%}
+  }
+}
+@keyframes draw{from{stroke-dashoffset:1}}
+@media (max-width:640px){.trail-svg{display:none}}
+
+/* 15. Shore illustrations open from a slit */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .clipin{animation:clip-open linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+    .clipin svg{animation:clip-settle linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+  }
+}
+@keyframes clip-open{from{clip-path:inset(38% 0 38% 0 round 24px)}to{clip-path:inset(0 0 0 0 round 24px)}}
+@keyframes clip-settle{from{transform:scale(1.12)}}
+
+/* 16. Counters keep their width while ticking */
+.stats b{font-variant-numeric:tabular-nums}
+
+/* 25. Condensing header */
+#top-sentinel{position:absolute;top:0;left:0;width:1px;height:80px;pointer-events:none}
+header.bar{transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2)}
+header.bar.is-scrolled{box-shadow:0 10px 30px -22px rgba(11,47,63,.55)}
+header.bar.is-hidden{transform:translateY(-110%)}
+header.bar:focus-within{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .rise .ln > span,.hero .float-chip,.hero .px,.reveal,.trail,.clipin,.clipin svg{animation:none!important}
+  header.bar.is-hidden{transform:none}
+  @view-transition{navigation:none}
+}
+
+/* ---- sub-pages (v3) ---- */
+/* grain over the sub-page sky (an extra background layer; ::before/::after are taken) */
+.phero{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,#F2FAFB 0%,#E2F4F5 calc(100% - 54px),#BFE9EC calc(100% - 54px),#A3DFE5 100%)}
+/* the sub-page wave line drifts slowly */
+@media (prefers-reduced-motion:no-preference){ .phero::after{animation:phero-wave 16s linear infinite} }
+@keyframes phero-wave{to{background-position:56px 0}}
+/* 22. Smooth FAQ accordion where supported */
+:root{interpolate-size:allow-keywords}
+.faq details::details-content{height:0;overflow:clip;transition:height var(--dur-2) var(--ease-out),content-visibility var(--dur-2) allow-discrete}
+.faq details[open]::details-content{height:auto}
+/* 17. Reading progress on long pages */
+.progress{position:fixed;inset:0 0 auto;height:3px;z-index:11;transform-origin:0 50%;background:linear-gradient(90deg,#12A9B8,#E1A23C);transform:scaleX(0);pointer-events:none}
+@supports (animation-timeline: scroll()){ .progress{animation:grow linear both;animation-timeline:scroll(root)} }
+@supports not (animation-timeline: scroll()){ .progress{display:none} }
+@keyframes grow{to{transform:scaleX(1)}}
+/* phone: the sticky process trail sits above the steps */
+.flow-wrap .trail-svg{margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){ .phero::after{animation:none!important} }
+
+/* live previews reserve their final size before the script measures them (no layout shift) */
+.tv-screen[style*="--w"]{aspect-ratio:calc(var(--w) / var(--h))}
+/* contrast: small grey text darkened to pass 4.5:1 on sand */
+:root{--faint:#566A70}
+.ie-k,.ie-agents span{color:#7C879D}
 </style>
 </head>
 <body>
@@ -528,14 +672,15 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </div>
 </header>
 
+<span id="top-sentinel" aria-hidden="true"></span>
 <main class="shell" id="main">
   <section class="phero split">
     <div>
       <div class="crumb"><a href="../">Altamar</a> / Websites</div>
       <div class="eyebrow" style="margin-top:14px">Websites · Kamloops, BC</div>
-      <h1>Get found on Google. <em>Never miss the call.</em></h1>
+      <h1 class="rise"><span class="ln"><span>Get found on Google.</span></span> <span class="ln"><span><em>Never miss the call.</em></span></span></h1>
       <p class="lede">Kamloops customers pick businesses by their Google reviews. I make sure yours get seen, and that you never miss the call.</p>
-      <div class="cta"><a class="btn primary" href="#contact" data-want="Missed-call audit">Get a free missed-call audit →</a><a class="btn ghost" href="#contact" data-want="Free mockup">Get my free mockup</a></div>
+      <div class="cta"><a class="btn primary magnet" href="#contact" data-want="Missed-call audit">Get a free missed-call audit →</a><a class="btn ghost wave" href="#contact" data-want="Free mockup">Get my free mockup</a></div>
       <p class="callline">Or call or text <a href="tel:+12508795043">250-879-5043</a>.</p>
       <div class="jump"><a href="#audit">Missed-call audit</a><a href="templates/">Templates</a><a href="#pricing">Pricing</a><a href="#process">How it works</a><a href="#included">What's included</a><a href="#faq">FAQ</a></div>
     </div>
@@ -569,14 +714,14 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </section>
 
   <section class="block" id="templates">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Templates</div>
         <h2>Starting points, <em>made yours</em></h2>
       </div>
       <p>Every site is designed around your business. These samples use the layouts the busiest sites in each industry rely on.</p>
     </div>
-    <div class="tv" data-tv data-base="templates/" data-start="cafe">
+    <div class="tv reveal" data-tv data-base="templates/" data-start="cafe">
       <div class="tv-tabs" role="tablist" aria-label="Sample websites"><button class="tv-tab" type="button" role="tab" data-t="cafe" aria-selected="true" aria-controls="tp-cafe">Café</button><button class="tv-tab" type="button" role="tab" data-t="barber" aria-selected="false" aria-controls="tp-barber">Barber</button><button class="tv-tab" type="button" role="tab" data-t="trades" aria-selected="false" aria-controls="tp-trades">Plumbing</button><button class="tv-tab" type="button" role="tab" data-t="restaurant" aria-selected="false" aria-controls="tp-restaurant">Restaurant</button><button class="tv-tab" type="button" role="tab" data-t="cleaning" aria-selected="false" aria-controls="tp-cleaning">Cleaning</button><button class="tv-tab" type="button" role="tab" data-t="salon" aria-selected="false" aria-controls="tp-salon">Salon</button><button class="tv-tab" type="button" role="tab" data-t="gym" aria-selected="false" aria-controls="tp-gym">Gym</button><button class="tv-tab" type="button" role="tab" data-t="auto" aria-selected="false" aria-controls="tp-auto">Auto repair</button><button class="tv-tab" type="button" role="tab" data-t="landscaping" aria-selected="false" aria-controls="tp-landscaping">Landscaping</button></div>
       <div class="tv-stage">
         <div class="tv-laptop"><div class="chrome"><i></i><i></i><i></i><span class="tv-url">copperleafcafe.ca</span></div>
@@ -657,7 +802,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </section>
 
   <section class="block" id="pricing">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Pricing · CAD</div>
         <h2>Clear prices, no surprises</h2>
@@ -685,27 +830,27 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       </ul>
     </div>
     <div class="prices">
-      <div class="price">
+      <div class="price reveal tilt" style="--i:0">
         <div class="pname">Google Profile Tune-up</div>
         <div class="amt">$150</div>
         <p>For businesses with a profile or site that needs help.</p>
         <ul><li>Google Business Profile cleanup: hours, photos, menu, categories</li><li>Fix one broken page, link or form</li><li>Done in 1–2 days</li></ul>
       </div>
-      <div class="price">
+      <div class="price reveal tilt" style="--i:1">
         <div class="pname">Starter Site</div>
         <div class="amt">$400<del><span class="sr">regular price </span>$595</del></div>
         <span class="founding">Founding client pricing: first 3 clients</span>
         <p>A single, polished page with everything a customer needs.</p>
         <ul><li>Your services or menu, hours, map and contact</li><li>Contact form that alerts your phone</li><li>Mobile-first, fast, secure</li><li>Live in about a week</li></ul>
       </div>
-      <div class="price">
+      <div class="price reveal tilt" style="--i:2">
         <div class="pname">Standard Site</div>
         <div class="amt">$700<del><span class="sr">regular price </span>$995</del></div>
         <span class="founding">Founding client pricing: first 3 clients</span>
         <p>A full site for businesses that want to grow.</p>
         <ul><li>3–5 pages: home, services, about, gallery, contact</li><li>Online booking or quote requests</li><li>Google setup and basic SEO included</li><li>Live in 2–3 weeks</li></ul>
       </div>
-      <div class="price" id="care">
+      <div class="price reveal tilt" id="care" style="--i:3">
         <div class="pname">Care Plan</div>
         <div class="amt">$40<small>/month</small><del><span class="sr">regular price </span>$49</del></div>
         <span class="founding">Founding client pricing: first 3 clients</span>
@@ -714,7 +859,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <p class="note">You own your domain. It costs about $20 a year, paid by you.</p>
       </div>
     </div>
-    <div class="addons">
+    <div class="addons reveal">
       <span class="lbl">Add-ons</span>
       <span>Automations: form → text alert, booking → calendar · <b>from $200</b></span>
       <span>Extra page · <b>$100</b></span>
@@ -723,44 +868,46 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </section>
 
   <section class="block" id="process">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">How it works</div>
         <h2>From first chat to live site</h2>
       </div>
       <p>One person from start to finish. You always know what's next and when.</p>
     </div>
-    <ol class="flow">
-      <li><span class="k">01</span><h4>Chat</h4><p>A quick call or text about what you do and what isn't working. Free.</p><span class="t">10 minutes</span></li>
-      <li><span class="k">02</span><h4>Free mockup</h4><p>Your new homepage with your real details, at a link you can open on your phone.</p><span class="t">1–2 days</span></li>
-      <li><span class="k">03</span><h4>Approve</h4><p>Agree the package and price in a short written agreement, then pay the 50% deposit.</p><span class="t">Same day</span></li>
-      <li><span class="k">04</span><h4>Build &amp; launch</h4><p>Real photos and copy, forms connected, domain pointed. You sign off, it goes live.</p><span class="t">About a week</span></li>
-      <li><span class="k">05</span><h4>Care</h4><p>Text me a change and it's done. Hosting, security and backups are handled.</p><span class="t">Ongoing</span></li>
+    <svg class="trail-svg" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="trail" pathLength="1" d="M0 44 C 140 10, 260 54, 400 32 S 660 6, 800 30 S 1060 52, 1200 18"/></svg>
+<ol class="flow">
+      <li class="reveal" style="--i:0"><span class="k">01</span><h3>Chat</h3><p>A quick call or text about what you do and what isn't working. Free.</p><span class="t">10 minutes</span></li>
+      <li class="reveal" style="--i:1"><span class="k">02</span><h3>Free mockup</h3><p>Your new homepage with your real details, at a link you can open on your phone.</p><span class="t">1–2 days</span></li>
+      <li class="reveal" style="--i:2"><span class="k">03</span><h3>Approve</h3><p>Agree the package and price in a short written agreement, then pay the 50% deposit.</p><span class="t">Same day</span></li>
+      <li class="reveal" style="--i:3"><span class="k">04</span><h3>Build &amp; launch</h3><p>Real photos and copy, forms connected, domain pointed. You sign off, it goes live.</p><span class="t">About a week</span></li>
+      <li class="reveal" style="--i:4"><span class="k">05</span><h3>Care</h3><p>Text me a change and it's done. Hosting, security and backups are handled.</p><span class="t">Ongoing</span></li>
     </ol>
   </section>
 
   <section class="block" id="included">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Under the hood</div>
         <h2>What every site includes</h2>
       </div>
       <p>Built with the same tools as modern tech companies, explained without the jargon.</p>
     </div>
-    <div class="prin">
-      <div><div class="k">[ SPEED ]</div><h4>Loads fast on phones</h4><p>Lightweight pages served from a global network, so customers don't wait or leave.</p></div>
-      <div><div class="k">[ SECURE ]</div><h4>The padlock, included</h4><p>Every site runs on HTTPS, so browsers never warn your customers away.</p></div>
-      <div><div class="k">[ YOURS ]</div><h4>You own your domain</h4><p>Your web address is registered in your name. If you ever leave, it goes with you.</p></div>
-      <div><div class="k">[ LEADS ]</div><h4>Enquiries reach you</h4><p>Form messages go straight to your email or phone, so you never miss a customer.</p></div>
-      <div><div class="k">[ GOOGLE ]</div><h4>Found on Google</h4><p>Clean page titles, local business details and a linked Business Profile.</p></div>
-      <div><div class="k">[ TOOLS ]</div><h4>Works with what you use</h4><p>Square, Fresha, Booksy, Calendly, Instagram: connected, not replaced.</p></div>
-      <div><div class="k">[ PAYMENTS ]</div><h4>Simple invoices</h4><p>Pay deposits and the care plan by card through Stripe, with a proper receipt.</p></div>
-      <div><div class="k">[ NO LOCK-IN ]</div><h4>No builder subscription</h4><p>No Wix or Squarespace plan to keep paying. The care plan is optional.</p></div>
+    <svg class="trail-svg" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="trail" pathLength="1" d="M0 44 C 140 10, 260 54, 400 32 S 660 6, 800 30 S 1060 52, 1200 18"/></svg>
+<div class="prin">
+      <div class="reveal" style="--i:0"><div class="k">[ SPEED ]</div><h3>Loads fast on phones</h3><p>Lightweight pages served from a global network, so customers don't wait or leave.</p></div>
+      <div class="reveal" style="--i:1"><div class="k">[ SECURE ]</div><h3>The padlock, included</h3><p>Every site runs on HTTPS, so browsers never warn your customers away.</p></div>
+      <div class="reveal" style="--i:2"><div class="k">[ YOURS ]</div><h3>You own your domain</h3><p>Your web address is registered in your name. If you ever leave, it goes with you.</p></div>
+      <div class="reveal" style="--i:3"><div class="k">[ LEADS ]</div><h3>Enquiries reach you</h3><p>Form messages go straight to your email or phone, so you never miss a customer.</p></div>
+      <div class="reveal" style="--i:4"><div class="k">[ GOOGLE ]</div><h3>Found on Google</h3><p>Clean page titles, local business details and a linked Business Profile.</p></div>
+      <div class="reveal" style="--i:5"><div class="k">[ TOOLS ]</div><h3>Works with what you use</h3><p>Square, Fresha, Booksy, Calendly, Instagram: connected, not replaced.</p></div>
+      <div class="reveal" style="--i:6"><div class="k">[ PAYMENTS ]</div><h3>Simple invoices</h3><p>Pay deposits and the care plan by card through Stripe, with a proper receipt.</p></div>
+      <div class="reveal" style="--i:7"><div class="k">[ NO LOCK-IN ]</div><h3>No builder subscription</h3><p>No Wix or Squarespace plan to keep paying. The care plan is optional.</p></div>
     </div>
   </section>
 
   <section class="block" id="faq">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">FAQ</div>
         <h2>Good questions</h2>
@@ -822,9 +969,9 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <a class="brand" href="../" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="ffc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="ffm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#ffc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#ffm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
         <p class="tl">Websites and everyday apps from Kamloops, BC, with a little Bahamian sunshine in every build.</p>
       </div>
-      <div><h5>Studio</h5><ul><li><a href="../studio/">Websites</a></li><li><a href="../studio/templates/">Templates</a></li><li><a href="../studio/#pricing">Pricing</a></li><li><a href="../studio/#contact">Free mockup</a></li></ul></div>
-      <div><h5>Apps</h5><ul><li><a href="../apps/">All apps</a></li><li><a href="https://altamar.studio/read-fast/">Read Fast</a></li><li><a href="https://altamar.studio/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://altamar.studio/vamos/">Vamos</a></li><li><a href="https://altamar.studio/syllabus-desk/">Syllabus Desk</a></li><li><a href="https://altamar.studio/just-cali/">Just Cali</a></li></ul></div>
-      <div><h5>Contact</h5><ul><li><a href="mailto:hello@altamar.studio">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="../legal/">Legal &amp; privacy</a></li></ul></div>
+      <div><h2 class="fh">Studio</h2><ul><li><a href="../studio/">Websites</a></li><li><a href="../studio/templates/">Templates</a></li><li><a href="../studio/#pricing">Pricing</a></li><li><a href="../studio/#contact">Free mockup</a></li></ul></div>
+      <div><h2 class="fh">Apps</h2><ul><li><a href="../apps/">All apps</a></li><li><a href="https://altamar.studio/read-fast/">Read Fast</a></li><li><a href="https://altamar.studio/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://altamar.studio/vamos/">Vamos</a></li><li><a href="https://altamar.studio/syllabus-desk/">Syllabus Desk</a></li><li><a href="https://altamar.studio/just-cali/">Just Cali</a></li></ul></div>
+      <div><h2 class="fh">Contact</h2><ul><li><a href="mailto:hello@altamar.studio">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="../legal/">Legal &amp; privacy</a></li></ul></div>
     </div>
     <div class="legal">
       <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.</span>
@@ -905,6 +1052,66 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       .finally(function(){ send.disabled=false; send.textContent='Send my request →'; });
   });
 })();
+</script>
+<script>
+/* Tidewater Motion (v3): small, progressive enhancements. Everything works without this script. */
+(function(){
+  var mm=function(q){return window.matchMedia&&matchMedia(q).matches;};
+  var calm=mm('(prefers-reduced-motion: reduce)');
+  var fine=mm('(hover: hover) and (pointer: fine)')&&!calm;
+
+  /* Reveal fallback for browsers without scroll-driven animations */
+  if(!calm&&window.IntersectionObserver&&!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){
+      var r=el.getBoundingClientRect(); if(r.top<innerHeight)return; /* already on screen: leave visible */
+      el.classList.add('will-reveal'); io.observe(el);
+    });
+  }
+
+  /* Magnetic CTA */
+  if(fine)document.querySelectorAll('.magnet').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
+      var dx=(e.clientX-r.left-r.width/2)/r.width, dy=(e.clientY-r.top-r.height/2)/r.height;
+      b.style.transform='translate('+(dx*8).toFixed(1)+'px,'+(dy*6).toFixed(1)+'px)';});
+    b.addEventListener('pointerleave',function(){b.style.transform='';});
+  });
+
+  /* Wave fill starts where the pointer enters */
+  document.querySelectorAll('.btn.wave').forEach(function(b){
+    b.addEventListener('pointerenter',function(e){var r=b.getBoundingClientRect();
+      b.style.setProperty('--x',(e.clientX-r.left)+'px'); b.style.setProperty('--y',(e.clientY-r.top)+'px');});
+  });
+
+  /* Tilt cards */
+  if(fine)document.querySelectorAll('.tilt').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      c.classList.add('tilting');
+      c.style.transform='perspective(900px) rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg) translateY(-2px)';
+      c.style.setProperty('--hx',((x+.5)*100).toFixed(0)+'%');});
+    c.addEventListener('pointerleave',function(){c.classList.remove('tilting');c.style.transform='';});
+  });
+
+  /* Counters tick up once (final number is already in the HTML) */
+  if(!calm&&window.IntersectionObserver){
+    var ease=function(t){return 1-Math.pow(1-t,3);};
+    var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);
+      var el=e.target,end=+el.getAttribute('data-to'),suf=el.getAttribute('data-suffix')||'',t0=performance.now();
+      (function step(n){var p=Math.min((n-t0)/900,1);el.textContent=Math.round(end*ease(p))+suf;if(p<1)requestAnimationFrame(step);})(t0);
+    });},{threshold:.6});
+    document.querySelectorAll('[data-to]').forEach(function(el){co.observe(el);});
+  }
+
+  /* Header: condense after the first scroll, hide while scrolling down, return on scroll up */
+  var h=document.querySelector('header.bar'),s=document.getElementById('top-sentinel');
+  if(h&&s&&window.IntersectionObserver){
+    new IntersectionObserver(function(es){h.classList.toggle('is-scrolled',!es[0].isIntersecting);}).observe(s);
+    if(!calm){var last=scrollY,tick=false;
+      addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){var y=scrollY;
+        h.classList.toggle('is-hidden',y>last+4&&y>600);if(y<last-4)h.classList.remove('is-hidden');last=y;tick=false;});},{passive:true});}
+  }
+})();
+
 </script>
 </body>
 </html>
