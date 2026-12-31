@@ -29,7 +29,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Altamar Digital Studio","url":"https://altamar.studio/","email":"hello@altamar.studio","telephone":"+1-250-879-5043","logo":"https://altamar.studio/brand/icon-512.png","founder":{"@type":"Person","name":"Anndy Johnson"},"address":{"@type":"PostalAddress","addressLocality":"Kamloops","addressRegion":"BC","addressCountry":"CA"},"sameAs":["https://github.com/ThePastor"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Playfair+Display:wght@700&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Outfit:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
 <style>
 /* Layout: Tidewater — a full-bleed landscape hero (benchlands dropping into Bahamian shallows), a numbers strip,
    then warm-sand sections with white cards. Fraunces for headlines, Outfit for the logo, Inter for text. */
@@ -90,9 +91,9 @@ h2{font-size:clamp(32px,4.2vw,48px);letter-spacing:-.02em;line-height:1.06;margi
 .hero{position:relative;margin-top:28px;border-radius:30px;overflow:hidden;min-height:660px;background:linear-gradient(180deg,#FBF3E2 0%,#EEF7F3 52%,#CFEFF3 100%);isolation:isolate}
 .hero .scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
 .hero .hcopy{position:relative;max-width:860px;padding:64px 0 0 64px}
-.hero h1{max-width:15ch}
+.hero h1{max-width:9.2em}
 .hero .eyebrow{color:#7A4E0B}
-.hero p.lede{font-size:19px;line-height:1.6;color:#23434F;margin:0 0 28px;max-width:44ch}
+.hero p.lede{font-size:19px;line-height:1.6;color:#23434F;margin:0 0 28px;max-width:27.8em}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .coords{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:rgba(255,255,255,.8);border-radius:999px;padding:5px 11px;color:var(--ink)}
 .coords.k{top:22px;right:22px}
@@ -118,7 +119,7 @@ h2{font-size:clamp(32px,4.2vw,48px);letter-spacing:-.02em;line-height:1.06;margi
 section.block{padding-block:84px;border-top:1px solid var(--rule)}
 section.first{border-top:0;padding-top:64px}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:38px}
-.sec-head p{color:var(--muted);max-width:46ch;margin:0}
+.sec-head p{color:var(--muted);max-width:29em;margin:0}
 .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .svc{display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--rule);border-radius:22px;padding:30px;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease}
 .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
@@ -150,7 +151,7 @@ section.first{border-top:0;padding-top:64px}
 .proj .tag{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.08em;text-transform:uppercase}
 .proj h3{font-family:var(--serif);font-weight:600;font-size:36px;letter-spacing:-.02em;margin:8px 0 6px;line-height:1.05}
 .proj .one{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--sea);margin:0 0 14px}
-.proj p{color:var(--muted);margin:0 0 16px;max-width:52ch}
+.proj p{color:var(--muted);margin:0 0 16px;max-width:32.8em}
 .proj ul{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:7px}
 .proj li{padding-left:24px;position:relative;font-size:15.5px}
 .proj li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:6px;border-bottom:2px solid var(--turq);border-radius:0 0 8px 8px}
@@ -215,7 +216,7 @@ section.first{border-top:0;padding-top:64px}
 .prin{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .prin > div{padding:26px 24px;border-radius:20px;background:var(--surface);border:1px solid var(--rule)}
 .prin .k{font-family:var(--mono);font-size:12px;color:var(--turq-text);letter-spacing:.06em}
-.prin h4{font-family:var(--serif);font-size:21px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
+.prin h3,.prin h4{font-family:var(--serif);font-size:21px;font-weight:600;margin:10px 0 8px;letter-spacing:-.01em}
 .prin p{color:var(--muted);font-size:15px;margin:0}
 
 /* about: two shores */
@@ -229,7 +230,7 @@ section.first{border-top:0;padding-top:64px}
 .join .mk{position:relative;width:78px;height:78px;border-radius:50%;background:var(--ground);display:grid;place-items:center}
 .join .brand-mark{width:64px;height:64px}
 .about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
-.about p{color:var(--muted);max-width:58ch;font-size:17.5px}
+.about p{color:var(--muted);max-width:36.6em;font-size:17.5px}
 .about p strong{color:var(--ink);font-weight:600}
 .portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 26px}
 .portraits figure{margin:0;position:relative;border-radius:20px;overflow:hidden;background:var(--raise)}
@@ -255,8 +256,8 @@ footer.site .wave{position:absolute;left:0;right:0;top:0;height:6px;background:l
 footer.site .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px}
 footer.site .brand{color:#F4EEE2}
 footer.site .brand-txt small{color:#5CD3DB}
-footer.site .tl{margin:14px 0 0;max-width:34ch;color:#A7BCC1;font-size:15px}
-footer.site h5{font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px}
+footer.site .tl{margin:14px 0 0;max-width:21.5em;color:#A7BCC1;font-size:15px}
+footer.site h5,footer.site h2.fh{font-variation-settings:normal;line-height:1.4;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7FA2AA;margin:6px 0 12px}
 footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
 footer.site a{color:#E6F1F2;text-decoration:none}
 footer.site a:hover{color:#5CD3DB}
@@ -367,8 +368,8 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
 .phero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:47px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M0 7 q14 -7 28 0 t28 0' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3C/svg%3E") repeat-x}
 .phero::before{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(225,162,60,.28),transparent 65%)}
 .phero > *{position:relative;z-index:1}
-.phero h1{max-width:18ch;margin:10px 0 14px}
-.phero .lede{max-width:58ch;color:var(--muted);font-size:18px;margin:0 0 22px}
+.phero h1{max-width:11.1em;margin:10px 0 14px}
+.phero .lede{max-width:36.6em;color:var(--muted);font-size:18px;margin:0 0 22px}
 .phero .crumb{font:500 12.5px var(--mono);color:var(--faint);letter-spacing:.04em}
 .phero .crumb a{color:var(--turq-text);text-decoration:none}
 .phero.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
@@ -479,6 +480,124 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   .req .two{grid-template-columns:minmax(0,1fr)}
   .cband{padding:24px 22px}
 }
+
+/* ===== TIDEWATER MOTION (v3, Dec 2026) — patterns from claude/web-motion-playbook.md =====
+   Content is visible by default; motion only where supported and wanted. */
+:root{
+  --dur-1:150ms; --dur-2:300ms; --dur-3:600ms; --dur-4:1200ms;
+  --ease-out:cubic-bezier(.22,1,.36,1); --ease-in-out:cubic-bezier(.65,0,.35,1); --ease-press:cubic-bezier(.34,1.4,.64,1);
+  --rise-1:8px; --rise-2:16px; --rise-3:32px; --scale-in:.96;
+  --z-deco:10; --z-content:20; --z-float:30;
+}
+/* metric-matched fallbacks so the web fonts swap in without shifting layout */
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:96%;ascent-override:96%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:"Fraunces Fallback T";src:local("Times New Roman"),local("Liberation Serif");size-adjust:100%;ascent-override:94%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans");size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+:root{
+  --serif:"Fraunces","Fraunces Fallback","Fraunces Fallback T",Georgia,"Times New Roman",serif;
+  --body:"Inter","Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--dur-2)}
+
+/* 1. Masked headline rise */
+.rise .ln{display:inline-block;overflow:clip;padding-block:.06em .1em;margin-block:-.06em -.1em;vertical-align:top}
+.rise .ln > span{display:inline-block}
+@media (prefers-reduced-motion:no-preference){
+  .rise .ln > span{animation:rise-up var(--dur-3) var(--ease-out) both}
+  .rise .ln + .ln > span{animation-delay:110ms}
+}
+@keyframes rise-up{from{transform:translateY(108%)}}
+
+/* 3. Grain over the hero gradient */
+.hero::after{content:"";position:absolute;inset:0;z-index:var(--z-deco);pointer-events:none;opacity:.07;mix-blend-mode:multiply;border-radius:inherit;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04  0 0 0 0 .18  0 0 0 0 .25  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .hcopy,.hero .float-chip,.hero .coords{z-index:var(--z-content)}
+
+/* 2. Horizon parallax band: far layers move less than near ones */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .hero .px{animation:px-drift linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
+    .hero .px-sun{--d:-26px} .hero .px-far{--d:-10px} .hero .px-near{--d:-22px}
+  }
+}
+@keyframes px-drift{to{translate:0 var(--d)}}
+
+/* 5. Floating glass chips */
+.hero .float-chip{position:absolute;background:rgb(255 255 255 / .84);border:1px solid rgb(255 255 255 / .9);
+  -webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);
+  border-radius:16px;padding:14px 18px;font-size:14px;color:var(--muted);box-shadow:0 20px 40px -24px rgba(11,47,63,.5)}
+.hero .float-chip b{display:block;color:var(--ink);font-size:15px}
+.hero .chip-2{right:40px;top:96px}
+@media (prefers-reduced-motion:no-preference){
+  .hero .float-chip{animation:bob 7s ease-in-out infinite alternate}
+  .hero .chip-2{animation-duration:9s;animation-delay:-3s}
+}
+@keyframes bob{to{transform:translateY(-6px)}}
+@media (max-width:980px){.hero .chip-2{display:none}}
+
+/* 18/19. Magnetic primary CTA and wave-fill ghost button */
+.magnet{transition:transform var(--dur-2) var(--ease-press),background var(--dur-1)}
+.btn.wave{position:relative;overflow:clip;isolation:isolate;transition:color var(--dur-2) var(--ease-out),border-color var(--dur-2)}
+.btn.wave::before{content:"";position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:320%;aspect-ratio:1;translate:-50% -50%;scale:0;border-radius:50%;
+  background:var(--sky,#CFEFF3);transition:scale var(--dur-3) var(--ease-out)}
+.btn.wave:hover::before,.btn.wave:focus-visible::before{scale:1}
+
+/* 10/26. Tide reveal + stagger cascade (scroll-linked where supported) */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{animation:tide-in linear both;animation-timeline:view();
+      animation-range:entry calc(var(--i,0) * 6%) entry calc(55% + var(--i,0) * 6%)}
+  }
+}
+@keyframes tide-in{from{opacity:0;transform:translateY(var(--rise-3)) scale(var(--scale-in))}to{opacity:1;transform:none}}
+/* fallback state, added by script only */
+.will-reveal{opacity:0;transform:translateY(var(--rise-2));transition:opacity var(--dur-3) var(--ease-out),transform var(--dur-3) var(--ease-out);transition-delay:calc(var(--i,0) * 60ms)}
+.will-reveal.is-in{opacity:1;transform:none}
+
+/* 20. Tilt cards (pointer devices only; set by script) */
+.tilt{position:relative;transform-style:preserve-3d}
+.tilt.tilting{transition:transform var(--dur-1) linear}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity var(--dur-2);
+  background:radial-gradient(60% 80% at var(--hx,50%) 0%,rgb(255 255 255 / .35),transparent 60%)}
+.tilt.tilting::after{opacity:1}
+
+/* 13. Gold trail drawn above the approach principles */
+.trail-svg{display:block;width:100%;height:44px;margin:-6px 0 14px;overflow:visible}
+.trail{fill:none;stroke:var(--gold,#E1A23C);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .trail{animation:draw linear both;animation-timeline:view();animation-range:entry 10% cover 50%}
+  }
+}
+@keyframes draw{from{stroke-dashoffset:1}}
+@media (max-width:640px){.trail-svg{display:none}}
+
+/* 15. Shore illustrations open from a slit */
+@supports (animation-timeline: view()){
+  @media (prefers-reduced-motion:no-preference){
+    .clipin{animation:clip-open linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+    .clipin svg{animation:clip-settle linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+  }
+}
+@keyframes clip-open{from{clip-path:inset(38% 0 38% 0 round 24px)}to{clip-path:inset(0 0 0 0 round 24px)}}
+@keyframes clip-settle{from{transform:scale(1.12)}}
+
+/* 16. Counters keep their width while ticking */
+.stats b{font-variant-numeric:tabular-nums}
+
+/* 25. Condensing header */
+#top-sentinel{position:absolute;top:0;left:0;width:1px;height:80px;pointer-events:none}
+header.bar{transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2)}
+header.bar.is-scrolled{box-shadow:0 10px 30px -22px rgba(11,47,63,.55)}
+header.bar.is-hidden{transform:translateY(-110%)}
+header.bar:focus-within{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .rise .ln > span,.hero .float-chip,.hero .px,.reveal,.trail,.clipin,.clipin svg{animation:none!important}
+  header.bar.is-hidden{transform:none}
+  @view-transition{navigation:none}
+}
 </style>
 </head>
 <body>
@@ -496,6 +615,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </div>
 </header>
 
+<span id="top-sentinel" aria-hidden="true"></span>
 <main class="shell" id="main">
   <section class="hero" id="top">
     <svg class="scene" viewBox="0 0 1216 640" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
@@ -503,10 +623,10 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <linearGradient id="hsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CD3DB"/><stop offset=".5" stop-color="#12A9B8"/><stop offset="1" stop-color="#0A4D63"/></linearGradient>
         <linearGradient id="hgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7AE52"/><stop offset="1" stop-color="#CF9038"/></linearGradient>
       </defs>
-      <circle cx="1080" cy="236" r="60" fill="#E1A23C" opacity=".92"/>
+      <circle class="px px-sun" cx="1080" cy="236" r="60" fill="#E1A23C" opacity=".92"/>
       <g transform="translate(220 0)">
-      <path d="M480 446 L640 380 L700 384 L760 330 L860 326 L900 360 L980 352 L1040 300 L1130 296 L1216 336 L1216 446 L480 446Z" fill="#7E8C5C" opacity=".85"/>
-      <path d="M600 446 L690 410 L780 412 L840 372 L940 370 L1000 400 L1100 392 L1216 380 L1216 450 L600 450Z" fill="url(#hgold)"/>
+      <path class="px px-far" d="M480 446 L640 380 L700 384 L760 330 L860 326 L900 360 L980 352 L1040 300 L1130 296 L1216 336 L1216 446 L480 446Z" fill="#7E8C5C" opacity=".85"/>
+      <path class="px px-near" d="M600 446 L690 410 L780 412 L840 372 L940 370 L1000 400 L1100 392 L1216 380 L1216 450 L600 450Z" fill="url(#hgold)"/>
       <path d="M600 446 L1216 446" stroke="#B9822F" stroke-width="2"/>
       <g fill="#4E5A3A"><path d="M900 446 l9 -26 l9 26z"/><path d="M922 446 l7 -20 l7 20z"/><path d="M1140 446 l9 -28 l9 28z"/></g>
       </g>
@@ -520,25 +640,26 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
     <span class="coords n">25.06° N · Nassau</span>
     <div class="hcopy">
       <div class="eyebrow">Websites &amp; apps · Kamloops, BC</div>
-      <h1>Get found on Google. <em>Never miss the call.</em></h1>
+      <h1 class="rise"><span class="ln"><span>Get found on Google.</span></span> <span class="ln"><span><em>Never miss the call.</em></span></span></h1>
       <p class="lede">Kamloops customers pick businesses by their Google reviews. I make sure yours get seen, and that you never miss the call. A Kamloops studio with Bahamian roots.</p>
       <div class="cta">
-        <a class="btn primary" href="studio/#contact">Get a free missed-call audit →</a>
-        <a class="btn ghost" href="studio/#contact">Get a free mockup</a>
+        <a class="btn primary magnet" href="studio/#contact">Get a free missed-call audit →</a>
+        <a class="btn ghost wave" href="studio/#contact">Get a free mockup</a>
       </div>
     </div>
-    <div class="tag"><b>Free missed-call audit</b>14 days, no obligation</div>
+    <div class="tag float-chip"><b>Free missed-call audit</b>14 days, no obligation</div>
+    <div class="float-chip chip-2" aria-hidden="true"><b>Free mockup first</b>See your homepage before you pay</div>
   </section>
 
   <div class="stats" role="list" aria-label="At a glance">
-    <div role="listitem"><b>4</b><span>Live apps</span></div>
-    <div role="listitem"><b>14 days</b><span>Free missed-call audit</span></div>
+    <div role="listitem"><b data-to="5">5</b><span>Live apps</span></div>
+    <div role="listitem"><b data-to="14" data-suffix=" days">14 days</b><span>Free missed-call audit</span></div>
     <div role="listitem"><b>$149</b><span>Front Desk / month</span></div>
     <div role="listitem" class="note"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hsc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hsm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hsc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hsm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><p><strong>Registered in BC.</strong> Licensed in Kamloops. You deal directly with the person doing the work.</p></div>
   </div>
 
   <section class="block first" id="services" aria-labelledby="svc-h">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">What we do</div>
         <h2 id="svc-h">Three ways we <em>help</em></h2>
@@ -546,21 +667,21 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       <p>Get found on Google and catch every call, get a website, or use our apps. Clear prices, no builder subscription.</p>
     </div>
     <div class="services">
-      <a class="svc care" href="studio/#front-desk">
+      <a class="svc care reveal tilt" style="--i:0" href="studio/#front-desk">
         <span class="k">Front Desk · most popular</span>
         <h3>Found on Google, every call answered</h3>
         <p>Your Google profile kept up to date, review requests to your customers, a text back to every caller you miss, and your website looked after.</p>
         <span class="price">$149 <small>/ month, founding rate</small></span>
         <span class="go">What's included →</span>
       </a>
-      <a class="svc web" href="studio/">
+      <a class="svc web reveal tilt" style="--i:1" href="studio/">
         <span class="k">Websites · local business</span>
         <h3>A site that brings in customers</h3>
         <p>Menu-first, book-first and call-first sites for local businesses, with a Care Plan from $40 a month. A free mockup comes first.</p>
         <span class="price">From $400</span>
         <span class="go">Websites &amp; pricing →</span>
       </a>
-      <a class="svc apps" href="apps/">
+      <a class="svc apps reveal tilt" style="--i:2" href="apps/">
         <span class="k">Apps · free to open</span>
         <h3>Small apps, used every day</h3>
         <p>Read Fast, UNI Made EZ, Vamos, Syllabus Desk and Just Cali run in any browser, install like phone apps and keep what you put in them private.</p>
@@ -571,14 +692,14 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </section>
 
   <section class="block" id="templates" aria-labelledby="tpl-h">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Sample websites · try them live</div>
         <h2 id="tpl-h">See what your site <em>could look like</em></h2>
       </div>
       <p>Three working samples, one for each kind of local business. Each is a real site you can tap through, shown here on a computer and a phone.</p>
     </div>
-    <div class="tv" data-tv data-base="studio/templates/" data-start="cafe">
+    <div class="tv reveal" data-tv data-base="studio/templates/" data-start="cafe">
       <div class="tv-tabs" role="tablist" aria-label="Sample websites"><button class="tv-tab" type="button" role="tab" data-t="cafe" aria-selected="true">Café &amp; restaurant <small>Menu-first</small></button><button class="tv-tab" type="button" role="tab" data-t="barber" aria-selected="false">Barber &amp; salon <small>Book-first</small></button><button class="tv-tab" type="button" role="tab" data-t="trades" aria-selected="false">Trades &amp; home services <small>Call-first</small></button></div>
       <div class="tv-stage">
         <div class="tv-laptop"><div class="chrome"><i></i><i></i><i></i><span class="tv-url">copperleafcafe.ca</span></div>
@@ -621,7 +742,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   </section>
 
   <section class="block" id="apps" aria-labelledby="apps-h">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Live products</div>
         <h2 id="apps-h">Our <em>apps</em></h2>
@@ -629,34 +750,35 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       <p>Five apps we build and run ourselves. Free to open in any browser, and they install like phone apps.</p>
     </div>
     <div class="apps4">
-      <a class="app4" href="apps/#read-fast" style="--acc:#C2201A"><span class="ph"><img src="images/read-fast.webp?v=41" alt="Read Fast screenshot" loading="lazy"></span><span class="bd"><span class="k">Reading</span><h3>Read Fast</h3><p>Read at the speed of thought, one word at a time.</p><span class="go">Details →</span></span></a>
-      <a class="app4" href="apps/#uni-made-ez" style="--acc:#4F6E00"><span class="ph"><img src="images/uni-made-ez.webp?v=41" alt="UNI Made EZ screenshot" loading="lazy"></span><span class="bd"><span class="k">Learning</span><h3>UNI Made EZ</h3><p>Your lecture files, turned into a study session.</p><span class="go">Details →</span></span></a>
-      <a class="app4" href="apps/#vamos" style="--acc:#C2185B"><span class="ph"><img src="images/vamos.webp?v=41" alt="Vamos screenshot" loading="lazy"></span><span class="bd"><span class="k">Languages</span><h3>Vamos</h3><p>Spanish, French and Japanese, with a companion that grows.</p><span class="go">Details →</span></span></a>
-      <a class="app4" href="apps/#syllabus-desk" style="--acc:#3B6B12"><span class="ph"><img src="images/syllabus-desk.webp?v=41" alt="Syllabus Desk screenshot" loading="lazy"></span><span class="bd"><span class="k">Planning</span><h3>Syllabus Desk</h3><p>Every deadline in your term, on one page.</p><span class="go">Details →</span></span></a>
-      <a class="app4" href="apps/#just-cali" style="--acc:#0B7A86"><span class="ph"><img src="images/just-cali.webp?v=2" alt="The Just Cali logo and app screens" loading="lazy"></span><span class="bd"><span class="k">Fitness</span><h3>Just Cali</h3><p>Calisthenics skills, from first push-up to iron cross.</p><span class="go">Details →</span></span></a>
+      <a class="app4 reveal tilt" href="apps/#read-fast" style="--i:0;--acc:#C2201A"><span class="ph"><img src="images/read-fast.webp?v=41" alt="Read Fast screenshot" loading="lazy"></span><span class="bd"><span class="k">Reading</span><h3>Read Fast</h3><p>Read at the speed of thought, one word at a time.</p><span class="go">Details →</span></span></a>
+      <a class="app4 reveal tilt" href="apps/#uni-made-ez" style="--i:1;--acc:#4F6E00"><span class="ph"><img src="images/uni-made-ez.webp?v=41" alt="UNI Made EZ screenshot" loading="lazy"></span><span class="bd"><span class="k">Learning</span><h3>UNI Made EZ</h3><p>Your lecture files, turned into a study session.</p><span class="go">Details →</span></span></a>
+      <a class="app4 reveal tilt" href="apps/#vamos" style="--i:2;--acc:#C2185B"><span class="ph"><img src="images/vamos.webp?v=41" alt="Vamos screenshot" loading="lazy"></span><span class="bd"><span class="k">Languages</span><h3>Vamos</h3><p>Spanish, French and Japanese, with a companion that grows.</p><span class="go">Details →</span></span></a>
+      <a class="app4 reveal tilt" href="apps/#syllabus-desk" style="--i:3;--acc:#3B6B12"><span class="ph"><img src="images/syllabus-desk.webp?v=41" alt="Syllabus Desk screenshot" loading="lazy"></span><span class="bd"><span class="k">Planning</span><h3>Syllabus Desk</h3><p>Every deadline in your term, on one page.</p><span class="go">Details →</span></span></a>
+      <a class="app4 reveal tilt" href="apps/#just-cali" style="--i:4;--acc:#0B7A86"><span class="ph"><img src="images/just-cali.webp?v=2" alt="The Just Cali logo and app screens" loading="lazy"></span><span class="bd"><span class="k">Fitness</span><h3>Just Cali</h3><p>Calisthenics skills, from first push-up to iron cross.</p><span class="go">Details →</span></span></a>
     </div>
     <div class="more"><p><b>In the works:</b> Invest EZ and AcquireCanada, two larger systems being tested privately.</p><a class="btn ghost" href="apps/">All apps &amp; what's next →</a></div>
   </section>
 
   
   <section class="block" id="approach">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">Approach</div>
         <h2>How we <em>build</em></h2>
       </div>
       <p>The same rules hold for a client's website and for our own apps.</p>
     </div>
+    <svg class="trail-svg" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="trail" pathLength="1" d="M0 44 C 140 10, 260 54, 400 32 S 660 6, 800 30 S 1060 52, 1200 18"/></svg>
     <div class="prin">
-      <div><div class="k">01</div><h4>Opens anywhere</h4><p>Everything runs in the browser. No app store, no account needed to start.</p></div>
-      <div><div class="k">02</div><h4>Private by default</h4><p>We collect only what's needed, and keep files in your browser wherever we can.</p></div>
-      <div><div class="k">03</div><h4>Fast on phones</h4><p>Lightweight pages that load quickly on a phone with one bar of signal.</p></div>
-      <div><div class="k">04</div><h4>Always looked after</h4><p>Updates go straight to the live site or app. Nothing to download.</p></div>
+      <div class="reveal" style="--i:0"><div class="k">01</div><h3>Opens anywhere</h3><p>Everything runs in the browser. No app store, no account needed to start.</p></div>
+      <div class="reveal" style="--i:1"><div class="k">02</div><h3>Private by default</h3><p>We collect only what's needed, and keep files in your browser wherever we can.</p></div>
+      <div class="reveal" style="--i:2"><div class="k">03</div><h3>Fast on phones</h3><p>Lightweight pages that load quickly on a phone with one bar of signal.</p></div>
+      <div class="reveal" style="--i:3"><div class="k">04</div><h3>Always looked after</h3><p>Updates go straight to the live site or app. Nothing to download.</p></div>
     </div>
   </section>
 
   <section class="block" id="about">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <div class="eyebrow">About</div>
         <h2>From the <em>Caribbean</em> to Kamloops</h2>
@@ -664,7 +786,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
       <p>Two shores, one studio.</p>
     </div>
     <div class="shores">
-      <figure class="shore">
+      <figure class="shore clipin">
         <svg viewBox="0 0 560 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a Bahamian beach at sunset with a palm tree">
           <defs><linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7B58A"/><stop offset="1" stop-color="#FDE4C2"/></linearGradient><linearGradient id="bsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CD3DB"/><stop offset="1" stop-color="#0A7F8F"/></linearGradient></defs>
           <rect width="560" height="330" fill="url(#bsky)"/><circle cx="380" cy="170" r="52" fill="#E1A23C"/>
@@ -677,7 +799,7 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <figcaption>The Bahamas<i>25.06° N</i></figcaption>
       </figure>
       <div class="join" aria-hidden="true"><span class="mk"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="hjc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="hjm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#hjc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#hjm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg></span></div>
-      <figure class="shore">
+      <figure class="shore clipin">
         <svg viewBox="0 0 560 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: the Kamloops hills above the Thompson River">
           <defs><linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFEFF3"/><stop offset="1" stop-color="#F4EEE2"/></linearGradient></defs>
           <rect width="560" height="330" fill="url(#ksky)"/>
@@ -730,9 +852,9 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
         <a class="brand" href="./" aria-label="Altamar Digital Studio home"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><defs><clipPath id="ffc"><circle cx="256" cy="256" r="224"/></clipPath><mask id="ffm"><rect width="512" height="512" fill="#fff"/><path d="M48 360 q52 -36 104 0 t104 0 t104 0 t104 0" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/></mask></defs><g clip-path="url(#ffc)"><rect width="512" height="512" fill="#CFEFF3"/><path d="M0 288 L0 216 L88 216 L120 176 L200 176 L232 216 L512 216 L512 288 Z" fill="#7E8C5C"/><path d="M0 288 L0 256 L232 256 L272 208 L376 208 L408 248 L512 248 L512 288 Z" fill="#E1A23C"/><g mask="url(#ffm)"><rect y="296" width="512" height="216" fill="#12A9B8"/><rect y="416" width="512" height="96" fill="#0A4D63"/></g></g></svg><span class="brand-txt"><b>Altamar</b><small>Digital Studio</small></span></a>
         <p class="tl">Websites and everyday apps from Kamloops, BC, with a little Bahamian sunshine in every build.</p>
       </div>
-      <div><h5>Studio</h5><ul><li><a href="studio/">Websites</a></li><li><a href="studio/templates/">Templates</a></li><li><a href="studio/#pricing">Pricing</a></li><li><a href="studio/#contact">Free mockup</a></li></ul></div>
-      <div><h5>Apps</h5><ul><li><a href="apps/">All apps</a></li><li><a href="https://altamar.studio/read-fast/">Read Fast</a></li><li><a href="https://altamar.studio/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://altamar.studio/vamos/">Vamos</a></li><li><a href="https://altamar.studio/syllabus-desk/">Syllabus Desk</a></li><li><a href="https://altamar.studio/just-cali/">Just Cali</a></li></ul></div>
-      <div><h5>Contact</h5><ul><li><a href="mailto:hello@altamar.studio">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="legal/">Legal &amp; privacy</a></li></ul></div>
+      <div><h2 class="fh">Studio</h2><ul><li><a href="studio/">Websites</a></li><li><a href="studio/templates/">Templates</a></li><li><a href="studio/#pricing">Pricing</a></li><li><a href="studio/#contact">Free mockup</a></li></ul></div>
+      <div><h2 class="fh">Apps</h2><ul><li><a href="apps/">All apps</a></li><li><a href="https://altamar.studio/read-fast/">Read Fast</a></li><li><a href="https://altamar.studio/uni-made-ez/">UNI Made EZ</a></li><li><a href="https://altamar.studio/vamos/">Vamos</a></li><li><a href="https://altamar.studio/syllabus-desk/">Syllabus Desk</a></li><li><a href="https://altamar.studio/just-cali/">Just Cali</a></li></ul></div>
+      <div><h2 class="fh">Contact</h2><ul><li><a href="mailto:hello@altamar.studio">Email us</a></li><li><a href="tel:+12508795043">250-879-5043</a></li><li><a href="https://github.com/ThePastor" target="_blank" rel="noopener">GitHub</a></li><li><a href="legal/">Legal &amp; privacy</a></li></ul></div>
     </div>
     <div class="legal">
       <span>© 2026 Anndy Johnson, operating as Altamar Digital Studio. All rights reserved.</span>
@@ -800,6 +922,66 @@ header.bar nav a[aria-current="page"]{color:var(--ink);font-weight:600}
   wire('copy-email','hello@altamar.studio',document.getElementById('email'));
   wire('copy-phone','250-879-5043',null);
 })();
+</script>
+<script>
+/* Tidewater Motion (v3): small, progressive enhancements. Everything works without this script. */
+(function(){
+  var mm=function(q){return window.matchMedia&&matchMedia(q).matches;};
+  var calm=mm('(prefers-reduced-motion: reduce)');
+  var fine=mm('(hover: hover) and (pointer: fine)')&&!calm;
+
+  /* Reveal fallback for browsers without scroll-driven animations */
+  if(!calm&&window.IntersectionObserver&&!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){
+      var r=el.getBoundingClientRect(); if(r.top<innerHeight)return; /* already on screen: leave visible */
+      el.classList.add('will-reveal'); io.observe(el);
+    });
+  }
+
+  /* Magnetic CTA */
+  if(fine)document.querySelectorAll('.magnet').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();
+      var dx=(e.clientX-r.left-r.width/2)/r.width, dy=(e.clientY-r.top-r.height/2)/r.height;
+      b.style.transform='translate('+(dx*8).toFixed(1)+'px,'+(dy*6).toFixed(1)+'px)';});
+    b.addEventListener('pointerleave',function(){b.style.transform='';});
+  });
+
+  /* Wave fill starts where the pointer enters */
+  document.querySelectorAll('.btn.wave').forEach(function(b){
+    b.addEventListener('pointerenter',function(e){var r=b.getBoundingClientRect();
+      b.style.setProperty('--x',(e.clientX-r.left)+'px'); b.style.setProperty('--y',(e.clientY-r.top)+'px');});
+  });
+
+  /* Tilt cards */
+  if(fine)document.querySelectorAll('.tilt').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      c.classList.add('tilting');
+      c.style.transform='perspective(900px) rotateY('+(x*4).toFixed(2)+'deg) rotateX('+(-y*4).toFixed(2)+'deg) translateY(-2px)';
+      c.style.setProperty('--hx',((x+.5)*100).toFixed(0)+'%');});
+    c.addEventListener('pointerleave',function(){c.classList.remove('tilting');c.style.transform='';});
+  });
+
+  /* Counters tick up once (final number is already in the HTML) */
+  if(!calm&&window.IntersectionObserver){
+    var ease=function(t){return 1-Math.pow(1-t,3);};
+    var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);
+      var el=e.target,end=+el.getAttribute('data-to'),suf=el.getAttribute('data-suffix')||'',t0=performance.now();
+      (function step(n){var p=Math.min((n-t0)/900,1);el.textContent=Math.round(end*ease(p))+suf;if(p<1)requestAnimationFrame(step);})(t0);
+    });},{threshold:.6});
+    document.querySelectorAll('[data-to]').forEach(function(el){co.observe(el);});
+  }
+
+  /* Header: condense after the first scroll, hide while scrolling down, return on scroll up */
+  var h=document.querySelector('header.bar'),s=document.getElementById('top-sentinel');
+  if(h&&s&&window.IntersectionObserver){
+    new IntersectionObserver(function(es){h.classList.toggle('is-scrolled',!es[0].isIntersecting);}).observe(s);
+    if(!calm){var last=scrollY,tick=false;
+      addEventListener('scroll',function(){if(tick)return;tick=true;requestAnimationFrame(function(){var y=scrollY;
+        h.classList.toggle('is-hidden',y>last+4&&y>600);if(y<last-4)h.classList.remove('is-hidden');last=y;tick=false;});},{passive:true});}
+  }
+})();
+
 </script>
 </body>
 </html>
